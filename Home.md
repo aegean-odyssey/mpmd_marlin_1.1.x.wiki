@@ -33,12 +33,6 @@ The mpmd_marlin_1.1.x firmware differs from the MP Mini Delta's stock firmware a
 * most "safety" features of Marlin enabled; and
 * calibrate, adjust, etc. from the SD card menu.
 
-## Installing Firmware
-
-* *more details belong here... for now,*
-
-_Please see [mcheah/Marlin4MPMD](https://github.com/mcheah/Marlin4MPMD) -- the installation procedure is more or less the same._
-
 
 ## Calibrating the Printer
 
