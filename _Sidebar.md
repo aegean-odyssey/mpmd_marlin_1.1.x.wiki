@@ -1,5 +1,5 @@
 
-## [Home](https://github.com/aegean-odyssey/mpmd_marlin_1.1.x/wiki/mpmd_marlin_1.1.x)
+## [Home](https://github.com/aegean-odyssey/mpmd_marlin_1.1.x/wiki/)
 * __[Quick Start](https://github.com/aegean-odyssey/mpmd_marlin_1.1.x/wiki/Quick-Start)__
 * __[Which Firmware?](https://github.com/aegean-odyssey/mpmd_marlin_1.1.x/wiki/Which-Firmware%3f)__
 * __[Installing the Firmware](https://github.com/aegean-odyssey/mpmd_marlin_1.1.x/wiki/Installing-the-Firmware)__
