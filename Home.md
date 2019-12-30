@@ -35,7 +35,7 @@ the M106 and M107 m-codes to control the speed of the fan.
 Pressing the LED/pushbutton switch will halt the printer. Pressing the pushbutton again
 will cause the printer to reboot.
 
-* Additional G/M-code support (see [G/M-code Support](https://github.com/aegean-odyssey/mpmd_marlin_1.1.x/wiki/G-M-code-Support))_. The firmware adds: 
+* Additional G/M-code support _(see [G/M-code Support](https://github.com/aegean-odyssey/mpmd_marlin_1.1.x/wiki/G-M-code-Support))_. The firmware adds: 
   * long file name support for list SD card (M20) m-code;
   * filament change (M600) g-code, using the LED/pushbutton switch for its user interface;
   * pause for user (M0/M1) m-codes, using the LED/pushbutton swith for its user interface;
