@@ -35,7 +35,7 @@ the M106 and M107 m-codes to control the speed of the fan.
 Pressing the LED/pushbutton switch will halt the printer. Pressing the pushbutton again
 will cause the printer to reboot.
 
-* Additional G/M-code support (see ??). The firmware adds: 
+* Additional G/M-code support (see [G/M-code Support](https://github.com/aegean-odyssey/mpmd_marlin_1.1.x/wiki/G-M-code-Support))_. The firmware adds: 
   * long file name support for list SD card (M20) m-code;
   * filament change (M600) g-code, using the LED/pushbutton switch for its user interface;
   * pause for user (M0/M1) m-codes, using the LED/pushbutton swith for its user interface;
@@ -67,7 +67,7 @@ directions of the steppers motors are configured at compile-time, so this means 
 chose a variant of the firmware compiled for your printer's stepper motor wiring. So far, we
 have seen printers wired in two different configurations and believe two more are likely.
 Along with two other compile-time options, we end up compiling sixteen (16) variants of the
-firmware from which to chose. (see ??)
+firmware from which to choose. _(see [Which Firmare?](https://github.com/aegean-odyssey/mpmd_marlin_1.1.x/wiki/Which-Firmware%3F))_
 
 * In theory, upgrading the printer's firmware is easy: place the firmware on an micro SD card;
 pop it in the printer; power up the printer; and violá, the printer upgrades its firmware. In
@@ -81,7 +81,8 @@ the card type and how the card is formatted. This can lead to one of three scena
 
   The second scenario above is dreadful, since your printer will no longer operate at all ("bricked" 
 in the vernacular, until the micro SD card issue is resolved). On the upside, all is not lost -- once
-you have a properly formatted, compatible card the upgrade process works quickly and reliably. (see ??)
+you have a properly formatted, compatible card the upgrade process works quickly and reliably. 
+_(see [Installing the Firmware](https://github.com/aegean-odyssey/mpmd_marlin_1.1.x/wiki/Installing-the-Firmware))_
 
 * There is no support from Monoprice. Upgrading your firmware likely voids any warranty 
 that comes with the printer.
