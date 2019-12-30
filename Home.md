@@ -1,4 +1,4 @@
-<!-- # mpmd_marlin_1.1.x -->
+# mpmd_marlin_1.1.x
 __an open-source upgrade for the Monoprice MP Mini Delta 3d printer__
 
 [```Latest Release```](https://github.com/aegean-odyssey/mpmd_marlin_1.1.x/releases/latest)
