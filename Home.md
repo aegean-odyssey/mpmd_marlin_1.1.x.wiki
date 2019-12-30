@@ -52,6 +52,10 @@ the part being printed, and the "cancel" request moves the hotend to its home po
 bed leveling (G29) gcode. The printer can be automatically calibrated and adjusted via
 g-code "utilities" on the micro SD card.
 
+* _(mainly for developers)_ This mpmd_marlin_1.1.x project uses the Travis-CI service to build
+its firmware releases. So it is possible to "tweak" and build custom versions of this
+firmware without installing the development tools on your local computer _(see [Development](https://github.com/aegean-odyssey/mpmd_marlin_1.1.x/wiki/Development))_.
+ 
 ### Cons (Disadavantages)
 
 * WIFI is __NOT__ supported. The M-codes to configure and use the wifi connection are __not__ 
