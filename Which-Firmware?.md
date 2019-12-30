@@ -1,4 +1,3 @@
-## Which Firmware?
 
 The file name of the firmware identifies the compile-time options
 (described below) chosen for the particular firmware (.bin) file.
