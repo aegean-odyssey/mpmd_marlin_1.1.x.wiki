@@ -3,10 +3,11 @@
 Here is an overview of the process to install the mpmd_marlin_1.1.x firmware 
 onto the Monoprice MP Mini Delta 3d printer. Follow these steps to convert the
 "stock" Mini Delta printer to an "open-source" Mini Delta printer.
-
+https://github.com/aegean-odyssey/mpmd_marlin_1.1.x/wiki/Installing-the-Firmware#formatting-a-compatible-sd-card
 * __Step 1. Install the firmware__
 	_(see [Installing the firmware](Installing-the-firmware))_
-	* prepare a compatible micro SD card _(see [micro SD card](Installing-the-firmware#micro-SD-card))_
+	* prepare a compatible micro SD card 
+	_(see [micro SD card](Installing-the-firmware#formatting-a-compatible-sd-card))_
 	* rename the [appropriate firmware file](Which-Firmware%3f) _(see [Which Firmware?](Which-Firmware%3f))_ to __`FIRMWARE.BIN`__
 	* copy the file, __`FIRMWARE.BIN`__, into the root directory of the SD card
 	* unzip the files in __`mpmd_marlin_1.1.x-uSDCard.zip`__
