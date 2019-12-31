@@ -1,3 +1,5 @@
+### G-code, M-code Support
+
 The mpmd_marlin_1.1.x firmware supports many of Marlin's G/M-codes, as well as a few
 additional commands and extra capabilities. Most debugging features and commands, though,
 are disabled. The `EMERGENCY_PARSER` feature of Marlin is enabled -- with a side-effect 
@@ -5,7 +7,7 @@ being that commands must be entered in upper case (e.g. M30 or G1, not m30 or g1
 
 We list the supported commands, below.
 
-### Marlin Index
+#### Marlin Index
 Here is a list of the G/M-codes supported by the mpmd_marlin_1.1.x firmware. Each code in
 the list links to the official Marlin G-code documentation.
 
@@ -95,7 +97,7 @@ the list links to the official Marlin G-code documentation.
  •[M999:&nbsp;STOP&nbsp;Restart&nbsp;](http://marlinfw.org/docs/gcode/M999.html) 
 
 
-### Additions/ Changes
+#### Additions/ Changes
 
 We've modified some of Marlin's G/M code commands. For the most part, though, our modifications 
 extend a command's capability, but does not change a command's original behavior. The affected
