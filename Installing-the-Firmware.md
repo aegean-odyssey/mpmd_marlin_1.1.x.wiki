@@ -1,4 +1,5 @@
-### 
+### The Mini Delta Bootloader
+
 Install the firmware
 
 * place files, firmware.bin and fcupdate.flg, in the root directory of the sd card
