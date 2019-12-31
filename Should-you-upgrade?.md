@@ -1,10 +1,10 @@
 <!-- ## Should you upgrade? -->
-### Why upgrade?
+## Why upgrade?
 
 I'd like to say everyone with a Monoprice MP Mini Delta should try this firmware upgrade, 
 but it is not for everyone. Here is some information to help you decide.
 
-#### Pros (Advantages)
+### Pros (Advantages)
 
 * The firmware derives from the Marlin firmware codebase (bugfix-1.1.x branch), with most
 safety features of Marlin enabled. Plus, it prints well.
@@ -48,7 +48,7 @@ g-code "utilities" on the micro SD card.
 its firmware releases. So it is possible to "tweak" and build custom versions of this
 firmware without installing the development tools on your local computer _(see [Development](https://github.com/aegean-odyssey/mpmd_marlin_1.1.x/wiki/Development))_.
  
-#### Cons (Disadavantages)
+### Cons (Disadavantages)
 
 * WIFI is __NOT__ supported. The M-codes to configure and use the wifi connection are __not__ 
 included in this firmware. And though the wifi can be configured via the mobile app and the
