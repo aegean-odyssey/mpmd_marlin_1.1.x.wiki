@@ -21,13 +21,14 @@ onto the Monoprice MP Mini Delta 3d printer. Follow these steps to convert the
 	<br/>_(this prevents the printer from continually updating its firmware)_ 
 
 * __Step 2. Calibrate the printer__
+	_(see [Calibrating the printer](Calibrating-the-Printer))_
 	* perform the initial calibration, G33
 	* create a bed leveling grid, G29 
 	* adjust the probe Z offset, M851
 	* save, M500
-	<br/>_(see [Calibrating the printer](Calibrating_the_printer))_
 
 * __Step 3. Print__
+	_(see [Prepare a print](Prepare-the-Print))_
 	* install a (Mini Delta) printer profile in your slicing program 
 	* configure the print start and end G-code in your slicing program
 	* slice models, and print from the micro sd card
