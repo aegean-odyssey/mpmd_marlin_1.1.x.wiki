@@ -34,3 +34,6 @@ M140 S0
 G28
 M84
 ```
+
+### Slicer Profiles
+[Slicers :: MP Mini Delta / Malyan M300 (Unofficial) Wiki](https://www.mpminidelta.com/slicers/start)
