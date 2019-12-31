@@ -1,12 +1,22 @@
-
+Here is an overview of the process to install the mpmd_marlin_1.1.x firmware 
+onto the Monoprice MP Mini Delta 3d printer. Follow these steps to convert the
+"stock" Mini Delta printer to an "open-source" Mini Delta printer.
 
 * __Step 1. Install the firmware__
-	* prepare a compatible micro SD card _(see [micro SD card](https://github.com/aegean-odyssey/mpmd_marlin_1.1.x/wiki/Install-the-firmware.html))_
-	* rename the appropriate firmware file _(see [which firmware?](https://github.com/aegean-odyssey/mpmd_marlin_1.1.x/wiki/Which-firmware%3f.html))_ to place files, firmware.bin and fcupdate.flg, in the root
-	directory of the sd card
-	* power up the printer -- led flashes white while programming
-	* printer resets -- led is green briefly, then solid white
-	* delete the file, fcupdate.flg
+	* prepare a compatible micro SD card _(see [micro SD card](Install-the-firmware.html))_
+	* rename the [appropriate firmware file](Which-Firmware%3f.html) _(see [Which Firmware?](Which-Firmware%3f.html))_ to __`FIRMWARE.BIN`__
+	* copy the file, __`FIRMWARE.BIN`__, into the root directory of the SD card
+	* unzip the files in __`mpmd_marlin_1.1.x-uSDCard.zip`__
+	* copy the file, __`FCUPDATE.FLG`__, into the root directory of the SD card
+	* copy the folder, __`setup_gcode`__, into the root directory of the SD card
+	* _(optional)_ copy the example g-code files, __`*.gcode`__ to the SD card
+	* place the micro SD in the printer, then power up the printer
+		* the LED quickly flashes white while programming
+		* the printer resets (after about 10 seconds)
+	 	* the LED flashes green once then remains solid white
+	 	* _Congatulations, programming is complete!_
+	* delete the file, __`FCUPDATE.FLG`__, from the SD card
+	<br/>_(this prevents the printer from continually updating its firmware)_ 
 
 * __Step 2. Calibrate the printer__
 	* perform the initial calibration, G33
