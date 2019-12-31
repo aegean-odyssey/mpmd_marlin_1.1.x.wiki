@@ -1,4 +1,4 @@
-### The Mini Delta Bootloader
+### Using the Mini Delta Bootloader
 
 Install the firmware
 
