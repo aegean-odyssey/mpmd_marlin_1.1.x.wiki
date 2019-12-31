@@ -1,4 +1,17 @@
 
+
+
+
+Install the firmware
+
+* place files, firmware.bin and fcupdate.flg, in the root directory of the sd card
+* power up the printer -- led flashes white while programming
+* printer resets -- led is green briefly, then solid white
+* delete the file, fcupdate.flg
+
+
+
+
 ### Format a micro SD card
 
 * *more details belong here... for now,*
