@@ -1,3 +1,7 @@
+
+<img alt="Marlin logo" height="100" align="right"
+ src="https://github.com/MarlinFirmware/Marlin/blob/2.0.x/buildroot/share/pixmaps/logo/marlin.svg" />
+
 # mpmd_marlin_1.1.x
 __an open-source upgrade for the Monoprice MP Mini Delta 3d printer__
 
