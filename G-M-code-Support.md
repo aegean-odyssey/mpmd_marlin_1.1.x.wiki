@@ -1,4 +1,4 @@
-### G-code, M-code Support
+### Supported G-codes, M-codes
 
 The mpmd_marlin_1.1.x firmware supports many of Marlin's G/M-codes, as well as a few
 additional commands and extra capabilities. Most debugging features and commands, though,
