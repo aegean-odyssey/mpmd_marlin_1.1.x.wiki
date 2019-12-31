@@ -115,8 +115,10 @@ G29 P0     ; auto bed level, adjust for height (Z) only (same as G33 P1)
 ```
  •[M0‑M1:&nbsp;Unconditional&nbsp;stop&nbsp;](http://marlinfw.org/docs/gcode/M000-M001.html)
 ```gcode
-M0 ...     ; uses the pushbutton LED for user input:
-M1 ...     ; blue flashing -- waiting for user (press to continue)
+M0 ...
+M1 ...
+; uses the pushbutton LED for user input:
+; blue flashing -- waiting for user (press to continue)
 ```
  •[M20:&nbsp;List&nbsp;SD&nbsp;Card&nbsp;](http://marlinfw.org/docs/gcode/M020.html)
 ```gcode
@@ -125,8 +127,10 @@ M20 P1     ; list SD card contents using long file names
  •[M106:&nbsp;Set&nbsp;Fan&nbsp;Speed&nbsp;](http://marlinfw.org/docs/gcode/M106.html)<br/>
  •[M107:&nbsp;Fan&nbsp;Off&nbsp;](http://marlinfw.org/docs/gcode/M107.html) 
 ```gcode
-M106 ...   ; not available with the "auto-control" fan variant of firmware (-ACfan)  
-M107       ; i.e., available with the "part-cooling" fan variant of firmware (-PCfan)
+M106 ...
+M107
+; not available with the "auto-control" fan variant of firmware (-ACfan)  
+; i.e., available with the "part-cooling" fan variant of firmware (-PCfan)
 ```
  •[M115:&nbsp;Firmware&nbsp;Info&nbsp;](http://marlinfw.org/docs/gcode/M115.html)
 ```gcode
@@ -142,10 +146,11 @@ M118 {<string>}  ; send a control string ({<string>}) to the LCD
 ```
  •[M600:&nbsp;Filament&nbsp;Change&nbsp;](http://marlinfw.org/docs/gcode/M600.html) 
 ```gcode
-M600 ...   ; uses the pushbutton LED for user input:
-           ; cyan flashing -- waiting for user to insert filament (press to continue)
-           ; yellow flashing -- waiting for user before re-heating nozzle (press to continue)
-           ; yellow solid -- nozzle re-heating, please stand-by
+M600 ...
+; uses the pushbutton LED for user input:
+; cyan flashing -- waiting for user to insert filament (press to continue)
+; yellow flashing -- waiting for user before re-heating nozzle (press to continue)
+; yellow solid -- nozzle re-heating, please stand-by
 ```
  •M988:&nbsp;Open&nbsp;Capture&nbsp;File&nbsp; 
 ```gcode
