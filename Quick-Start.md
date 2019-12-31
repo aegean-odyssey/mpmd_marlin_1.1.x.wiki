@@ -28,7 +28,7 @@ onto the Monoprice MP Mini Delta 3d printer. Follow these steps to convert the
 	* save, M500
 
 * __Step 3. Print__
-	_(see [Prepare a print](Prepare-the-Print))_
+	_(see [Configuring a print](Configuring-the-Print))_
 	* install a (Mini Delta) printer profile in your slicing program 
 	* configure the print start and end G-code in your slicing program
 	* slice models, and print from the micro sd card
