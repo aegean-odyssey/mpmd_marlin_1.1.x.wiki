@@ -11,7 +11,7 @@ e.g. [mpmd_marlin_1.1.x][-119r06][-SM0001][-ACfan][-05Alimit].bin
 note: brackets [] are not part of the file name
 ```
 
-### Stepper Motor Directions
+#### Stepper Motor Directions
 
 Sadly, Monoprice does not seem to configure the stepper motors in its
 MP Mini Delta printer in a consistent manner. So far, we've identified
@@ -26,7 +26,7 @@ four variations:
 * ```-SM0000 - XYZ positive, E positive  (we've not seen this, yet)```
 * ```-SM1111 - XYZ negative, E negative  (we've not seen this, yet)```
 
-### Automatic Fan or Part Cooling Fan
+#### Automatic Fan or Part Cooling Fan
 
 The Monoprice MP Mini Delta has one fan that serves as both the hot
 end cooling fan and as the part cooling fan. Since Marlin is designed
@@ -36,7 +36,7 @@ role of the printer's single fan:
 * ```-ACfan - the fan operates automatically as the hot end cooling fan```
 * ```-PCfan - the fan is controlled (M106/M107) as the part cooling fan```
 
-### 60W or 120W Power Supply
+#### 60W or 120W Power Supply
 
 Monoprice provides a 60W (5A@12v) power adapter to supply power to the
 printer. Though the power supply is adequate, it cannot supply power to
