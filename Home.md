@@ -1,6 +1,8 @@
 
 <img alt="Marlin logo" height="100" align="right"
  src="https://github.com/MarlinFirmware/Marlin/blob/2.0.x/buildroot/share/pixmaps/logo/marlin.svg" />
+<img alg="Monoprice Mini Delta" height="120" align="left"
+ src="https://github.com/aegean-odyssey/PrusaSlicer-settings/blob/master/Monoprice_MiniDelta.png" />
 
 # mpmd_marlin_1.1.x
 __an open-source upgrade for the Monoprice MP Mini Delta 3d printer__
