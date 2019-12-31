@@ -1,7 +1,7 @@
 <!-- ## Should you upgrade? -->
 
 I'd like to say everyone with a Monoprice MP Mini Delta should try this firmware upgrade, 
-___BUT___ in truth it is not for everyone. Here is some information to help you decide.
+but it is not for everyone. Here is some information to help you decide.
 
 ### Pros (Advantages)
 
