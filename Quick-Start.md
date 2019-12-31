@@ -23,10 +23,10 @@ onto the Monoprice MP Mini Delta 3d printer. Follow these steps to convert the
 
 * __Step 2. Calibrate the printer__
 	_(see [Calibrating the printer](Calibrating-the-Printer))_
-	* perform the initial calibration, G33
-	* create a bed leveling grid, G29 
-	* adjust the probe Z offset, M851
-	* save, M500
+	* perform the initial calibration (i.e. G33, Delta Calibration)
+	* create a bed leveling grid (i.e. G29, Auto Bed Leveling) 
+	* adjust the probe Z offset (i.e M851, Z probe offset) 
+	* save (i.e. M500, Save settings to EEPROM (flash))
 
 * __Step 3. Print__
 	_(see [Configuring a print](Configuring-a-Print))_
