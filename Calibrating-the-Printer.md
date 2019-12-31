@@ -1,3 +1,4 @@
+### The Initial Calibration
 
 Once installed, the mpmd_marlin_1.1x firmware requires an initial calibration. 
 This calibration process can be executed in two ways, with a serial terminal 
