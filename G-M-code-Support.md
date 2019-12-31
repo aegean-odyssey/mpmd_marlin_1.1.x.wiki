@@ -146,6 +146,12 @@ M117 ...   ;  non-functional on the LCD - the command is ignored
 ```gcode
 M118 {<string>}  ; send a control string ({<string>}) to the LCD
 ```
+ •[M401:&nbsp;Deploy&nbsp;Probe&nbsp;](http://marlinfw.org/docs/gcode/M401.html)<br>
+ •[M402:&nbsp;Stow&nbsp;Probe&nbsp;](http://marlinfw.org/docs/gcode/M402.html) 
+```gcode
+M401 ; (the hotend is the probe, so the command is ignored)
+M402 ; (the hotend is the probe, so the command is ignored)
+```
  •[M600:&nbsp;Filament&nbsp;Change&nbsp;](http://marlinfw.org/docs/gcode/M600.html) 
 ```gcode
 M600 ...
