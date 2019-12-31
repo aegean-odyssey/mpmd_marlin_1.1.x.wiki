@@ -1,7 +1,8 @@
 
 
 * __Step 1. Install the firmware__
-	* place files, firmware.bin and fcupdate.flg, in the root
+	* prepare a compatible micro SD card _(see [micro SD card](https://github.com/aegean-odyssey/mpmd_marlin_1.1.x/wiki/Install-the-firmware.html))_
+	* rename the appropriate firmware file _(see [which firmware?](https://github.com/aegean-odyssey/mpmd_marlin_1.1.x/wiki/Which-firmware%3f.html))_ to place files, firmware.bin and fcupdate.flg, in the root
 	directory of the sd card
 	* power up the printer -- led flashes white while programming
 	* printer resets -- led is green briefly, then solid white
