@@ -1,6 +1,6 @@
 The mpmd_marlin_1.1.x firmware supports many of Marlin's G/M-codes, as well as a few
 additional commands and extra capabilities. Most debugging features and commands, though,
-are disabled. The EMERGENCY_PARSER feature of Marlin is enabled -- with a side-effect 
+are disabled. The `EMERGENCY_PARSER` feature of Marlin is enabled -- with a side-effect 
 being that commands must be entered in upper case (e.g. M30 or G1, not m30 or g1).
 
 We list the supported commands, below.
