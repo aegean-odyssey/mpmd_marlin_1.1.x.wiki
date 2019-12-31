@@ -1,7 +1,26 @@
 
 For the intrepid maker, hacker, programmer,... here is some information on how this firmware is being developed.
 
-### Build System
+## A "Porting" Plan
+
+* Objectives
+  * minimal changes to the original Marlin source code
+  * preserve Marlin functionality and behaviors
+  * ___explicitly___ document and control the build process
+  * create an "optimal" port for Monoprice MP Mini Delta
+  * command-line build, automated build process
+* Strategy
+  * use make and a single Makefile to ___explicitly___ document and control the build process
+  * no changes to the original Marlin source, create a separate directory to hold modified Marlin source files
+  * no changes to the CPU SDK (STM32Cube), create a separate directory to hold SDK changes and customizations
+  * place and run the tool-chain via changeroot or docker virtual machine (VM)
+  * use GitHub / Travis-CI for source control, automated builds and deployment
+* Execution
+  *
+  *
+  *
+ 
+## The Local Build System
 
 The build system is linux based, specifically [Debian "buster"](https://www.debian.org/releases/buster/) with the following additional packages installed:
 
@@ -37,6 +56,8 @@ Generate a single "firmware.bin" file with the prevailing configuration of the o
 ```sh
 $ make
 ```
+
+## Automated (Travis-CI) Build System
 
 ### Source Notes
 
