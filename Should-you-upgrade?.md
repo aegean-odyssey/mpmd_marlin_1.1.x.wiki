@@ -83,5 +83,5 @@ _(see [Installing the Firmware](https://github.com/aegean-odyssey/mpmd_marlin_1.
 * There is no support from Monoprice. Upgrading your firmware likely voids any warranty 
 that comes with the printer.
 
-Despite these "Cons", we believe this open-source alternative is worthwhile. Naturally, the choice is yours.
+Despite these ___Cons___, we believe this open-source alternative is worthwhile. Naturally, the choice is yours.
 To give it a try. please see the wiki page, [Quick Start](Quick-Start), for instructions.
