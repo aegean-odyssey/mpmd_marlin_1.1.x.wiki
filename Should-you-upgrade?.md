@@ -84,4 +84,4 @@ _(see [Installing the Firmware](https://github.com/aegean-odyssey/mpmd_marlin_1.
 that comes with the printer.
 
 Despite these "Cons", we believe this open-source alternative is worthwhile. Naturally, the choice is yours.
-To give it a try. please see the wiki page, [Quick-Start](https://github.com/aegean-odyssey/mpmd_marlin_1.1.x/wiki/Quick-Start), for instructions.
+To give it a try. please see the wiki page, [Quick Start](Quick-Start), for instructions.
