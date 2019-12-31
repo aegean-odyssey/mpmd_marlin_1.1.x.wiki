@@ -111,30 +111,30 @@ command uses M988/M989 to record the results of the entire calibration process.)
 
  •[G29:&nbsp;Bed&nbsp;Leveling&nbsp;(Automatic)&nbsp;](http://marlinfw.org/docs/gcode/G029-abl.html) 
 ```gcode
-G29 P0           ; auto bed level, adjust for height (Z) only (same as G33 P1)
+G29 P0     ; auto bed level, adjust for height (Z) only (same as G33 P1)
 ```
  •[M0‑M1:&nbsp;Unconditional&nbsp;stop&nbsp;](http://marlinfw.org/docs/gcode/M000-M001.html)
 ```gcode
-M0 ...           ; uses the pushbutton LED for user input:
-M1 ...           ; blue flashing -- waiting for user (press to continue)
+M0 ...     ; uses the pushbutton LED for user input:
+M1 ...     ; blue flashing -- waiting for user (press to continue)
 ```
  •[M20:&nbsp;List&nbsp;SD&nbsp;Card&nbsp;](http://marlinfw.org/docs/gcode/M020.html)
 ```gcode
-M20 P1           ; list SD card contents using long file names
+M20 P1     ; list SD card contents using long file names
 ```
  •[M106:&nbsp;Set&nbsp;Fan&nbsp;Speed&nbsp;](http://marlinfw.org/docs/gcode/M106.html)<br/>
  •[M107:&nbsp;Fan&nbsp;Off&nbsp;](http://marlinfw.org/docs/gcode/M107.html) 
 ```gcode
-M106 ...         ; not available with the "auto-control" fan variant of firmware (-ACfan)  
-M107             ; i.e., available with the "part-cooling" fan variant of firmware (-PCfan)
+M106 ...   ; not available with the "auto-control" fan variant of firmware (-ACfan)  
+M107       ; i.e., available with the "part-cooling" fan variant of firmware (-PCfan)
 ```
  •[M115:&nbsp;Firmware&nbsp;Info&nbsp;](http://marlinfw.org/docs/gcode/M115.html)
 ```gcode
-M115             ; also shows version, release, compile-time options, build date
+M115       ; also shows version, release, compile-time options, build date
 ```
  •[M117:&nbsp;Set&nbsp;LCD&nbsp;Message&nbsp;](http://marlinfw.org/docs/gcode/M117.html)
 ```gcode
-M117 ...         ;  non-functional on the LCD - the command is ignored
+M117 ...   ;  non-functional on the LCD - the command is ignored
 ```
  •[M118:&nbsp;Serial&nbsp;print&nbsp;](http://marlinfw.org/docs/gcode/M118.html) 
 ```gcode
@@ -142,10 +142,10 @@ M118 {<string>}  ; send a control string ({<string>}) to the LCD
 ```
  •[M600:&nbsp;Filament&nbsp;Change&nbsp;](http://marlinfw.org/docs/gcode/M600.html) 
 ```gcode
-M600 ...         ; uses the pushbutton LED for user input:
-                 ; cyan flashing -- waiting for user to insert filament (press to continue)
-                 ; yellow flashing -- waiting for user before re-heating nozzle (press to continue)
-                 ; yellow solid -- nozzle re-heating, please stand-by
+M600 ...   ; uses the pushbutton LED for user input:
+           ; cyan flashing -- waiting for user to insert filament (press to continue)
+           ; yellow flashing -- waiting for user before re-heating nozzle (press to continue)
+           ; yellow solid -- nozzle re-heating, please stand-by
 ```
  •M988:&nbsp;Open&nbsp;Capture&nbsp;File&nbsp; 
 ```gcode
@@ -153,6 +153,6 @@ M988 <filename>  ; open an output log file in the root directory (DOS 8.3 format
 ```
  •M989:&nbsp;Close&nbsp;Capture&nbsp;File&nbsp; 
 ```gcode
-M989              ; close an open output log file
-M989 P1           ; close and delete an open output log file
+M989        ; close an open output log file
+M989 P1     ; close and delete an open output log file
 ```
