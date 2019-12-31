@@ -8,9 +8,9 @@ Install the firmware
 * delete the file, fcupdate.flg
 
 
+### Formatting a Compatible SD Card
 
-
-### Format a micro SD card
+Format a micro SD card
 
 * *more details belong here... for now,*
 
