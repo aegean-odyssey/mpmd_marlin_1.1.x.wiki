@@ -6,23 +6,29 @@
 __an open-source upgrade for the Monoprice MP Mini Delta 3d printer__
 
 [```Latest Release```](https://github.com/aegean-odyssey/mpmd_marlin_1.1.x/releases/latest)
-[```Quick Start```](https://github.com/aegean-odyssey/mpmd_marlin_1.1.x/wiki/Quick-Start)
+[```Quick Start```](Quick-Start)
 
 <img alg="Monoprice Mini Delta" height="240" align="left" 
  src="https://github.com/aegean-odyssey/PrusaSlicer-settings/blob/master/Monoprice_MiniDelta.png" />
 
-The mpmd_marlin_1.1.x project is a port of the very popular [Marlin firmware](https://www.marlinfw.org). This port, from Aegean Odyssey, specifically targets the 32-bit motherboard found in the [Monoprice MP Mini Delta 3d printer](https://www.monoprice.com/product?p_id=21666). It is Marlin firmware tailored to the strengths and weaknesses of the Mini Delta.
+The mpmd_marlin_1.1.x project is a port of the very popular [Marlin firmware](https://www.marlinfw.org).
+This port, from Aegean Odyssey, specifically targets the 32-bit motherboard found in the [Monoprice MP 
+Mini Delta 3d printer](https://www.monoprice.com/product?p_id=21666). It is Marlin firmware tailored to
+the strengths and weaknesses of the Mini Delta.
 
-> **PLEASE NOTE**: mpmd_marlin_1.1.x is a work in progress. There is a great deal of experimenting, testing, and refinement in the works. Though the firmware seems to work well, it is largely untested -- ***use at your own risk***.
+> **PLEASE NOTE**: mpmd_marlin_1.1.x is a work in progress. There is a great deal of experimenting,
+testing, and refinement in the works. Though the firmware seems to work well, it is largely untested
+-- ***use at your own risk***.
 <br clear="both"/>
 
 ### Should you upgrade?
 
 I'd like to say everyone with a Monoprice MP Mini Delta should try this firmware upgrade, 
-but it is not for everyone. Follow the link, ["Should you upgrade?"](https://github.com/aegean-odyssey/mpmd_marlin_1.1.x/wiki/Should-you-upgrade%3f), for information to help you decide.
+but it is not for everyone. Follow the link, ["Should you upgrade?"](Should-you-upgrade%3f),
+for information to help you decide.
 
 We believe this open-source alternative is worthwhile. Naturally, the choice is yours.
-To give it a try. please see the wiki page, ["Quick Start"](https://github.com/aegean-odyssey/mpmd_marlin_1.1.x/wiki/Quick-Start), for instructions.
+To give it a try. please see the wiki page, ["Quick Start"](Quick-Start), for instructions.
 
 ### Why another Marlin port?
 
