@@ -4,7 +4,7 @@ Once installed, the mpmd_marlin_1.1x firmware requires an initial calibration.
 This calibration process can be executed in two ways, with a serial terminal 
 program via the USB port or directly on the printer via a micro SD card:
 
-### via the USB port
+#### via the USB port
 
 * calibrate the machine parameters
 ```gcode
@@ -27,7 +27,7 @@ M851 Z0.450 ; machine specific offset
 M500        ; save
 ```
 
-### via the SD card
+#### via the SD card
 
 The setup_gcode folder contains a set of "command" (gcode) files that 
 extend the capabilities of the printer. Place these files on the micro
