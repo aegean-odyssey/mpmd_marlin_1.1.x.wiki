@@ -12,7 +12,7 @@ The mpmd_marlin_1.1.x project is a port of the very popular [Marlin firmware](ht
 ### Should you upgrade?
 
 I'd like to say everyone with a Monoprice MP Mini Delta should try this firmware upgrade, 
-BUT it is not for everyone. Follow the link, ["Should you upgrade?"](https://github.com/aegean-odyssey/mpmd_marlin_1.1.x/wiki/Should-you-upgrade%3f), for information to help you decide.
+but it is not for everyone. Follow the link, ["Should you upgrade?"](https://github.com/aegean-odyssey/mpmd_marlin_1.1.x/wiki/Should-you-upgrade%3f), for information to help you decide.
 
 We believe this open-source alternative is worthwhile. Naturally, the choice is yours.
 To give it a try. please see the wiki page, ["Quick Start"](https://github.com/aegean-odyssey/mpmd_marlin_1.1.x/wiki/Quick-Start), for instructions.
@@ -23,4 +23,4 @@ It all began with my effort to understand the build process for the [Marlin4MPMD
 
 The mpmd_marlin-1.1.x project is the result.
 
-**BTW**, the mpmd_marlin_1.1.x project would not be possible without the extensive information curated by @mcheah in the Marlin4MPMD source code and at the Marlin4MPMD GitHub repository ([mcheah/Marlin4MPMD](https://github.com/mcheah/Marlin4MPMD)).
+By the way, the mpmd_marlin_1.1.x project would not be possible without the extensive information curated by @mcheah in the Marlin4MPMD source code and at the Marlin4MPMD GitHub repository ([mcheah/Marlin4MPMD](https://github.com/mcheah/Marlin4MPMD)).
