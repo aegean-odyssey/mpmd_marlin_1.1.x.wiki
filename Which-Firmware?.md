@@ -43,7 +43,5 @@ heat the hot end and the heated bed at the same time. With a larger
 120W (10A@12v) power supply, this restriction does not existed. To
 accommodate both scenarios, we've two variations of firmware:
 
-```
-* -05Alimit - for use with a 60W (5A@12v) power adapter
-* -10Alimit - for use with a 120W (10A@12v) power adapter
-```
+* ```-05Alimit - for use with a 60W (5A@12v) power adapter```
+* ```-10Alimit - for use with a 120W (10A@12v) power adapter```
