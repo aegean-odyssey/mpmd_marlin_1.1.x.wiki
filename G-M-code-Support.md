@@ -1,108 +1,158 @@
-The mpmd_marlin_1.1.x project/firmware supports many of Marlin's G/M-codes. 
-Also, the firmware incorporates a few changes and additions, as noted below.
+The mpmd_marlin_1.1.x firmware supports many of Marlin's G/M-codes, as well as a few
+additional commands and extra capabilities. Most debugging features and commands, though,
+are disabled. The EMERGENCY_PARSER feature of Marlin is enabled -- with a side-effect 
+being that commands must be entered in upper case (e.g. M30 or G1, not m30 or g1).
+
+We list the supported commands, below.
 
 ### Marlin Index
+Here is a list of the G/M-codes supported by the mpmd_marlin_1.1.x firmware. Each code in
+the list links to the official Marlin G-code documentation.
 
- •[G0‑G1: Linear Move ](http://marlinfw.org/docs/gcode/G000-G001.html) 
- •[G2‑G3: Controlled Arc Move ](http://marlinfw.org/docs/gcode/G002-G003.html) 
- •[G4: Dwell ](http://marlinfw.org/docs/gcode/G004.html) 
- •[G27: Park toolhead ](http://marlinfw.org/docs/gcode/G027.html) 
- •[G28: Auto Home ](http://marlinfw.org/docs/gcode/G028.html) 
- •[G29: Bed Leveling (Automatic) ](http://marlinfw.org/docs/gcode/G029-abl.html) 
- •[G30: Single Z‑Probe ](http://marlinfw.org/docs/gcode/G030.html) 
- •[G33: Delta Auto Calibration ](http://marlinfw.org/docs/gcode/G033.html) 
- •[G90: Absolute Positioning ](http://marlinfw.org/docs/gcode/G090.html) 
- •[G91: Relative Positioning ](http://marlinfw.org/docs/gcode/G091.html) 
- •[M0‑M1: Unconditional stop ](http://marlinfw.org/docs/gcode/M000-M001.html) 
- •[M16: Expected Printer Check ](http://marlinfw.org/docs/gcode/M016.html) 
- •[M17: Enable Steppers ](http://marlinfw.org/docs/gcode/M017.html) 
- •[M18‑M84: Disable steppers ](http://marlinfw.org/docs/gcode/M018.html) 
- •[M20: List SD Card ](http://marlinfw.org/docs/gcode/M020.html) 
- •[M21: Init SD card ](http://marlinfw.org/docs/gcode/M021.html) 
- •[M22: Release SD card ](http://marlinfw.org/docs/gcode/M022.html) 
- •[M23: Select SD file ](http://marlinfw.org/docs/gcode/M023.html) 
- •[M24: Start or Resume SD print ](http://marlinfw.org/docs/gcode/M024.html) 
- •[M25: Pause SD print ](http://marlinfw.org/docs/gcode/M025.html) 
- •[M26: Set SD position ](http://marlinfw.org/docs/gcode/M026.html) 
- •[M27: Report SD print status ](http://marlinfw.org/docs/gcode/M027.html) 
- •[M28: Start SD write ](http://marlinfw.org/docs/gcode/M028.html) 
- •[M29: Stop SD write ](http://marlinfw.org/docs/gcode/M029.html) 
- •[M30: Delete SD file ](http://marlinfw.org/docs/gcode/M030.html) 
- •[M31: Print time ](http://marlinfw.org/docs/gcode/M031.html) 
- •[M32: Select and Start ](http://marlinfw.org/docs/gcode/M032.html) 
- •[M33: Get Long Path ](http://marlinfw.org/docs/gcode/M033.html) 
- •[M73: Set Print Progress ](http://marlinfw.org/docs/gcode/M073.html) 
- •[M75: Start Print Job Timer ](http://marlinfw.org/docs/gcode/M075.html) 
- •[M76: Pause Print Job ](http://marlinfw.org/docs/gcode/M076.html) 
- •[M77: Stop Print Job Timer ](http://marlinfw.org/docs/gcode/M077.html) 
- •[M81: Power Off ](http://marlinfw.org/docs/gcode/M081.html) 
- •[M82: E Absolute ](http://marlinfw.org/docs/gcode/M082.html) 
- •[M83: E Relative ](http://marlinfw.org/docs/gcode/M083.html) 
- •[M92: Set Axis Steps‑per‑unit ](http://marlinfw.org/docs/gcode/M092.html) 
- •[M104: Set Hotend Temperature ](http://marlinfw.org/docs/gcode/M104.html) 
- •[M105: Report Temperatures ](http://marlinfw.org/docs/gcode/M105.html) 
- •[M106: Set Fan Speed ](http://marlinfw.org/docs/gcode/M106.html) 
- •[M107: Fan Off ](http://marlinfw.org/docs/gcode/M107.html) 
- •[M108: Break and Continue ](http://marlinfw.org/docs/gcode/M108.html) 
- •[M109: Wait for Hotend Temperature ](http://marlinfw.org/docs/gcode/M109.html) 
- •[M110: Set Line Number ](http://marlinfw.org/docs/gcode/M110.html) 
- •[M111: Debug Level ](http://marlinfw.org/docs/gcode/M111.html) 
- •[M112: Emergency Stop ](http://marlinfw.org/docs/gcode/M112.html) 
- •[M113: Host Keepalive ](http://marlinfw.org/docs/gcode/M113.html) 
- •[M114: Get Current Position ](http://marlinfw.org/docs/gcode/M114.html) 
- •[M115: Firmware Info ](http://marlinfw.org/docs/gcode/M115.html) 
- •[M117: Set LCD Message ](http://marlinfw.org/docs/gcode/M117.html) 
- •[M118: Serial print ](http://marlinfw.org/docs/gcode/M118.html) 
- •[M119: Endstop States ](http://marlinfw.org/docs/gcode/M119.html) 
- •[M125: Park Head ](http://marlinfw.org/docs/gcode/M125.html)
- •[M140: Set Bed Temperature ](http://marlinfw.org/docs/gcode/M140.html) 
- •[M155: Temperature Auto‑Report ](http://marlinfw.org/docs/gcode/M155.html) 
- •[M190: Wait for Bed Temperature ](http://marlinfw.org/docs/gcode/M190.html) 
- •[M201: Set Print Max Acceleration ](http://marlinfw.org/docs/gcode/M201.html) 
- •[M203: Set Max Feedrate ](http://marlinfw.org/docs/gcode/M203.html) 
- •[M204: Set Starting Acceleration ](http://marlinfw.org/docs/gcode/M204.html) 
- •[M205: Set Advanced Settings ](http://marlinfw.org/docs/gcode/M205.html) 
- •[M211: Set Advanced Settings ](http://marlinfw.org/docs/gcode/M205.html) 
- •[M220: Software Endstops ](http://marlinfw.org/docs/gcode/M211.html) 
- •[M221: Set Flow Percentage ](http://marlinfw.org/docs/gcode/M221.html) 
- •[M301: Set Hotend PID ](http://marlinfw.org/docs/gcode/M301.html) 
- •[M302: Cold Extrude ](http://marlinfw.org/docs/gcode/M302.html) 
- •[M303: PID autotune ](http://marlinfw.org/docs/gcode/M303.html) 
- •[M304: Set Bed PID ](http://marlinfw.org/docs/gcode/M304.html) 
- •[M400: Finish Moves ](http://marlinfw.org/docs/gcode/M400.html) 
- •[M401: Deploy Probe ](http://marlinfw.org/docs/gcode/M401.html) 
- •[M402: Stow Probe ](http://marlinfw.org/docs/gcode/M402.html) 
- •[M410: Quickstop ](http://marlinfw.org/docs/gcode/M410.html) 
- •[M420: Bed Leveling State ](http://marlinfw.org/docs/gcode/M420.html) 
- •[M428: Home Offsets Here ](http://marlinfw.org/docs/gcode/M428.html) 
- •[M500: Save Settings ](http://marlinfw.org/docs/gcode/M500.html) 
- •[M501: Restore Settings ](http://marlinfw.org/docs/gcode/M501.html) 
- •[M502: Factory Reset ](http://marlinfw.org/docs/gcode/M502.html) 
- •[M503: Report Settings ](http://marlinfw.org/docs/gcode/M503.html) 
- •[M504: Validate EEPROM contents ](http://marlinfw.org/docs/gcode/M504.html) 
- •[M524: Abort SD print ](http://marlinfw.org/docs/gcode/M524.html) 
- •[M600: Filament Change ](http://marlinfw.org/docs/gcode/M600.html) 
- •[M603: Configure Filament Change ](http://marlinfw.org/docs/gcode/M603.html) 
- •[M665: Delta Configuration ](http://marlinfw.org/docs/gcode/M665.html) 
- •[M666: Set Delta endstop adjustments ](http://marlinfw.org/docs/gcode/M666.html) 
- •[M851: XYZ Probe Offset ](http://marlinfw.org/docs/gcode/M851.html) 
- •[M928: Start SD Logging ](http://marlinfw.org/docs/gcode/M928.html) 
- •[M999: STOP Restart ](http://marlinfw.org/docs/gcode/M999.html) 
+ •[G0‑G1:&nbsp;Linear&nbsp;Move&nbsp;](http://marlinfw.org/docs/gcode/G000-G001.html) 
+ •[G2‑G3:&nbsp;Controlled&nbsp;Arc&nbsp;Move&nbsp;](http://marlinfw.org/docs/gcode/G002-G003.html) 
+ •[G4:&nbsp;Dwell&nbsp;](http://marlinfw.org/docs/gcode/G004.html) 
+ •[G27:&nbsp;Park&nbsp;toolhead&nbsp;](http://marlinfw.org/docs/gcode/G027.html) 
+ •[G28:&nbsp;Auto&nbsp;Home&nbsp;](http://marlinfw.org/docs/gcode/G028.html) 
+ •[G29:&nbsp;Bed&nbsp;Leveling&nbsp;(Automatic)&nbsp;](http://marlinfw.org/docs/gcode/G029-abl.html) 
+ •[G30:&nbsp;Single&nbsp;Z‑Probe&nbsp;](http://marlinfw.org/docs/gcode/G030.html) 
+ •[G33:&nbsp;Delta&nbsp;Auto&nbsp;Calibration&nbsp;](http://marlinfw.org/docs/gcode/G033.html) 
+ •[G90:&nbsp;Absolute&nbsp;Positioning&nbsp;](http://marlinfw.org/docs/gcode/G090.html) 
+ •[G91:&nbsp;Relative&nbsp;Positioning&nbsp;](http://marlinfw.org/docs/gcode/G091.html) 
+ •[M0‑M1:&nbsp;Unconditional&nbsp;stop&nbsp;](http://marlinfw.org/docs/gcode/M000-M001.html) 
+ •[M16:&nbsp;Expected&nbsp;Printer&nbsp;Check&nbsp;](http://marlinfw.org/docs/gcode/M016.html) 
+ •[M17:&nbsp;Enable&nbsp;Steppers&nbsp;](http://marlinfw.org/docs/gcode/M017.html) 
+ •[M18‑M84:&nbsp;Disable&nbsp;steppers&nbsp;](http://marlinfw.org/docs/gcode/M018.html) 
+ •[M20:&nbsp;List&nbsp;SD&nbsp;Card&nbsp;](http://marlinfw.org/docs/gcode/M020.html) 
+ •[M21:&nbsp;Init&nbsp;SD&nbsp;card&nbsp;](http://marlinfw.org/docs/gcode/M021.html) 
+ •[M22:&nbsp;Release&nbsp;SD&nbsp;card&nbsp;](http://marlinfw.org/docs/gcode/M022.html) 
+ •[M23:&nbsp;Select&nbsp;SD&nbsp;file&nbsp;](http://marlinfw.org/docs/gcode/M023.html) 
+ •[M24:&nbsp;Start&nbsp;or&nbsp;Resume&nbsp;SD&nbsp;print&nbsp;](http://marlinfw.org/docs/gcode/M024.html) 
+ •[M25:&nbsp;Pause&nbsp;SD&nbsp;print&nbsp;](http://marlinfw.org/docs/gcode/M025.html) 
+ •[M26:&nbsp;Set&nbsp;SD&nbsp;position&nbsp;](http://marlinfw.org/docs/gcode/M026.html) 
+ •[M27:&nbsp;Report&nbsp;SD&nbsp;print&nbsp;status&nbsp;](http://marlinfw.org/docs/gcode/M027.html) 
+ •[M28:&nbsp;Start&nbsp;SD&nbsp;write&nbsp;](http://marlinfw.org/docs/gcode/M028.html) 
+ •[M29:&nbsp;Stop&nbsp;SD&nbsp;write&nbsp;](http://marlinfw.org/docs/gcode/M029.html) 
+ •[M30:&nbsp;Delete&nbsp;SD&nbsp;file&nbsp;](http://marlinfw.org/docs/gcode/M030.html) 
+ •[M31:&nbsp;Print&nbsp;time&nbsp;](http://marlinfw.org/docs/gcode/M031.html) 
+ •[M32:&nbsp;Select&nbsp;and&nbsp;Start&nbsp;](http://marlinfw.org/docs/gcode/M032.html) 
+ •[M33:&nbsp;Get&nbsp;Long&nbsp;Path&nbsp;](http://marlinfw.org/docs/gcode/M033.html) 
+ •[M73:&nbsp;Set&nbsp;Print&nbsp;Progress&nbsp;](http://marlinfw.org/docs/gcode/M073.html) 
+ •[M75:&nbsp;Start&nbsp;Print&nbsp;Job&nbsp;Timer&nbsp;](http://marlinfw.org/docs/gcode/M075.html) 
+ •[M76:&nbsp;Pause&nbsp;Print&nbsp;Job&nbsp;](http://marlinfw.org/docs/gcode/M076.html) 
+ •[M77:&nbsp;Stop&nbsp;Print&nbsp;Job&nbsp;Timer&nbsp;](http://marlinfw.org/docs/gcode/M077.html) 
+ •[M81:&nbsp;Power&nbsp;Off&nbsp;](http://marlinfw.org/docs/gcode/M081.html) 
+ •[M82:&nbsp;E&nbsp;Absolute&nbsp;](http://marlinfw.org/docs/gcode/M082.html) 
+ •[M83:&nbsp;E&nbsp;Relative&nbsp;](http://marlinfw.org/docs/gcode/M083.html) 
+ •[M92:&nbsp;Set&nbsp;Axis&nbsp;Steps‑per‑unit&nbsp;](http://marlinfw.org/docs/gcode/M092.html) 
+ •[M104:&nbsp;Set&nbsp;Hotend&nbsp;Temperature&nbsp;](http://marlinfw.org/docs/gcode/M104.html) 
+ •[M105:&nbsp;Report&nbsp;Temperatures&nbsp;](http://marlinfw.org/docs/gcode/M105.html) 
+ •[M106:&nbsp;Set&nbsp;Fan&nbsp;Speed&nbsp;](http://marlinfw.org/docs/gcode/M106.html) 
+ •[M107:&nbsp;Fan&nbsp;Off&nbsp;](http://marlinfw.org/docs/gcode/M107.html) 
+ •[M108:&nbsp;Break&nbsp;and&nbsp;Continue&nbsp;](http://marlinfw.org/docs/gcode/M108.html) 
+ •[M109:&nbsp;Wait&nbsp;for&nbsp;Hotend&nbsp;Temperature&nbsp;](http://marlinfw.org/docs/gcode/M109.html) 
+ •[M110:&nbsp;Set&nbsp;Line&nbsp;Number&nbsp;](http://marlinfw.org/docs/gcode/M110.html) 
+ •[M111:&nbsp;Debug&nbsp;Level&nbsp;](http://marlinfw.org/docs/gcode/M111.html) 
+ •[M112:&nbsp;Emergency&nbsp;Stop&nbsp;](http://marlinfw.org/docs/gcode/M112.html) 
+ •[M113:&nbsp;Host&nbsp;Keepalive&nbsp;](http://marlinfw.org/docs/gcode/M113.html) 
+ •[M114:&nbsp;Get&nbsp;Current&nbsp;Position&nbsp;](http://marlinfw.org/docs/gcode/M114.html) 
+ •[M115:&nbsp;Firmware&nbsp;Info&nbsp;](http://marlinfw.org/docs/gcode/M115.html) 
+ •[M117:&nbsp;Set&nbsp;LCD&nbsp;Message&nbsp;](http://marlinfw.org/docs/gcode/M117.html) 
+ •[M118:&nbsp;Serial&nbsp;print&nbsp;](http://marlinfw.org/docs/gcode/M118.html) 
+ •[M119:&nbsp;Endstop&nbsp;States&nbsp;](http://marlinfw.org/docs/gcode/M119.html) 
+ •[M125:&nbsp;Park&nbsp;Head&nbsp;](http://marlinfw.org/docs/gcode/M125.html)
+ •[M140:&nbsp;Set&nbsp;Bed&nbsp;Temperature&nbsp;](http://marlinfw.org/docs/gcode/M140.html) 
+ •[M155:&nbsp;Temperature&nbsp;Auto‑Report&nbsp;](http://marlinfw.org/docs/gcode/M155.html) 
+ •[M190:&nbsp;Wait&nbsp;for&nbsp;Bed&nbsp;Temperature&nbsp;](http://marlinfw.org/docs/gcode/M190.html) 
+ •[M201:&nbsp;Set&nbsp;Print&nbsp;Max&nbsp;Acceleration&nbsp;](http://marlinfw.org/docs/gcode/M201.html) 
+ •[M203:&nbsp;Set&nbsp;Max&nbsp;Feedrate&nbsp;](http://marlinfw.org/docs/gcode/M203.html) 
+ •[M204:&nbsp;Set&nbsp;Starting&nbsp;Acceleration&nbsp;](http://marlinfw.org/docs/gcode/M204.html) 
+ •[M205:&nbsp;Set&nbsp;Advanced&nbsp;Settings&nbsp;](http://marlinfw.org/docs/gcode/M205.html) 
+ •[M211:&nbsp;Software&nbsp;Endstops&nbsp;](http://marlinfw.org/docs/gcode/M211.html) 
+ •[M220:&nbsp;Set&nbsp;Feedrate&nbsp;Percentage&nbsp;](http://marlinfw.org/docs/gcode/M220.html) 
+ •[M221:&nbsp;Set&nbsp;Flow&nbsp;Percentage&nbsp;](http://marlinfw.org/docs/gcode/M221.html) 
+ •[M301:&nbsp;Set&nbsp;Hotend&nbsp;PID&nbsp;](http://marlinfw.org/docs/gcode/M301.html) 
+ •[M302:&nbsp;Cold&nbsp;Extrude&nbsp;](http://marlinfw.org/docs/gcode/M302.html) 
+ •[M303:&nbsp;PID&nbsp;autotune&nbsp;](http://marlinfw.org/docs/gcode/M303.html) 
+ •[M304:&nbsp;Set&nbsp;Bed&nbsp;PID&nbsp;](http://marlinfw.org/docs/gcode/M304.html) 
+ •[M400:&nbsp;Finish&nbsp;Moves&nbsp;](http://marlinfw.org/docs/gcode/M400.html) 
+ •[M401:&nbsp;Deploy&nbsp;Probe&nbsp;](http://marlinfw.org/docs/gcode/M401.html) 
+ •[M402:&nbsp;Stow&nbsp;Probe&nbsp;](http://marlinfw.org/docs/gcode/M402.html) 
+ •[M410:&nbsp;Quickstop&nbsp;](http://marlinfw.org/docs/gcode/M410.html) 
+ •[M420:&nbsp;Bed&nbsp;Leveling&nbsp;State ](http://marlinfw.org/docs/gcode/M420.html) 
+ •[M500:&nbsp;Save Settings&nbsp;](http://marlinfw.org/docs/gcode/M500.html) 
+ •[M501:&nbsp;Restore&nbsp;Settings&nbsp;](http://marlinfw.org/docs/gcode/M501.html) 
+ •[M502:&nbsp;Factory&nbsp;Reset&nbsp;](http://marlinfw.org/docs/gcode/M502.html) 
+ •[M503:&nbsp;Report&nbsp;Settings&nbsp;](http://marlinfw.org/docs/gcode/M503.html) 
+ •[M504:&nbsp;Validate&nbsp;EEPROM&nbsp;contents&nbsp;](http://marlinfw.org/docs/gcode/M504.html) 
+ •[M524:&nbsp;Abort&nbsp;SD&nbsp;print&nbsp;](http://marlinfw.org/docs/gcode/M524.html) 
+ •[M600:&nbsp;Filament&nbsp;Change&nbsp;](http://marlinfw.org/docs/gcode/M600.html) 
+ •[M603:&nbsp;Configure&nbsp;Filament&nbsp;Change&nbsp;](http://marlinfw.org/docs/gcode/M603.html) 
+ •[M665:&nbsp;Delta&nbsp;Configuration&nbsp;](http://marlinfw.org/docs/gcode/M665.html) 
+ •[M666:&nbsp;Set&nbsp;Delta&nbsp;endstop&nbsp;adjustments&nbsp;](http://marlinfw.org/docs/gcode/M666.html) 
+ •[M851:&nbsp;XYZ&nbsp;Probe&nbsp;Offset&nbsp;](http://marlinfw.org/docs/gcode/M851.html) 
+ •[M928:&nbsp;Start&nbsp;SD&nbsp;Logging&nbsp;](http://marlinfw.org/docs/gcode/M928.html) 
+ •[M999:&nbsp;STOP&nbsp;Restart&nbsp;](http://marlinfw.org/docs/gcode/M999.html) 
 
 
 ### Additions/ Changes
 
-G/M-code|Note
--|-
-`G29 P0` | auto bed level, adjust for height (Z) only
-`M20 P1` | list SD card using long file names
-`M106 ...` | only available with part-cooling fan option
-`M107 ...` | only available with part-cooling fan option
-`M115 ` | also shows version, release, compile-time options, build date
-`M118 {`_<_string_>_`}` | send a control string to the lcd ui
-`M988 `_<_filename_>_ | capture output to file (DOS 8.3 name)
-`M989 [P1]` | close the capture file (P1, delete the file)
-`M0/M1 ...` | use via pushbutton led<br>_blue flashing: waiting for user_
-`M600 ...` | use via pushbutton led _**(untested!)**_<br>_cyan flashing: waiting for user to insert filament;_<br>_yellow flashing: waiting for user to re-heat nozzle;_<br>_yellow solid: nozzle re-heating, please stand-by_
-`M117 ...` | non-functional on lcd (future enhancement?) 
+We've modified some of Marlin's G/M code commands. For the most part, though, our modifications 
+extend a command's capability, but does not change a command's original behavior. The affected
+commands are listed below.
 
+To work around limitations of the LCD/UI, we use the printer's single LED/pushbutton as a simple user interface (UI) for the M0/M1 and M600 commands. During normal operation, a flashing LED indicates that the printer is waiting for input from the user. The user presses the LED/pushbutton to continue.
+
+Codes M988 and M989 are not part of the original Marlin firmware. We've added these codes to 
+provide a mechanism to capture the printer's serial output (in a file on the SD card). This
+capability is useful in creating some of the utility commands. (For example the AUTOCALIBRATE.gcode
+command uses M988/M989 to record the results of the entire calibration process.)
+
+
+ •[G29:&nbsp;Bed&nbsp;Leveling&nbsp;(Automatic)&nbsp;](http://marlinfw.org/docs/gcode/G029-abl.html) 
+```gcode
+G29 P0           ; auto bed level, adjust for height (Z) only (same as G33 P1)
+```
+ •[M0‑M1:&nbsp;Unconditional&nbsp;stop&nbsp;](http://marlinfw.org/docs/gcode/M000-M001.html)
+```gcode
+M0 ...           ; uses the pushbutton LED for user input:
+M1 ...           ; blue flashing -- waiting for user (press to continue)
+```
+ •[M20:&nbsp;List&nbsp;SD&nbsp;Card&nbsp;](http://marlinfw.org/docs/gcode/M020.html)
+```gcode
+M20 P1           ; list SD card contents using long file names
+```
+ •[M106:&nbsp;Set&nbsp;Fan&nbsp;Speed&nbsp;](http://marlinfw.org/docs/gcode/M106.html)<br/>
+ •[M107:&nbsp;Fan&nbsp;Off&nbsp;](http://marlinfw.org/docs/gcode/M107.html) 
+```gcode
+M106 ...         ; not available with the "auto-control" fan variant of firmware (-ACfan)  
+M107             ; i.e., available with the "part-cooling" fan variant of firmware (-PCfan)
+```
+ •[M115:&nbsp;Firmware&nbsp;Info&nbsp;](http://marlinfw.org/docs/gcode/M115.html)
+```gcode
+M115             ; also shows version, release, compile-time options, build date
+```
+ •[M117:&nbsp;Set&nbsp;LCD&nbsp;Message&nbsp;](http://marlinfw.org/docs/gcode/M117.html)
+```gcode
+M117 ...         ;  non-functional on the LCD - the command is ignored
+```
+ •[M118:&nbsp;Serial&nbsp;print&nbsp;](http://marlinfw.org/docs/gcode/M118.html) 
+```gcode
+M118 {<string>}  ; send a control string ({<string>}) to the LCD
+```
+ •[M600:&nbsp;Filament&nbsp;Change&nbsp;](http://marlinfw.org/docs/gcode/M600.html) 
+```gcode
+M600 ...         ; uses the pushbutton LED for user input:
+                 ; cyan flashing -- waiting for user to insert filament (press to continue)
+                 ; yellow flashing -- waiting for user before re-heating nozzle (press to continue)
+                 ; yellow solid -- nozzle re-heating, please stand-by
+```
+ •M988:&nbsp;Open&nbsp;Capture&nbsp;File&nbsp; 
+```gcode
+M988 <filename>  ; open an output log file in the root directory (DOS 8.3 format)
+```
+ •M989:&nbsp;Close&nbsp;Capture&nbsp;File&nbsp; 
+```gcode
+M989              ; close an open output log file
+M989 P1           ; close and delete an open output log file
+```
