@@ -25,6 +25,7 @@ onto the Monoprice MP Mini Delta 3d printer. Follow these steps to convert the
 	* create a bed leveling grid, G29 
 	* adjust the probe Z offset, M851
 	* save, M500
+	<br/>_(see [Calibrating the printer](Calibrating_the_printer))_
 
 * __Step 3. Print__
 	* install a (Mini Delta) printer profile in your slicing program 
