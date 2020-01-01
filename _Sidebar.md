@@ -1,6 +1,5 @@
-<img alt="Marlin logo" height="60" align="right"
+<img alt="Marlin logo" height="66" align="right"
  src="https://github.com/MarlinFirmware/Marlin/blob/2.0.x/buildroot/share/pixmaps/logo/marlin.svg" />
-### &nbsp;
 ## [Home](https://github.com/aegean-odyssey/mpmd_marlin_1.1.x/wiki/)
 * __[Quick Start](Quick-Start)__
 * __[Should you upgrade?](Should-you-upgrade%3f)__
