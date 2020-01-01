@@ -1,4 +1,4 @@
-## [mpmd_marlin_1.1.x](https://github.com/aegean-odyssey/mpmd_marlin_1.1.x/wiki/)
+## [mpmd_marlin_1.1.x](https://github.com/aegean-odyssey/mpmd_marlin_1.1.x)
 __&bullet; [Home](Home)__<br/><br/>
 __&bullet; [Quick Start](Quick-Start)__<br/>
 __&bullet; [Should you upgrade?](Should-you-upgrade%3f)__<br/>
