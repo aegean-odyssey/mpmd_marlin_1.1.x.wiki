@@ -2,7 +2,7 @@
 
 Here is an overview of the process to install the mpmd_marlin_1.1.x firmware 
 onto the Monoprice MP Mini Delta 3d printer. Follow these steps to convert the
-"stock" Mini Delta printer to an "open-source" Mini Delta printer.
+"stock" Mini Delta printer into an "open-source" Mini Delta printer.
 
 * __Step 1. Install the firmware__
 	_(see [Installing the firmware](Installing-the-firmware))_
