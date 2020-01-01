@@ -5,8 +5,8 @@
 # mpmd_marlin_1.1.x
 __an open-source upgrade for the Monoprice MP Mini Delta 3d printer__
 
-[```Latest Release```](https://github.com/aegean-odyssey/mpmd_marlin_1.1.x/releases/latest)
-[```Quick Start```](Quick-Start)
+&nbsp; [```Latest Release```](https://github.com/aegean-odyssey/mpmd_marlin_1.1.x/releases/latest)
+&nbsp; [```Quick Start```](Quick-Start)
 
 <img alg="Monoprice Mini Delta" height="240" align="left" 
  src="https://github.com/aegean-odyssey/PrusaSlicer-settings/blob/master/Monoprice_MiniDelta.png" />
