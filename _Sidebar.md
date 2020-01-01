@@ -9,3 +9,8 @@
 * __[G/M-code Support](G-M-code-Support)__
 * __[Development](Development)__
 * __[Other Resources](Resources)__
+
+&nbsp;
+
+<img alg="Monoprice Mini Delta" height="240" 
+ src="https://github.com/aegean-odyssey/PrusaSlicer-settings/blob/master/Monoprice_MiniDelta.png" />
