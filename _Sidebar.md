@@ -13,3 +13,4 @@
 ### &nbsp;
 <img alg="Monoprice Mini Delta" 
  src="https://github.com/aegean-odyssey/PrusaSlicer-settings/blob/master/Monoprice_MiniDelta.png" />
+### &nbsp;
