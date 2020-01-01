@@ -1,4 +1,4 @@
-<img alt="Marlin logo" height="100" align="right"
+<img alt="Marlin logo" height="60" align="right"
  src="https://github.com/MarlinFirmware/Marlin/blob/2.0.x/buildroot/share/pixmaps/logo/marlin.svg" />
 ### &nbsp;
 ## [Home](https://github.com/aegean-odyssey/mpmd_marlin_1.1.x/wiki/)
