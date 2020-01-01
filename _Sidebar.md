@@ -14,4 +14,3 @@ __&bullet; [Other Resources](Resources)__<br/>
  src="https://github.com/MarlinFirmware/Marlin/blob/2.0.x/buildroot/share/pixmaps/logo/marlin.svg" />
 <img alg="Monoprice Mini Delta" 
  src="https://github.com/aegean-odyssey/PrusaSlicer-settings/blob/master/Monoprice_MiniDelta.png" />
-##### &nbsp;
