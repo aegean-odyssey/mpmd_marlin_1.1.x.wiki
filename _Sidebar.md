@@ -8,8 +8,8 @@
 * __[G/M-code Support](G-M-code-Support)__
 * __[Development](Development)__
 * __[Other Resources](Resources)__
-***
-<img alt="Marlin logo" height="80" align="right"
+
+<img alt="Marlin logo" height="100" align="right"
  src="https://github.com/MarlinFirmware/Marlin/blob/2.0.x/buildroot/share/pixmaps/logo/marlin.svg" />
 <img alg="Monoprice Mini Delta" 
  src="https://github.com/aegean-odyssey/PrusaSlicer-settings/blob/master/Monoprice_MiniDelta.png" />
