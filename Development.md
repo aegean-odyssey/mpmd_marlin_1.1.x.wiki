@@ -21,50 +21,7 @@ For the intrepid maker, hacker, programmer,... here is some information on how t
 * place and run the tool-chain via changeroot or docker virtual machine (VM)
 * use GitHub / Travis-CI for source control, automated builds and deployment
 
-#### Execution
-* ??
-* ??
-* ??
- 
-## The Local Build System
-
-The build system is linux based, specifically [Debian "buster"](https://www.debian.org/releases/buster/) with the following additional packages installed:
-
-*(ARM bare metal compiler, libraries, and tools)*
-
-```sh
-$ apt-get install build-essential gcc-arm-none-eabi binutils-arm-none-eabi 
-$ apt-get install libnewlib-arm-none-eabi libnewlib-dev libstdc++\-arm-none-eabi-newlib 
-$ apt-get install gdb-multiarch openocd telnet emacs-nox
-```
-*(basic git -- for GitHub, ssh, ...)*
-
-```sh
-$ apt-get install git quilt patchutils openssh-client ca-certificates gnupg wget curl
-```
-
-*(optional, but I find useful)*
-
-```sh
-$ apt-get install sudo rename xsltproc picocom zip unzip p7zip-full p7zip-rar
-```
-### Compiling
-
-The "Makefile" documents the entire build process. The default target (make) and the "all" target (make all) are good places to start. The "Makefile" also defines the release number (e.g. RELEASE = 00).
-
-Generate two (2) "firmware.bin" files -- one for use with a 60watt power adapter (05Alimit) and one for use with a 120watt power adapter (10Alimit). 
-
-```sh
-$ make all
-```
-Generate a single "firmware.bin" file with the prevailing configuration of the original Marlin4MPDM source (currently matches the 10Alimit configuration).
-
-```sh
-$ make
-```
-
-## Automated (Travis-CI) Build System
-
+#### Execution Notes
 ### Source Notes
 
 *(excerpt from HAL_stm32.h)*
@@ -179,12 +136,42 @@ $ make
 //
 #define OVERLY_SIMPLISTIC_OUTPUT_LOGGING_HACK  1
 ```
+ 
+## The Local Build System
 
-## More Resources
+The build system is linux based, specifically [Debian "buster"](https://www.debian.org/releases/buster/) with the following additional packages installed:
 
-+ [Marlin4MPMD firmware GitHub](https:/github.com/mcheah/Marlin4MPMD)
-+ [MP Mini Delta (Unofficial) Wiki](https://www.mpminidelta.com)
-+ [Marlin Firmware](https://www.marlinfw.org)
-+ [my Marlin4MPMD port](https://github.com/aegean-odyssey/marlin4mpmd_1.3.3)
-+ [Debian "buster"](https://www.debian.org/releases/buster/)
-+ [STM32CubeF0 (STMicroelectronics)](https://www.st.com/content/st_com/en/products/embedded-software/mcu-mpu-embedded-software/stm32-embedded-software/stm32cube-mcu-mpu-packages/stm32cubef0.html)
+*(ARM bare metal compiler, libraries, and tools)*
+
+```sh
+$ apt-get install build-essential gcc-arm-none-eabi binutils-arm-none-eabi 
+$ apt-get install libnewlib-arm-none-eabi libnewlib-dev libstdc++\-arm-none-eabi-newlib 
+$ apt-get install gdb-multiarch openocd telnet emacs-nox
+```
+*(basic git -- for GitHub, ssh, ...)*
+
+```sh
+$ apt-get install git quilt patchutils openssh-client ca-certificates gnupg wget curl
+```
+
+*(optional, but I find useful)*
+
+```sh
+$ apt-get install sudo rename xsltproc picocom zip unzip p7zip-full p7zip-rar
+```
+### Compiling
+
+The "Makefile" documents the entire build process. The default target (make) and the "all" target (make all) are good places to start. The "Makefile" also defines the release number (e.g. RELEASE = 00).
+
+Generate two (2) "firmware.bin" files -- one for use with a 60watt power adapter (05Alimit) and one for use with a 120watt power adapter (10Alimit). 
+
+```sh
+$ make all
+```
+Generate a single "firmware.bin" file with the prevailing configuration of the original Marlin4MPDM source (currently matches the 10Alimit configuration).
+
+```sh
+$ make
+```
+
+## Automated (Travis-CI) Build System
