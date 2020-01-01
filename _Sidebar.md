@@ -1,3 +1,6 @@
+<img alt="Marlin logo" height="100" align="right"
+ src="https://github.com/MarlinFirmware/Marlin/blob/2.0.x/buildroot/share/pixmaps/logo/marlin.svg" />
+### &nbsp;
 ## [Home](https://github.com/aegean-odyssey/mpmd_marlin_1.1.x/wiki/)
 * __[Quick Start](Quick-Start)__
 * __[Should you upgrade?](Should-you-upgrade%3f)__
@@ -9,7 +12,5 @@
 * __[Development](Development)__
 * __[Other Resources](Resources)__
 
-<img alt="Marlin logo" height="100" align="right"
- src="https://github.com/MarlinFirmware/Marlin/blob/2.0.x/buildroot/share/pixmaps/logo/marlin.svg" />
 <img alg="Monoprice Mini Delta" 
  src="https://github.com/aegean-odyssey/PrusaSlicer-settings/blob/master/Monoprice_MiniDelta.png" />
