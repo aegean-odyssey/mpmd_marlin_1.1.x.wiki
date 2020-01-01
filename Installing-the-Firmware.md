@@ -17,3 +17,6 @@ Format a micro SD card
 
 _Please see [mcheah/Marlin4MPMD](https://github.com/mcheah/Marlin4MPMD) -- the installation procedure is more or less the same._
 
+
+Detailed information about formatting micro SD cards for use with the Monoprice MP Mini
+Delta 3d printer can be found at the mcheah/Marlin4MPMD project. https://github.com/mcheah/Marlin4MPMD/wiki/SD-Cards
