@@ -1,4 +1,4 @@
-# Software Development
+### Software Development
 
 For the intrepid maker, hacker, programmer,... here is some information on how this firmware is being developed.
 
