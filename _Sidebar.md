@@ -8,3 +8,4 @@
 * __[Configuring a Print](Configuring-a-Print)__
 * __[G/M-code Support](G-M-code-Support)__
 * __[Development](Development)__
+* __[Other Resources](Resources)__
