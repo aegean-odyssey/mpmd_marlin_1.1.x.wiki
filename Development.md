@@ -3,22 +3,27 @@ For the intrepid maker, hacker, programmer,... here is some information on how t
 
 ## A "Porting" Plan
 
-* Objectives
-  * minimal changes to the original Marlin source code
-  * preserve Marlin functionality and behaviors
-  * ___explicitly___ document and control the build process
-  * create an "optimal" port for Monoprice MP Mini Delta
-  * command-line build, automated build process
-* Strategy
-  * use make and a single Makefile to ___explicitly___ document and control the build process
-  * no changes to the original Marlin source, create a separate directory to hold modified Marlin source files
-  * no changes to the CPU SDK (STM32Cube), create a separate directory to hold SDK changes and customizations
-  * place and run the tool-chain via changeroot or docker virtual machine (VM)
-  * use GitHub / Travis-CI for source control, automated builds and deployment
-* Execution
-  *
-  *
-  *
+#### Objectives
+* minimal changes to the original Marlin source code
+* preserve Marlin functionality and behaviors
+* ___explicitly___ document and control the build process
+* create an "optimal" port for Monoprice MP Mini Delta
+* command-line build, automated build process
+
+#### Strategy
+* use make and a single Makefile to ___explicitly___ document and control the build process
+* no changes to the original Marlin source, create a separate directory to hold modified Marlin source files
+* no changes to the CPU SDK (STM32Cube), create a separate directory to hold SDK changes and customizations
+* to limit changes to Marlin source files, use an "always_include.h" header file to help 
+  "re-map" Marlin's "AVR-ness" to "STM32F0" processor family
+* to limit changes to Marlin source files, use empty header files to satisfy included Arduino library header files  
+* place and run the tool-chain via changeroot or docker virtual machine (VM)
+* use GitHub / Travis-CI for source control, automated builds and deployment
+
+#### Execution
+* ??
+* ??
+* ??
  
 ## The Local Build System
 
