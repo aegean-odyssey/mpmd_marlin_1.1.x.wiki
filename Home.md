@@ -1,16 +1,16 @@
-
+<!--
 <img alt="Marlin logo" height="100" align="right"
  src="https://github.com/MarlinFirmware/Marlin/blob/2.0.x/buildroot/share/pixmaps/logo/marlin.svg" />
-
+-->
 # mpmd_marlin_1.1.x
 __an open-source upgrade for the Monoprice MP Mini Delta 3d printer__
 
 &nbsp; [```Latest Release```](https://github.com/aegean-odyssey/mpmd_marlin_1.1.x/releases/latest)
 &nbsp; [```Quick Start```](Quick-Start)
-
+<!--
 <img alg="Monoprice Mini Delta" height="240" align="left" 
  src="https://github.com/aegean-odyssey/PrusaSlicer-settings/blob/master/Monoprice_MiniDelta.png" />
-
+-->
 The mpmd_marlin_1.1.x project is a port of the very popular [Marlin firmware](https://www.marlinfw.org).
 This port, from Aegean Odyssey, specifically targets the 32-bit motherboard found in the [Monoprice MP 
 Mini Delta 3d printer](https://www.monoprice.com/product?p_id=21666). It is Marlin firmware tailored to
