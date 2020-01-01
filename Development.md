@@ -26,6 +26,9 @@ For the intrepid maker, hacker, programmer,... here is some information on how t
 * use GitHub / Travis-CI for source control, automated builds and deployment
 
 #### Execution Notes
+
+* *more details belong here...*
+
 ### Source Notes
 
 *(excerpt from HAL_stm32.h)*
@@ -179,3 +182,5 @@ $ make
 ```
 
 ## Automated (Travis-CI) Build System
+
+* *more details belong here...*
