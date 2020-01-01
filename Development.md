@@ -1,9 +1,10 @@
-### Software Development
-* [A Marlin "Porting" Plan"](#a-porting-plan)
-* [The Local Build System](#the-local-build-system)
-* [Automated Builds, Travis-CI](#automated-travis-ci-build-system)
-
 For the intrepid maker, hacker, programmer,... here is some information on how this firmware is being developed.
+
+>### Software Development
+> * [A Marlin "Porting" Plan"](#a-porting-plan)
+> * [The Local Build System](#the-local-build-system)
+> * [Automated Builds, Travis-CI](#automated-travis-ci-build-system)
+
 
 ## A "Porting" Plan
 
