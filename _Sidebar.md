@@ -11,5 +11,5 @@
 * __[Development](Development)__
 * __[Other Resources](Resources)__
 
-<img alg="Monoprice Mini Delta" align="left"
+<img alg="Monoprice Mini Delta" 
  src="https://github.com/aegean-odyssey/PrusaSlicer-settings/blob/master/Monoprice_MiniDelta.png" />
