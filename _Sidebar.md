@@ -1,5 +1,5 @@
-### [mpmd_marlin_1.1.x](https://github.com/aegean-odyssey/mpmd_marlin_1.1.x/wiki/)
-## [Home](Home)
+## [mpmd_marlin_1.1.x](https://github.com/aegean-odyssey/mpmd_marlin_1.1.x/wiki/)
+__&bullet; [Home](Home)__<br/>
 __&bullet; [Quick Start](Quick-Start)__<br/>
 __&bullet; [Should you upgrade?](Should-you-upgrade%3f)__<br/>
 __&bullet; [Which Firmware?](Which-Firmware%3f)__<br/>
