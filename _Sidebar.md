@@ -9,7 +9,8 @@ __&bullet; [Configuring a Print](Configuring-a-Print)__<br/>
 __&bullet; [G/M-code Support](G-M-code-Support)__<br/>
 __&bullet; [Development](Development)__<br/>
 __&bullet; [Other Resources](Resources)__<br/>
-<br clear="both"/>
+
+###### &nbsp;
 <img alt="Marlin logo" height="66" align="right"
  src="https://github.com/MarlinFirmware/Marlin/blob/2.0.x/buildroot/share/pixmaps/logo/marlin.svg" />
 <img alg="Monoprice Mini Delta" 
