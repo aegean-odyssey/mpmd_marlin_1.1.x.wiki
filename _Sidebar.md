@@ -1,3 +1,5 @@
+<img alt="Marlin logo" height="100" align="right"
+ src="https://github.com/MarlinFirmware/Marlin/blob/2.0.x/buildroot/share/pixmaps/logo/marlin.svg" />
 
 ## [Home](https://github.com/aegean-odyssey/mpmd_marlin_1.1.x/wiki/)
 * __[Quick Start](Quick-Start)__
@@ -12,5 +14,5 @@
 
 &nbsp;
 
-<img alg="Monoprice Mini Delta" height="240" 
+<img alg="Monoprice Mini Delta" 
  src="https://github.com/aegean-odyssey/PrusaSlicer-settings/blob/master/Monoprice_MiniDelta.png" />
