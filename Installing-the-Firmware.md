@@ -9,7 +9,7 @@ In theory, upgrading the printer's firmware is easy: place the firmware on an mi
 
 The second scenario above is dreadful, since your printer will no longer operate at all ("bricked" in the vernacular, until the micro SD card issue is resolved). On the upside, all is not lost -- once you have a properly formatted, compatible card the upgrade process works quickly and reliably _(see [Formatting a Compatible SD Card](#formatting-a-compatible-sd-card), below)_.
 
-#### flashing firmware
+###### FLASHING FIRMWARE
 
 The bootloader requires two (2) files to initiate its firmware updating process:
 * __`FCUPDATE.FLG`__ any file (only the name is important); and
