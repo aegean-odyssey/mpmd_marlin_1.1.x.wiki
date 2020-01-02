@@ -1,14 +1,17 @@
 ### Using the Mini Delta Bootloader
 
-* *more details belong here...*
+* rename the [appropriate firmware file](Which-Firmware%3f) _(see [Which Firmware?](Which-Firmware%3f))_ to __`FIRMWARE.BIN`__
+* copy the file, __`FIRMWARE.BIN`__, into the root directory of the SD card
+* copy the file, __`FCUPDATE.FLG`__, into the root directory of the SD card
+* place the micro SD in the printer, then power up the printer
+	* the LED quickly flashes white while programming
+	* the printer resets (after about 10 seconds)
+	* the LED flashes green once then remains solid white
+ 	* _Congatulations, programming is complete!_
+* delete the file, __`FCUPDATE.FLG`__, from the SD card
+<br/>_(this prevents the printer from continually updating its firmware)_ 
 
-Install the firmware
-* place files, firmware.bin and fcupdate.flg, in the root directory of the sd card
-* power up the printer -- led flashes white while programming
-* printer resets -- led is green briefly, then solid white
-* delete the file, fcupdate.flg
-
-Again, with a properly formatted micro SD card, the bootloader's procedure to update the printer's 
+With a properly formatted micro SD card, the bootloader's procedure to update the printer's 
 flash memory is quite reliable and trouble-free. For our software testing, we routinely update 
 the firmware in our Mini Delta printers without incident.
 
