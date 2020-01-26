@@ -28,3 +28,19 @@ loop:
 ```
 
 _more belongs here_
+
+### m990.py
+
+```sh
+$ m990.py -h
+Simple Upload Protocol, transfer a file through a serial port.
+Usage: m990.py -d|--device=port -s|--speed=bps -q|--quiet file
+```
+
+```sh
+e.g.
+$ m990.py -d /dev/ttyACM0 file_to_upload.gcode
+```
+
+
+_more belongs here_
