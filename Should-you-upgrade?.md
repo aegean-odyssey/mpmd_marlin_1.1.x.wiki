@@ -6,8 +6,9 @@ but it is not for everyone. Here is some information to help you decide.
 
 #### Pros (advantages)
 
-* The firmware derives from the Marlin firmware codebase (bugfix-1.1.x branch), with most
-safety features of Marlin enabled. Plus, it prints well.
+* The firmware derives from the Marlin firmware codebase (bugfix-1.1.x branch), with most safety 
+features of Marlin enabled. Plus, we "backport" improvements from Marlin 2 (dev-2.1.x branch) 
+where/when appropriate. Overall, the firmware works and prints well.
 
 * Compile-time options for 5-amp 10-amp power adapter limits - two variants of the firmware.
 The 60-watt (5A@12v) power adapter that ships with the printer cannot provide the power
