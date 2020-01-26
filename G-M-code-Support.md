@@ -169,3 +169,7 @@ M988 <filename>  ; open an output log file in the root directory (DOS 8.3 format
 M989        ; close an open output log file
 M989 P1     ; close and delete an open output log file
 ```
+ •[M990:&nbsp;Simple&nbsp;Upload&nbsp;](http://marlinfw.org/docs/gcode/M600.html) 
+```gcode
+M990 S<size> /<filename>  ; upload to <filename> (DOS 8.3 format)
+```
