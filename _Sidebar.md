@@ -7,7 +7,7 @@
 * __[Calibrating the Printer](Calibrating-the-Printer)__<br/>
 * __[Configuring a Print](Configuring-a-Print)__<br/>
 * __[G/M-code Support](G-M-code-Support)__<br/>
-  * __[M900 Upload](M900-Simple-Upload)__<br/>
+  * __[M990 Upload](M990-Simple-Upload)__<br/>
 * __[Development](Development)__<br/>
 * __[Other Resources](Resources)__<br/>
 
