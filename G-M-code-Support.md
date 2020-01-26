@@ -169,7 +169,7 @@ M988 <filename>  ; open an output log file in the root directory (DOS 8.3 format
 M989        ; close an open output log file
 M989 P1     ; close and delete an open output log file
 ```
- •[M990:&nbsp;Simple&nbsp;Upload&nbsp;](https://github.com/aegean-odyssey/mpmd_marlin_1.1.x/wiki/M990) 
+ •[M990:&nbsp;Simple&nbsp;Upload&nbsp;](https://github.com/aegean-odyssey/mpmd_marlin_1.1.x/wiki/M990-Simple-Upload) 
 ```gcode
 M990 S<size> /<filename>  ; upload to <filename> (DOS 8.3 format)
 ```
