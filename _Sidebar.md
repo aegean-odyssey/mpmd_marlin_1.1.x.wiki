@@ -7,7 +7,7 @@
 * __[Calibrating the Printer](Calibrating-the-Printer)__<br/>
 * __[Configuring a Print](Configuring-a-Print)__<br/>
 * __[G/M-code Support](G-M-code-Support)__<br/>
-  * __[M20/M32 LFN Note](Long-File-Name-Note)__<br/>
+  * __[M20 LFN Note](Long-File-Name-Note)__<br/>
   * __[M990 Upload](M990-Simple-Upload)__<br/>
 * __[Development](Development)__<br/>
 * __[Other Resources](Resources)__<br/>
