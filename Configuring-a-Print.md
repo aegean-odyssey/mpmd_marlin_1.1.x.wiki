@@ -27,7 +27,7 @@ M104 S[first_layer_temperature] T0
 M109 S[first_layer_temperature] T0
 ; home axes, probe/adjust z-offset, and pause 4s
 G29 P0
-G0 X0 Y0 Z60
+G0 X0 Y0 Z60 F3600 ; [DV: added feedrate]
 G4 S4
 ; extrude a strip outside of the perimeter
 G92 E0
@@ -52,7 +52,7 @@ M109 S{material_print_temperature}    ;Wait for extruder to reach temp before pr
 M190 S{material_bed_temperature}      ;Wait for bed to reach temp before proceeding
 ; home axes, probe/adjust z-offset, and pause 4s
 G29 P0
-G0 X0 Y0 Z60
+G0 X0 Y0 Z60 F3600 ; [DV: added feedrate]
 G4 S4
 ; extrude a strip outside of the perimeter
 G92 E0
