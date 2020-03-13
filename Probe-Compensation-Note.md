@@ -10,7 +10,7 @@ ___[spoiler alert]___
 
 _It didn't work well, and is disabled for now._
 
-#### Probe Patch
+### Probe Patch
 
 The Monoprice MP Mini Delta 3d printer employs three (3) mechanical switches under its build plate to detect the nozzle's contact with the build plate. This ability gives the Mini Delta a means for automatic calibration and bed-leveling, by "tapping" the build plate to determine a height (z-axis) value. The technique is flawed, though,
 as the build plate tilts during the measurement process. Here we provide an extremely naive model of the measurement error associated with the "tapping" process. The reasoning is as follows:
@@ -25,6 +25,12 @@ as the build plate tilts during the measurement process. Here we provide an extr
 
 * The code computes a plane for each orientation. Once the orientation is selected (from the probe's x, y position), the code computes the "expected" z-axis value, z = f(x,y), where f() is the equation of a plane for the selected orientation. This z value represents the measurement (height) error due to the tilt of the build plate.
 
-* Finally, we add the switch travel to our error result to normalize the (height) error to zero at (x:0,y:0). This last step is to mimic an "ideal" probe where the offset is uniform across the bed *AND* in such a way that is backward compatible with the existing calibration procedure for our firmware.
+* Finally, we remove the switch travel from the result to normalize the (height) error to zero at (x:0,y:0). This last step is to mimic an "ideal" probe where the offset is uniform across the bed *AND* in such a way that is backward compatible with the existing calibration procedure for our firmware.
+
+### Derivation
+
+_(more to come)_
+
+### Results
 
 _(more to come)_
