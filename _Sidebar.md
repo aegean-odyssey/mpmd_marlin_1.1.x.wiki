@@ -5,7 +5,7 @@
 * [Which Firmware?](Which-Firmware%3f)
 * [Installing the Firmware](Installing-the-Firmware)
 * [Calibrating the Printer](Calibrating-the-Printer)
-  * [Probe Compensation Note](Probe-Compensation-Note)
+  * [Probe Compensation](Probe-Compensation-Note)
 * [Configuring a Print](Configuring-a-Print)
 * [G/M-code Support](G-M-code-Support)
   * [M20 LFN Note](Long-File-Name-Note)
