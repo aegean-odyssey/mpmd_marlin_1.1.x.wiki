@@ -8,6 +8,7 @@ program via the USB port or directly on the printer via a micro SD card:
 
 * calibrate the machine parameters
 ```gcode
+M502        ; OPTIONAL - load factory defaults
 G33         ; automatically calibrate
 M500        ; save
 ```
@@ -38,7 +39,7 @@ Select print on the Mini Delta and choose the file, AUTO_CALIBRATE.gcode,
 printer. This command will calibrate the printer geometry, create a bed 
 leveling grid, and save the settings to flash memory. The output that is
 normally sent to the serial port during this process is captured and 
-saved to a file, CALIBRAT.txt, on the micro sd card.
+saved to a file, CALIBRAT.TXT, on the micro sd card.
 
 The initial calibration sets the "Z-height" to 0.6mm, which by design
 places the nozzle above the build plate when the nozzle is moved to the
@@ -51,6 +52,7 @@ _**to recap**_
 
 * calibrate the machine and bed level parameters
 ```
+M502_FACTORY.gcode      ; OPTIONAL - load factory defaults
 AUTO_CALIBRATE.gcode
 ```
 
@@ -62,7 +64,7 @@ M500_SAVE.gcode
 
 #### Other command files
 ```sh
-/fcupdate.flg                      ; file to signal the bootloader to update
+/FCUPDATE.FLG                      ; file to signal the bootloader to update
 /firmware.bin                      ; mpmd_marlin_1.1.x firmware update
 /setup_gcode/
 	AUTO_CALIBRATE.gcode       ; initial calibration (creates CALIBRAT.TXT)
@@ -73,11 +75,14 @@ M500_SAVE.gcode
 	G0_X0_Y0_Z0.gcode          ; move the nozzle to X0 Y0 Z0
 	G28_HOME.gcode             ; move to the home position (home)
 	G29_BED_LEVEL.gcode        ; calculate a bed level grid (creates BEDLEVEL.TXT)
+	M111_S128.gcode            ; DEBUG - disable probe compensation
 	M500_SAVE.gcode            ; save the current settings to flash
 	M501_RESTORE.gcode         ; load the saved settings from flash
 	M502_FACTORY.gcode         ; load the factory default settings
-	M503_REPORT.gcode          ; configuration info (creates REPORT.TXT)
+	M503_REPORT.gcode          ; configuration info (creates SETTINGS.TXT)
 	M851_Z000.gcode            ; set the "probe" Z offset to 0.000mm 
+	M851_Z200.gcode            ; set the "probe" Z offset to 0.200mm
+	M851_Z250.gcode            ; set the "probe" Z offset to 0.250mm
 	M851_Z300.gcode            ; set the "probe" Z offset to 0.300mm
 	M851_Z350.gcode            ; set the "probe" Z offset to 0.350mm
 	M851_Z400.gcode            ; set the "probe" Z offset to 0.400mm
