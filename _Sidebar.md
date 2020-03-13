@@ -6,6 +6,7 @@
 * __[Which Firmware?](Which-Firmware%3f)__<br/>
 * __[Installing the Firmware](Installing-the-Firmware)__<br/>
 * __[Calibrating the Printer](Calibrating-the-Printer)__<br/>
+  * __[Probe Compensation Note](Probe-Compenstation-Note)__<br/>
 * __[Configuring a Print](Configuring-a-Print)__<br/>
 * __[G/M-code Support](G-M-code-Support)__<br/>
   * __[M20 LFN Note](Long-File-Name-Note)__<br/>
