@@ -114,6 +114,7 @@ command uses M988/M989 to record the results of the entire calibration process.)
  •[G29:&nbsp;Bed&nbsp;Leveling&nbsp;(Automatic)&nbsp;](http://marlinfw.org/docs/gcode/G029-abl.html) 
 ```gcode
 G29 P0     ; auto bed level, adjust for height (Z) only (same as G33 P1)
+G29 C1     ; create a plane bed level mesh using a least square fit of the existing mesh
 ```
  •[M0‑M1:&nbsp;Unconditional&nbsp;stop&nbsp;](http://marlinfw.org/docs/gcode/M000-M001.html)
 ```gcode
@@ -133,6 +134,10 @@ M106 ...
 M107
 ; not available with the "auto-control" fan variant of firmware (-ACfan)  
 ; i.e., available with the "part-cooling" fan variant of firmware (-PCfan)
+```
+ •[M111:&nbsp;Debug&nbsp;Level&nbsp;](http://marlinfw.org/docs/gcode/M111.html)
+```gcode
+M111 S128   ; (high bit set) disable probe compensation
 ```
  •[M115:&nbsp;Firmware&nbsp;Info&nbsp;](http://marlinfw.org/docs/gcode/M115.html)
 ```gcode
