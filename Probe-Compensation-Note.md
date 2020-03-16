@@ -8,7 +8,7 @@ My thought was that we could modify Marlin firmware to more accurately model thi
 
 ___[spoiler alert]___ 
 
-_It didn't work well, and is disabled for now._
+_It didn't work well -- only a marginal improvement. Definitely a work-in-progress._
 
 ### Probe Patch
 
