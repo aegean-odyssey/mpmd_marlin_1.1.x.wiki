@@ -1,5 +1,4 @@
-___NOTOC___
-===Probe Compensation Note===
+### Probe Compensation Note
 
 The Monoprice MP Mini Delta 3d printer uses the nozzle and three (3) switches attached to the printer's build plate to implement a Z-probe function. This function is used to automatically calibrate the printer and to create its automatic bed leveling mesh. 
 
@@ -11,7 +10,7 @@ ___[spoiler alert]___
 
 _It didn't work well -- only a marginal improvement. Definitely a work-in-progress._
 
-===Probe Patch===
+### Probe Patch
 
 The Monoprice MP Mini Delta 3d printer employs three (3) mechanical switches under its build plate to detect the nozzle's contact with the build plate. This ability gives the Mini Delta a means for automatic calibration and bed-leveling, by "tapping" the build plate to determine a height (z-axis) value. The technique is flawed, though,
 as the build plate tilts during the measurement process. Here we provide an extremely naive model of the measurement error associated with the "tapping" process. The reasoning is as follows:
@@ -28,9 +27,22 @@ as the build plate tilts during the measurement process. Here we provide an extr
 
 * Finally, we remove the switch travel from the result to normalize the (height) error to zero at (x:0,y:0). This last step is to mimic an "ideal" probe where the offset is uniform across the bed *AND* in such a way that is backward compatible with the existing calibration procedure for our firmware.
 
-===Derivation===
+### Derivation
 
+#### Switch Locations
 
-===Results===
+![\mbox{ /* (effective) radius of bed switches in opened and closed states  (mm) */ }](https://render.githubusercontent.com/render/math?math=%5Cmbox%7B%20%2F*%20(effective)%20radius%20of%20bed%20switches%20in%20opened%20and%20closed%20states%20%20(mm)%20*%2F%20%7D)
+
+![{\it ENDCAP\_RADIUS}=65.0](https://render.githubusercontent.com/render/math?math=%7B%5Cit%20ENDCAP%5C_RADIUS%7D%3D65.0)
+
+![{\it SWITCH\_RADIUS}=50.0](https://render.githubusercontent.com/render/math?math=%7B%5Cit%20SWITCH%5C_RADIUS%7D%3D50.0)
+
+![A=\left\[ {\it Ax} , {\it Ay} , {\it Az} \right\]](https://render.githubusercontent.com/render/math?math=A%3D%5Cleft%5B%20%7B%5Cit%20Ax%7D%20%2C%20%7B%5Cit%20Ay%7D%20%2C%20%7B%5Cit%20Az%7D%20%5Cright%5D)
+
+![B=\left\[ {\it Bx} , {\it By} , {\it Bz} \right\]](https://render.githubusercontent.com/render/math?math=B%3D%5Cleft%5B%20%7B%5Cit%20Bx%7D%20%2C%20%7B%5Cit%20By%7D%20%2C%20%7B%5Cit%20Bz%7D%20%5Cright%5D)
+
+![C=\left\[ {\it Cx} , {\it Cy} , {\it Cz} \right\]](https://render.githubusercontent.com/render/math?math=C%3D%5Cleft%5B%20%7B%5Cit%20Cx%7D%20%2C%20%7B%5Cit%20Cy%7D%20%2C%20%7B%5Cit%20Cz%7D%20%5Cright%5D)
+
+### Results
 
 _(more to come)_
