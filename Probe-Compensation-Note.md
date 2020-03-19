@@ -97,7 +97,7 @@ as the build plate tilts during the measurement process. Here we provide an extr
 
 ###### /* PLANE: a x + b y + c z + d = 0 */
 
-![\tag{PLANE} c z+b y+a x+d=0](https://render.githubusercontent.com/render/math?math=%5Ctag%7BPLANE%7D%20c%20z%2Bb%20y%2Ba%20x%2Bd%3D0)
+![\tag{PLANE} a x+b y+c z+d=0](https://render.githubusercontent.com/render/math?math=%5Ctag%7BPLANE%7D%20a%20x%2Bb%20y%2Bc%20z%2Bd%3D0)
 
 ![where](https://render.githubusercontent.com/render/math?math=%5Cwhere)
 
