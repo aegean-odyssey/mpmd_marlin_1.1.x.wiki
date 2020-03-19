@@ -99,7 +99,7 @@ as the build plate tilts during the measurement process. Here we provide an extr
 
 ![\tag{PLANE} c z+b y+a x+d=0](https://render.githubusercontent.com/render/math?math=%5Ctag%7BPLANE%7D%20c%20z%2Bb%20y%2Ba%20x%2Bd%3D0)
 
-_where_
+###### _where_
 
 ![a=\left( \mathit{Bz}-\mathit{Az}\right) \, \left( \mathit{Cy}-\mathit{Ay}\right) -\left( \mathit{By}-\mathit{Ay}\right) \, \left( \mathit{Cz}-\mathit{Az}\right)](https://render.githubusercontent.com/render/math?math=a%3D%5Cleft(%20%5Cmathit%7BBz%7D-%5Cmathit%7BAz%7D%5Cright)%20%5C%2C%20%5Cleft(%20%5Cmathit%7BCy%7D-%5Cmathit%7BAy%7D%5Cright)%20-%5Cleft(%20%5Cmathit%7BBy%7D-%5Cmathit%7BAy%7D%5Cright)%20%5C%2C%20%5Cleft(%20%5Cmathit%7BCz%7D-%5Cmathit%7BAz%7D%5Cright))
 
@@ -112,6 +112,39 @@ _where_
 ![\qquad -\mathit{Ay}\, \left( \left( \mathit{Bx}-\mathit{Ax}\right) \, \left( \mathit{Cz}-\mathit{Az}\right) -\left( \mathit{Bz}-\mathit{Az}\right) \, \left( \mathit{Cx}-\mathit{Ax}\right) \right)](https://render.githubusercontent.com/render/math?math=%5Cqquad%20-%5Cmathit%7BAy%7D%5C%2C%20%5Cleft(%20%5Cleft(%20%5Cmathit%7BBx%7D-%5Cmathit%7BAx%7D%5Cright)%20%5C%2C%20%5Cleft(%20%5Cmathit%7BCz%7D-%5Cmathit%7BAz%7D%5Cright)%20-%5Cleft(%20%5Cmathit%7BBz%7D-%5Cmathit%7BAz%7D%5Cright)%20%5C%2C%20%5Cleft(%20%5Cmathit%7BCx%7D-%5Cmathit%7BAx%7D%5Cright)%20%5Cright))
 
 ![\qquad -\mathit{Az}\, \left( \left( \mathit{By}-\mathit{Ay}\right) \, \left( \mathit{Cx}-\mathit{Ax}\right) -\left( \mathit{Bx}-\mathit{Ax}\right) \, \left( \mathit{Cy}-\mathit{Ay}\right) \right)](https://render.githubusercontent.com/render/math?math=%5Cqquad%20-%5Cmathit%7BAz%7D%5C%2C%20%5Cleft(%20%5Cleft(%20%5Cmathit%7BBy%7D-%5Cmathit%7BAy%7D%5Cright)%20%5C%2C%20%5Cleft(%20%5Cmathit%7BCx%7D-%5Cmathit%7BAx%7D%5Cright)%20-%5Cleft(%20%5Cmathit%7BBx%7D-%5Cmathit%7BAx%7D%5Cright)%20%5C%2C%20%5Cleft(%20%5Cmathit%7BCy%7D-%5Cmathit%7BAy%7D%5Cright)%20%5Cright))
+
+###### /* seven (7) possible plane orientations for the bed */
+
+![{P_{\mathit{XY}}}\left( w,v,u\right) :=\ev\left( \rhs\left( \first\left( \solve\left( \P\left( w,v,u\right) ,z\right) \right) \right) ,\mathit{expand},\mathit{numer}\right)](https://render.githubusercontent.com/render/math?math=%7BP_%7B%5Cmathit%7BXY%7D%7D%7D%5Cleft(%20w%2Cv%2Cu%5Cright)%20%3A%3D%5Cev%5Cleft(%20%5Crhs%5Cleft(%20%5Cfirst%5Cleft(%20%5Csolve%5Cleft(%20%5CP%5Cleft(%20w%2Cv%2Cu%5Cright)%20%2Cz%5Cright)%20%5Cright)%20%5Cright)%20%2C%5Cmathit%7Bexpand%7D%2C%5Cmathit%7Bnumer%7D%5Cright))
+
+![{P_0}\left( x,y\right) :={P_{\mathit{XY}}}\left( {A_{\mathit{closed}}},{B_{\mathit{closed}}},{C_{\mathit{closed}}}\right)](https://render.githubusercontent.com/render/math?math=%7BP_0%7D%5Cleft(%20x%2Cy%5Cright)%20%3A%3D%7BP_%7B%5Cmathit%7BXY%7D%7D%7D%5Cleft(%20%7BA_%7B%5Cmathit%7Bclosed%7D%7D%7D%2C%7BB_%7B%5Cmathit%7Bclosed%7D%7D%7D%2C%7BC_%7B%5Cmathit%7Bclosed%7D%7D%7D%5Cright))
+
+![{P_1}\left( x,y\right) :={P_{\mathit{XY}}}\left( {A_{\mathit{closed}}},{B_{\mathit{opened}}},{C_{\mathit{opened}}}\right)](https://render.githubusercontent.com/render/math?math=%7BP_1%7D%5Cleft(%20x%2Cy%5Cright)%20%3A%3D%7BP_%7B%5Cmathit%7BXY%7D%7D%7D%5Cleft(%20%7BA_%7B%5Cmathit%7Bclosed%7D%7D%7D%2C%7BB_%7B%5Cmathit%7Bopened%7D%7D%7D%2C%7BC_%7B%5Cmathit%7Bopened%7D%7D%7D%5Cright))
+
+![{P_2}\left( x,y\right) :={P_{\mathit{XY}}}\left( {A_{\mathit{closed}}},{B_{\mathit{closed}}},{C_{\mathit{opened}}}\right)](https://render.githubusercontent.com/render/math?math=%7BP_2%7D%5Cleft(%20x%2Cy%5Cright)%20%3A%3D%7BP_%7B%5Cmathit%7BXY%7D%7D%7D%5Cleft(%20%7BA_%7B%5Cmathit%7Bclosed%7D%7D%7D%2C%7BB_%7B%5Cmathit%7Bclosed%7D%7D%7D%2C%7BC_%7B%5Cmathit%7Bopened%7D%7D%7D%5Cright))
+
+![{P_3}\left( x,y\right) :={P_{\mathit{XY}}}\left( {A_{\mathit{opened}}},{B_{\mathit{closed}}},{C_{\mathit{opened}}}\right)](https://render.githubusercontent.com/render/math?math=%7BP_3%7D%5Cleft(%20x%2Cy%5Cright)%20%3A%3D%7BP_%7B%5Cmathit%7BXY%7D%7D%7D%5Cleft(%20%7BA_%7B%5Cmathit%7Bopened%7D%7D%7D%2C%7BB_%7B%5Cmathit%7Bclosed%7D%7D%7D%2C%7BC_%7B%5Cmathit%7Bopened%7D%7D%7D%5Cright))
+
+![{P_4}\left( x,y\right) :={P_{\mathit{XY}}}\left( {A_{\mathit{opened}}},{B_{\mathit{closed}}},{C_{\mathit{closed}}}\right)](https://render.githubusercontent.com/render/math?math=%7BP_4%7D%5Cleft(%20x%2Cy%5Cright)%20%3A%3D%7BP_%7B%5Cmathit%7BXY%7D%7D%7D%5Cleft(%20%7BA_%7B%5Cmathit%7Bopened%7D%7D%7D%2C%7BB_%7B%5Cmathit%7Bclosed%7D%7D%7D%2C%7BC_%7B%5Cmathit%7Bclosed%7D%7D%7D%5Cright))
+
+![{P_5}\left( x,y\right) :={P_{\mathit{XY}}}\left( {A_{\mathit{opened}}},{B_{\mathit{opened}}},{C_{\mathit{closed}}}\right)](https://render.githubusercontent.com/render/math?math=%7BP_5%7D%5Cleft(%20x%2Cy%5Cright)%20%3A%3D%7BP_%7B%5Cmathit%7BXY%7D%7D%7D%5Cleft(%20%7BA_%7B%5Cmathit%7Bopened%7D%7D%7D%2C%7BB_%7B%5Cmathit%7Bopened%7D%7D%7D%2C%7BC_%7B%5Cmathit%7Bclosed%7D%7D%7D%5Cright))
+
+![{P_6}\left( x,y\right) :={P_{\mathit{XY}}}\left( {A_{\mathit{closed}}},{B_{\mathit{opened}}},{C_{\mathit{closed}}}\right)](https://render.githubusercontent.com/render/math?math=%7BP_6%7D%5Cleft(%20x%2Cy%5Cright)%20%3A%3D%7BP_%7B%5Cmathit%7BXY%7D%7D%7D%5Cleft(%20%7BA_%7B%5Cmathit%7Bclosed%7D%7D%7D%2C%7BB_%7B%5Cmathit%7Bopened%7D%7D%7D%2C%7BC_%7B%5Cmathit%7Bclosed%7D%7D%7D%5Cright))
+
+#### Simple Probe Model
+
+###### /* simple bed switch model where only one switch is depressed at a time */
+
+![{{\mathit{PROBE}}_S}\left( x,y\right) :=\min\left( {P_1}\left( x,y\right) ,{P_3}\left( x,y\right) ,{P_5}\left( x,y\right) \right)](https://render.githubusercontent.com/render/math?math=%7B%7B%5Cmathit%7BPROBE%7D%7D_S%7D%5Cleft(%20x%2Cy%5Cright)%20%3A%3D%5Cmin%5Cleft(%20%7BP_1%7D%5Cleft(%20x%2Cy%5Cright)%20%2C%7BP_3%7D%5Cleft(%20x%2Cy%5Cright)%20%2C%7BP_5%7D%5Cleft(%20x%2Cy%5Cright)%20%5Cright))
+
+***image here***
+
+#### Improved Probe Model
+
+###### /* bed switch model where 1, 2, or 3  switches are depressed */
+
+![\begin{align*} \newline {PROBE}\left( x,y\right) & :=  \newline  &/* evaluate \enspace sequentially */  \newline &{P_0}\left( x,y\right) \quad\textit{if}\quad \sqrt{{{y}^{2}}+{{x}^{2}}}\lt \mathit{CENTER\_ RADIUS} \newline &{P_4}\left( x,y\right) \quad\textit{if}\quad \atan2\left( x,y\right) \leq-\rad\left( 180.0-\mathit{SWITCHx2\_ AREA}\right) \newline &{P_3}\left( x,y\right) \quad\textit{if}\quad \atan2\left( x,y\right) \leq -\rad\left( 60.0+\mathit{SWITCHx2\_ AREA}\right)  \newline &{P_2}\left( x,y\right) \quad\textit{if}\quad \atan2\left( x,y\right) \leq -\rad\left( 60.0-\mathit{SWITCHx2\_ AREA}\right)  \newline &{P_1}\left( x,y\right)   \quad\textit{if}\quad \atan2\left( x,y\right) \leq -\rad\left( 0.0\right) \newline &{P_4}\left( x,y\right) \quad\textit{if}\quad \atan2\left( x,y\right) \geq +\rad\left( 180.0-\mathit{SWITCHx2\_ AREA}\right)  \newline &{P_5}\left( x,y\right) \quad\textit{if}\quad \atan2\left( x,y\right) \geq +\rad\left( 60.0+ \mathit{SWITCHx2\_ AREA}\right)  \newline &{P_6}\left( x,y\right) \quad\textit{if}\quad \atan2\left( x,y\right) \geq +\rad\left( 60.0-\mathit{SWITCHx2\_ AREA}\right)  \newline &{P_1}\left( x,y\right) \quad\textit{if}\quad \atan2\left( x,y\right) \geq +\rad\left( 0.0\right) \end{align*}](https://render.githubusercontent.com/render/math?math=%5Cbegin%7Balign*%7D%20%5Cnewline%20%7BPROBE%7D%5Cleft(%20x%2Cy%5Cright)%20%26%20%3A%3D%20%20%5Cnewline%20%20%26%2F*%20evaluate%20%5Censpace%20sequentially%20*%2F%20%20%5Cnewline%20%26%7BP_0%7D%5Cleft(%20x%2Cy%5Cright)%20%5Cquad%5Ctextit%7Bif%7D%5Cquad%20%5Csqrt%7B%7B%7By%7D%5E%7B2%7D%7D%2B%7B%7Bx%7D%5E%7B2%7D%7D%7D%5Clt%20%5Cmathit%7BCENTER%5C_%20RADIUS%7D%20%5Cnewline%20%26%7BP_4%7D%5Cleft(%20x%2Cy%5Cright)%20%5Cquad%5Ctextit%7Bif%7D%5Cquad%20%5Catan2%5Cleft(%20x%2Cy%5Cright)%20%5Cleq-%5Crad%5Cleft(%20180.0-%5Cmathit%7BSWITCHx2%5C_%20AREA%7D%5Cright)%20%5Cnewline%20%26%7BP_3%7D%5Cleft(%20x%2Cy%5Cright)%20%5Cquad%5Ctextit%7Bif%7D%5Cquad%20%5Catan2%5Cleft(%20x%2Cy%5Cright)%20%5Cleq%20-%5Crad%5Cleft(%2060.0%2B%5Cmathit%7BSWITCHx2%5C_%20AREA%7D%5Cright)%20%20%5Cnewline%20%26%7BP_2%7D%5Cleft(%20x%2Cy%5Cright)%20%5Cquad%5Ctextit%7Bif%7D%5Cquad%20%5Catan2%5Cleft(%20x%2Cy%5Cright)%20%5Cleq%20-%5Crad%5Cleft(%2060.0-%5Cmathit%7BSWITCHx2%5C_%20AREA%7D%5Cright)%20%20%5Cnewline%20%26%7BP_1%7D%5Cleft(%20x%2Cy%5Cright)%20%20%20%5Cquad%5Ctextit%7Bif%7D%5Cquad%20%5Catan2%5Cleft(%20x%2Cy%5Cright)%20%5Cleq%20-%5Crad%5Cleft(%200.0%5Cright)%20%5Cnewline%20%26%7BP_4%7D%5Cleft(%20x%2Cy%5Cright)%20%5Cquad%5Ctextit%7Bif%7D%5Cquad%20%5Catan2%5Cleft(%20x%2Cy%5Cright)%20%5Cgeq%20%2B%5Crad%5Cleft(%20180.0-%5Cmathit%7BSWITCHx2%5C_%20AREA%7D%5Cright)%20%20%5Cnewline%20%26%7BP_5%7D%5Cleft(%20x%2Cy%5Cright)%20%5Cquad%5Ctextit%7Bif%7D%5Cquad%20%5Catan2%5Cleft(%20x%2Cy%5Cright)%20%5Cgeq%20%2B%5Crad%5Cleft(%2060.0%2B%20%5Cmathit%7BSWITCHx2%5C_%20AREA%7D%5Cright)%20%20%5Cnewline%20%26%7BP_6%7D%5Cleft(%20x%2Cy%5Cright)%20%5Cquad%5Ctextit%7Bif%7D%5Cquad%20%5Catan2%5Cleft(%20x%2Cy%5Cright)%20%5Cgeq%20%2B%5Crad%5Cleft(%2060.0-%5Cmathit%7BSWITCHx2%5C_%20AREA%7D%5Cright)%20%20%5Cnewline%20%26%7BP_1%7D%5Cleft(%20x%2Cy%5Cright)%20%5Cquad%5Ctextit%7Bif%7D%5Cquad%20%5Catan2%5Cleft(%20x%2Cy%5Cright)%20%5Cgeq%20%2B%5Crad%5Cleft(%200.0%5Cright)%20%5Cend%7Balign*%7D)
+
 
 ### Results
 
