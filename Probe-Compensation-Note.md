@@ -31,17 +31,87 @@ as the build plate tilts during the measurement process. Here we provide an extr
 
 #### Switch Locations
 
-![\mbox{ /* (effective) radius of bed switches in opened and closed states  (mm) */ }](https://render.githubusercontent.com/render/math?math=%5Cmbox%7B%20%2F*%20(effective)%20radius%20of%20bed%20switches%20in%20opened%20and%20closed%20states%20%20(mm)%20*%2F%20%7D)
+###### /* (effective) radius of bed switches in opened and closed states  (mm) */ 
 
 ![{\it ENDCAP\_RADIUS}=65.0](https://render.githubusercontent.com/render/math?math=%7B%5Cit%20ENDCAP%5C_RADIUS%7D%3D65.0)
 
 ![{\it SWITCH\_RADIUS}=50.0](https://render.githubusercontent.com/render/math?math=%7B%5Cit%20SWITCH%5C_RADIUS%7D%3D50.0)
+
+###### /* switch travel (mm) */
+
+![\mathit{SWITCH\_ TRAVEL}=-0.5](https://render.githubusercontent.com/render/math?math=%5Cmathit%7BSWITCH%5C_%20TRAVEL%7D%3D-0.5)
+
+###### /* center area where 3 switches are depressed (radius, mm) \*\/<br/>\/\* Note: this value is more or less a \"guess\". */
+
+![\mathit{CENTER\_ RADIUS}=25.0](https://render.githubusercontent.com/render/math?math=%5Cmathit%7BCENTER%5C_%20RADIUS%7D%3D25.0)
+
+###### /* ± area where 2 switches are depressed (angle, degrees) \*\/<br/>\/\* Note: this value is more or less a \"guess\". */
+
+![\mathit{SWITCHx2\_ AREA}=10.0](https://render.githubusercontent.com/render/math?math=%5Cmathit%7BSWITCHx2%5C_%20AREA%7D%3D10.0)
+
+###### /* orientation of the three bed switches around the z-axis  (°) */
+
+![{{\theta }_A}=90](https://render.githubusercontent.com/render/math?math=%7B%7B%5Ctheta%20%7D_A%7D%3D90)
+
+![{{\theta }_B}=210](https://render.githubusercontent.com/render/math?math=%7B%7B%5Ctheta%20%7D_B%7D%3D210)
+
+![{{\theta }_C}=330](https://render.githubusercontent.com/render/math?math=%7B%7B%5Ctheta%20%7D_C%7D%3D330)
+
+###### 
+
+![\operatorname{rad}\left( \theta \right) :=\frac{\pi}{180}\, \theta](https://render.githubusercontent.com/render/math?math=%5Crad%5Cleft(%20%5Ctheta%20%5Cright)%20%3A%3D%5Cfrac%7B%5Cpi%7D%7B180%7D%5C%2C%20%5Ctheta)
+
+![\X\left( r,\theta \right) :=r \cos{\left( \rad\left( \theta \right) \right) }](https://render.githubusercontent.com/render/math?math=%5CX%5Cleft(%20r%2C%5Ctheta%20%5Cright)%20%3A%3Dr%20%5Ccos%7B%5Cleft(%20%5Crad%5Cleft(%20%5Ctheta%20%5Cright)%20%5Cright)%20%7D)
+
+![\Y\left( r,\theta \right) :=r \sin{\left( \rad\left( \theta \right) \right) }](https://render.githubusercontent.com/render/math?math=%5CY%5Cleft(%20r%2C%5Ctheta%20%5Cright)%20%3A%3Dr%20%5Csin%7B%5Cleft(%20%5Crad%5Cleft(%20%5Ctheta%20%5Cright)%20%5Cright)%20%7D)
+
+###### /* coordinates for each bed switch when opened, R = ENDCAP_RADIUS */
+
+![{A_{\mathit{opened}}}=\[\X\left( \mathit{ENDCAP\_ RADIUS},{{\theta }_A}\right) ,\Y\left( \mathit{ENDCAP\_ RADIUS},{{\theta }_A}\right) ,0.0\]](https://render.githubusercontent.com/render/math?math=%7BA_%7B%5Cmathit%7Bopened%7D%7D%7D%3D%5B%5CX%5Cleft(%20%5Cmathit%7BENDCAP%5C_%20RADIUS%7D%2C%7B%7B%5Ctheta%20%7D_A%7D%5Cright)%20%2C%5CY%5Cleft(%20%5Cmathit%7BENDCAP%5C_%20RADIUS%7D%2C%7B%7B%5Ctheta%20%7D_A%7D%5Cright)%20%2C0.0%5D)
+
+![{B_{\mathit{opened}}}=\[\X\left( \mathit{ENDCAP\_ RADIUS},{{\theta }_B}\right) ,\Y\left( \mathit{ENDCAP\_ RADIUS},{{\theta }_B}\right) ,0.0\]](https://render.githubusercontent.com/render/math?math=%7BB_%7B%5Cmathit%7Bopened%7D%7D%7D%3D%5B%5CX%5Cleft(%20%5Cmathit%7BENDCAP%5C_%20RADIUS%7D%2C%7B%7B%5Ctheta%20%7D_B%7D%5Cright)%20%2C%5CY%5Cleft(%20%5Cmathit%7BENDCAP%5C_%20RADIUS%7D%2C%7B%7B%5Ctheta%20%7D_B%7D%5Cright)%20%2C0.0%5D)
+
+![{C_{\mathit{opened}}}=\[\X\left( \mathit{ENDCAP\_ RADIUS},{{\theta }_C}\right) ,\Y\left( \mathit{ENDCAP\_ RADIUS},{{\theta }_C}\right) ,0.0\]](https://render.githubusercontent.com/render/math?math=%7BC_%7B%5Cmathit%7Bopened%7D%7D%7D%3D%5B%5CX%5Cleft(%20%5Cmathit%7BENDCAP%5C_%20RADIUS%7D%2C%7B%7B%5Ctheta%20%7D_C%7D%5Cright)%20%2C%5CY%5Cleft(%20%5Cmathit%7BENDCAP%5C_%20RADIUS%7D%2C%7B%7B%5Ctheta%20%7D_C%7D%5Cright)%20%2C0.0%5D)
+
+###### /* coordinates for each bed switch when closed, R = SWITCH_RADIUS */
+
+![{A_{\mathit{closed}}}=\[\X\left( \mathit{SWITCH\_ RADIUS},{{\theta }_A}\right) ,\Y\left( \mathit{SWITCH\_ RADIUS},{{\theta }_A}\right) ,\mathit{SWITCH\_ TRAVEL}\]](https://render.githubusercontent.com/render/math?math=%7BA_%7B%5Cmathit%7Bclosed%7D%7D%7D%3D%5B%5CX%5Cleft(%20%5Cmathit%7BSWITCH%5C_%20RADIUS%7D%2C%7B%7B%5Ctheta%20%7D_A%7D%5Cright)%20%2C%5CY%5Cleft(%20%5Cmathit%7BSWITCH%5C_%20RADIUS%7D%2C%7B%7B%5Ctheta%20%7D_A%7D%5Cright)%20%2C%5Cmathit%7BSWITCH%5C_%20TRAVEL%7D%5D)
+
+![{B_{\mathit{closed}}}=\[\X\left( \mathit{SWITCH\_ RADIUS},{{\theta }_B}\right) ,\Y\left( \mathit{SWITCH\_ RADIUS},{{\theta }_B}\right) ,\mathit{SWITCH\_ TRAVEL}\]](https://render.githubusercontent.com/render/math?math=%7BB_%7B%5Cmathit%7Bclosed%7D%7D%7D%3D%5B%5CX%5Cleft(%20%5Cmathit%7BSWITCH%5C_%20RADIUS%7D%2C%7B%7B%5Ctheta%20%7D_B%7D%5Cright)%20%2C%5CY%5Cleft(%20%5Cmathit%7BSWITCH%5C_%20RADIUS%7D%2C%7B%7B%5Ctheta%20%7D_B%7D%5Cright)%20%2C%5Cmathit%7BSWITCH%5C_%20TRAVEL%7D%5D)
+
+![{C_{\mathit{closed}}}=\[\X\left( \mathit{SWITCH\_ RADIUS},{{\theta }_C}\right) ,\Y\left( \mathit{SWITCH\_ RADIUS},{{\theta }_C}\right) ,\mathit{SWITCH\_ TRAVEL}\]](https://render.githubusercontent.com/render/math?math=%7BC_%7B%5Cmathit%7Bclosed%7D%7D%7D%3D%5B%5CX%5Cleft(%20%5Cmathit%7BSWITCH%5C_%20RADIUS%7D%2C%7B%7B%5Ctheta%20%7D_C%7D%5Cright)%20%2C%5CY%5Cleft(%20%5Cmathit%7BSWITCH%5C_%20RADIUS%7D%2C%7B%7B%5Ctheta%20%7D_C%7D%5Cright)%20%2C%5Cmathit%7BSWITCH%5C_%20TRAVEL%7D%5D)
+
+#### Bed Orientations
+
+###### /* three (generic) points to define a plane */
 
 ![A=\left\[ {\it Ax} , {\it Ay} , {\it Az} \right\]](https://render.githubusercontent.com/render/math?math=A%3D%5Cleft%5B%20%7B%5Cit%20Ax%7D%20%2C%20%7B%5Cit%20Ay%7D%20%2C%20%7B%5Cit%20Az%7D%20%5Cright%5D)
 
 ![B=\left\[ {\it Bx} , {\it By} , {\it Bz} \right\]](https://render.githubusercontent.com/render/math?math=B%3D%5Cleft%5B%20%7B%5Cit%20Bx%7D%20%2C%20%7B%5Cit%20By%7D%20%2C%20%7B%5Cit%20Bz%7D%20%5Cright%5D)
 
 ![C=\left\[ {\it Cx} , {\it Cy} , {\it Cz} \right\]](https://render.githubusercontent.com/render/math?math=C%3D%5Cleft%5B%20%7B%5Cit%20Cx%7D%20%2C%20%7B%5Cit%20Cy%7D%20%2C%20%7B%5Cit%20Cz%7D%20%5Cright%5D)
+
+###### /* an equation for a plane in x, y, z from vectors, u-w and v-w */
+
+![\P\left( w,v,u\right) :=\ev\left( n\mathit{ . }\[x,y,z\]-n\mathit{ . }w=0,n=\express\left( \left( u-w\right) \mbox{\sim  }\left( v-w\right) \right) \right)](https://render.githubusercontent.com/render/math?math=%5CP%5Cleft(%20w%2Cv%2Cu%5Cright)%20%3A%3D%5Cev%5Cleft(%20n%5Cmathit%7B%20.%20%7D%5Bx%2Cy%2Cz%5D-n%5Cmathit%7B%20.%20%7Dw%3D0%2Cn%3D%5Cexpress%5Cleft(%20%5Cleft(%20u-w%5Cright)%20%5Cmbox%7B%5Csim%20%20%7D%5Cleft(%20v-w%5Cright)%20%5Cright)%20%5Cright))
+
+###### /* PLANE: a x + b y + c z + d = 0 */
+
+![\tag{PLANE} c z+b y+a x+d=0](https://render.githubusercontent.com/render/math?math=%5Ctag%7BPLANE%7D%20c%20z%2Bb%20y%2Ba%20x%2Bd%3D0)
+
+_where_
+
+![a=\left( \mathit{Bz}-\mathit{Az}\right) \, \left( \mathit{Cy}-\mathit{Ay}\right) -\left( \mathit{By}-\mathit{Ay}\right) \, \left( \mathit{Cz}-\mathit{Az}\right)](https://render.githubusercontent.com/render/math?math=a%3D%5Cleft(%20%5Cmathit%7BBz%7D-%5Cmathit%7BAz%7D%5Cright)%20%5C%2C%20%5Cleft(%20%5Cmathit%7BCy%7D-%5Cmathit%7BAy%7D%5Cright)%20-%5Cleft(%20%5Cmathit%7BBy%7D-%5Cmathit%7BAy%7D%5Cright)%20%5C%2C%20%5Cleft(%20%5Cmathit%7BCz%7D-%5Cmathit%7BAz%7D%5Cright))
+
+![b=\left( \mathit{Bx}-\mathit{Ax}\right) \, \left( \mathit{Cz}-\mathit{Az}\right) -\left( \mathit{Bz}-\mathit{Az}\right) \, \left( \mathit{Cx}-\mathit{Ax}\right)](https://render.githubusercontent.com/render/math?math=b%3D%5Cleft(%20%5Cmathit%7BBx%7D-%5Cmathit%7BAx%7D%5Cright)%20%5C%2C%20%5Cleft(%20%5Cmathit%7BCz%7D-%5Cmathit%7BAz%7D%5Cright)%20-%5Cleft(%20%5Cmathit%7BBz%7D-%5Cmathit%7BAz%7D%5Cright)%20%5C%2C%20%5Cleft(%20%5Cmathit%7BCx%7D-%5Cmathit%7BAx%7D%5Cright))
+
+![c=\left( \mathit{By}-\mathit{Ay}\right) \, \left( \mathit{Cx}-\mathit{Ax}\right) -\left( \mathit{Bx}-\mathit{Ax}\right) \, \left( \mathit{Cy}-\mathit{Ay}\right)](https://render.githubusercontent.com/render/math?math=c%3D%5Cleft(%20%5Cmathit%7BBy%7D-%5Cmathit%7BAy%7D%5Cright)%20%5C%2C%20%5Cleft(%20%5Cmathit%7BCx%7D-%5Cmathit%7BAx%7D%5Cright)%20-%5Cleft(%20%5Cmathit%7BBx%7D-%5Cmathit%7BAx%7D%5Cright)%20%5C%2C%20%5Cleft(%20%5Cmathit%7BCy%7D-%5Cmathit%7BAy%7D%5Cright))
+
+![d=-\mathit{Ax}\, \left( \left( \mathit{Bz}-\mathit{Az}\right) \, \left( \mathit{Cy}-\mathit{Ay}\right) -\left( \mathit{By}-\mathit{Ay}\right) \, \left( \mathit{Cz}-\mathit{Az}\right) \right)](https://render.githubusercontent.com/render/math?math=d%3D-%5Cmathit%7BAx%7D%5C%2C%20%5Cleft(%20%5Cleft(%20%5Cmathit%7BBz%7D-%5Cmathit%7BAz%7D%5Cright)%20%5C%2C%20%5Cleft(%20%5Cmathit%7BCy%7D-%5Cmathit%7BAy%7D%5Cright)%20-%5Cleft(%20%5Cmathit%7BBy%7D-%5Cmathit%7BAy%7D%5Cright)%20%5C%2C%20%5Cleft(%20%5Cmathit%7BCz%7D-%5Cmathit%7BAz%7D%5Cright)%20%5Cright))
+
+![\qquad -\mathit{Ay}\, \left( \left( \mathit{Bx}-\mathit{Ax}\right) \, \left( \mathit{Cz}-\mathit{Az}\right) -\left( \mathit{Bz}-\mathit{Az}\right) \, \left( \mathit{Cx}-\mathit{Ax}\right) \right)](https://render.githubusercontent.com/render/math?math=%5Cqquad%20-%5Cmathit%7BAy%7D%5C%2C%20%5Cleft(%20%5Cleft(%20%5Cmathit%7BBx%7D-%5Cmathit%7BAx%7D%5Cright)%20%5C%2C%20%5Cleft(%20%5Cmathit%7BCz%7D-%5Cmathit%7BAz%7D%5Cright)%20-%5Cleft(%20%5Cmathit%7BBz%7D-%5Cmathit%7BAz%7D%5Cright)%20%5C%2C%20%5Cleft(%20%5Cmathit%7BCx%7D-%5Cmathit%7BAx%7D%5Cright)%20%5Cright))
+
+![\qquad -\mathit{Az}\, \left( \left( \mathit{By}-\mathit{Ay}\right) \, \left( \mathit{Cx}-\mathit{Ax}\right) -\left( \mathit{Bx}-\mathit{Ax}\right) \, \left( \mathit{Cy}-\mathit{Ay}\right) \right)](https://render.githubusercontent.com/render/math?math=%5Cqquad%20-%5Cmathit%7BAz%7D%5C%2C%20%5Cleft(%20%5Cleft(%20%5Cmathit%7BBy%7D-%5Cmathit%7BAy%7D%5Cright)%20%5C%2C%20%5Cleft(%20%5Cmathit%7BCx%7D-%5Cmathit%7BAx%7D%5Cright)%20-%5Cleft(%20%5Cmathit%7BBx%7D-%5Cmathit%7BAx%7D%5Cright)%20%5C%2C%20%5Cleft(%20%5Cmathit%7BCy%7D-%5Cmathit%7BAy%7D%5Cright)%20%5Cright))
 
 ### Results
 
