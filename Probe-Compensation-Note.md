@@ -29,7 +29,7 @@ as the build plate tilts during the measurement process. Here we provide an extr
 
 ### Derivation
 
-With a little assist from [maxima](http://maxima.sourceforge.net/), we can derive the plane equations and a probe model, that is, that action of the nozzle tapping on the build plate.
+With a little assist from [maxima](http://maxima.sourceforge.net/), we can derive the plane equations and a probe model, that is, the action of the nozzle tapping on the build plate.
 
 #### Switch Locations
 
@@ -131,6 +131,8 @@ With a little assist from [maxima](http://maxima.sourceforge.net/), we can deriv
 
 #### Simple Probe Model
 
+The three (3) bed switches are wired in parallel, so any single switch closure signals that the probe (i.e., the nozzle) has touched the bed. With only one switch closure the bed can be in one of three orientations. Here is a simple model of this only one switch closed idea.
+
 ###### /* simple bed switch model where only one switch is depressed */
 
 ![\begin{align*}{{\mathit{PROBE}}_S}\left( x,y\right) :=\min\left( {P_1}\left( x,y\right) ,{P_3}\left( x,y\right) ,{P_5}\left( x,y\right) \right) \end{align*}](https://render.githubusercontent.com/render/math?math=%5Cbegin%7Balign*%7D%7B%7B%5Cmathit%7BPROBE%7D%7D_S%7D%5Cleft(%20x%2Cy%5Cright)%20%3A%3D%5Cmin%5Cleft(%20%7BP_1%7D%5Cleft(%20x%2Cy%5Cright)%20%2C%7BP_3%7D%5Cleft(%20x%2Cy%5Cright)%20%2C%7BP_5%7D%5Cleft(%20x%2Cy%5Cright)%20%5Cright)%20%5Cend%7Balign*%7D)
@@ -138,6 +140,8 @@ With a little assist from [maxima](http://maxima.sourceforge.net/), we can deriv
 ![Simple](https://github.com/aegean-odyssey/mpmd_marlin_1.1.x/wiki/probe_model_simple.png)
 
 #### Improved Probe Model
+
+Watching the printer, it's pretty clear that the "one switch closed, two switches fully open (no switch travel)" assumption is not correct -- that in somes cases, more than one switch may be closing (or close to closing). To approximate this condition, we use bed orientations that include 1, 2, or 3 switch closures in the model. Of course, this too is not correct since any one switch closure signals that the probe has touched the build plate. The hope here is that including all orientations that have at least one switch closure provides a better model than the simple model. Here is the improved model.
 
 ###### /* bed switch model where 1, 2, or 3  switches are depressed */
 
