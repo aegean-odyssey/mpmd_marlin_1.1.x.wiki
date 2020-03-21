@@ -151,7 +151,7 @@ Watching the printer, it's pretty clear that the "one switch closed, two switche
 
 ### Results
 
-We test the firmware's auto-calibration and the probe compensation on a 3d printer fitted with a glass plate. We use the `AUTO_CALIBRATE.gcode` command in the setup_gcode directory on the micro SD card. This command performs the `G33` auto-calibration plus then the `G29` auto bed leveling, and then uses the custom `G29 C1` to fit a plane to the existing bed level data. The output of these commands is written to the `CALIBRAT.TXT` file on the micro SD card.
+We test the firmware's auto-calibration and the probe compensation on a 3d printer fitted with a glass plate. We use the `AUTO_CALIBRATE.gcode` command in the setup_gcode directory on the micro SD card. This command performs the `G33` auto-calibration plus the `G29` auto bed leveling, and then uses the custom `G29 C1` to fit a plane to the existing bed level data. The output of these commands is written to the `CALIBRAT.TXT` file on the micro SD card.
 
 In the first test, the `M111_S128.gcode` disables the probe compensation. 
 
