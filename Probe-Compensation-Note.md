@@ -162,9 +162,10 @@ In the first test, the `M111_S128.gcode` disables the probe compensation.
 /setup_gcode/M111_S128.gcode       ; debug, disable probe compensation
 /setup_gcode/AUTO_CALIBRATE.gcode  ; writes results to /CALIBRAT.TXT
 ```
-| bed level probe | least square plane fit |
-|-|-|
+|||
+|:-:|:-:|
 |![bed with probe fix](https://github.com/aegean-odyssey/mpmd_marlin_1.1.x/wiki/ac-debug.png)|![bed with probe fix](https://github.com/aegean-odyssey/mpmd_marlin_1.1.x/wiki/ac-debug-lsf.png)|
+|`bed level probe`|`least squares plane fit`|
 
 _(more here)_
 
@@ -174,8 +175,9 @@ _(more here)_
 /setup_gcode/M502_FACTORY.gcode    ; restore to factory settings
 /setup_gcode/AUTO_CALIBRATE.gcode  ; writes results to /CALIBRAT.TXT
 ```
-| bed level probe | least squares plane fit |
-|-|-|
+|||
+|:-:|:-:|
 |![bed with probe fix](https://github.com/aegean-odyssey/mpmd_marlin_1.1.x/wiki/ac-probe.png)|![bed with probe fix](https://github.com/aegean-odyssey/mpmd_marlin_1.1.x/wiki/ac-probe-lsf.png)|
+|`bed level probe`|`least squares plane fit`|
 
 _(more here)_
