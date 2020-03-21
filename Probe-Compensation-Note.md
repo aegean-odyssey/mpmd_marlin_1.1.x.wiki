@@ -167,7 +167,7 @@ In the first test, the `M111_S128.gcode` disables the probe compensation.
 |![bed with probe fix](https://github.com/aegean-odyssey/mpmd_marlin_1.1.x/wiki/ac-debug.png)|![bed with probe fix](https://github.com/aegean-odyssey/mpmd_marlin_1.1.x/wiki/ac-debug-lsf.png)|
 |`bed level probe`|`least squares plane fit`|
 
-_(more here)_
+_(more belongs here)_
 
 ###### Test#2 - calibration ___with___ probe compensation
 
@@ -180,4 +180,4 @@ _(more here)_
 |![bed with probe fix](https://github.com/aegean-odyssey/mpmd_marlin_1.1.x/wiki/ac-probe.png)|![bed with probe fix](https://github.com/aegean-odyssey/mpmd_marlin_1.1.x/wiki/ac-probe-lsf.png)|
 |`bed level probe`|`least squares plane fit`|
 
-_(more here)_
+_(more belongs here)_
