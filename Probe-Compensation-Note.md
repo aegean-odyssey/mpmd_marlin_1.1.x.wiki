@@ -164,10 +164,10 @@ In the first test, the `M111_S128.gcode` disables the probe compensation.
 ```
 |||
 |:-:|:-:|
-|![bed with probe fix](https://github.com/aegean-odyssey/mpmd_marlin_1.1.x/wiki/ac-debug.png)|![bed with probe fix](https://github.com/aegean-odyssey/mpmd_marlin_1.1.x/wiki/ac-debug-lsf.png)|
+|![bed without probe fix](https://github.com/aegean-odyssey/mpmd_marlin_1.1.x/wiki/ac-debug.png)|![lsf without probe fix](https://github.com/aegean-odyssey/mpmd_marlin_1.1.x/wiki/ac-debug-lsf.png)|
 |`bed level probe`|`least squares plane fit`|
 
-_(more belongs here)_
+One would expect that the plot of the bed (with compensation disabled) to look something like the plot of the improved probe model. A quick visual comparison of the two plots shows only a "hint" of similarity. Since the printer under test has a glass print surface, we'd expect that the true bed is actually some kind of tilted plane. The least squares fit of a plane to the data indicates that the bed is slightly tilted from the lower left to the upper right. When printing, though, this does not seem to be the case. 
 
 ###### Test#2 - calibration ___with___ probe compensation
 
@@ -177,7 +177,19 @@ _(more belongs here)_
 ```
 |||
 |:-:|:-:|
-|![bed with probe fix](https://github.com/aegean-odyssey/mpmd_marlin_1.1.x/wiki/ac-probe.png)|![bed with probe fix](https://github.com/aegean-odyssey/mpmd_marlin_1.1.x/wiki/ac-probe-lsf.png)|
+|![bed with probe fix](https://github.com/aegean-odyssey/mpmd_marlin_1.1.x/wiki/ac-probe.png)|![lsf with probe fix](https://github.com/aegean-odyssey/mpmd_marlin_1.1.x/wiki/ac-probe-lsf.png)|
 |`bed level probe`|`least squares plane fit`|
 
+Using the probe compensation during the calibration procedure provides _slightly_ more uniform bed level data, but the results are marginal at best. Again with a glass print surface, we'd expect this bed level probe plot (with probe compensation) to be some kind of tilted plane. The least squares fit of a plane to the data shows the tilt of the bed now from upper left to lower right, and this tilt is more in keeping with our experience when actually printing.
+
+### What's Next?
+
 _(more belongs here)_
+
+<!-- 
+comment on calibration
+comment on bed level
+comment on compensation 
+comment on print quality
+comment on probe repeatability
+-->
