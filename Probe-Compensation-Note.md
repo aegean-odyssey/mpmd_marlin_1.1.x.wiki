@@ -6,7 +6,7 @@ It's a simple way to use the nozzle as a z-probe, but the probe's z offset varie
 
 My thought was that we could modify Marlin firmware to more accurately model this printer's z-probe mechanism with the goal to improve the firmware's auto-calibration command (G33) and to improve its auto bed leveling command (G29). Here are some notes about the implementation.
 
-___[spoiler alert]___ 
+___[spoiler alert!]___ 
 
 _It didn't work well -- only a marginal improvement. Definitely a work-in-progress._
 
@@ -151,4 +151,31 @@ Watching the printer, it's pretty clear that the "one switch closed, two switche
 
 ### Results
 
-_(more to come)_
+We test the firmware's auto-calibration and the probe compensation on a 3d printer fitted with a glass plate. We use the `AUTO_CALIBRATE.gcode` command in the setup_gcode directory on the micro SD card. This command performs the `G33` auto-calibration plus then the `G29` auto bed leveling, and then uses the custom `G29 C1` to fit a plane to the existing bed level data. The output of these commands is written to the `CALIBRAT.TXT` file on the micro SD card.
+
+In the first test, the `M111_S128.gcode` disables the probe compensation. 
+
+###### Test#1 - calibration ___without___ probe compensation
+
+```
+/setup_gcode/M502_FACTORY.gcode    ; restore to factory settings
+/setup_gcode/M111_S128.gcode       ; debug, disable probe compensation
+/setup_gcode/AUTO_CALIBRATE.gcode  ; writes results to /CALIBRAT.TXT
+```
+| bed level probe | least square plane fit |
+|-|-|
+|![bed with probe fix](https://github.com/aegean-odyssey/mpmd_marlin_1.1.x/wiki/ac-debug.png)|![bed with probe fix](https://github.com/aegean-odyssey/mpmd_marlin_1.1.x/wiki/ac-debug-lsf.png)|
+
+_(more here)_
+
+###### Test#2 - calibration ___with___ probe compensation
+
+```
+/setup_gcode/M502_FACTORY.gcode    ; restore to factory settings
+/setup_gcode/AUTO_CALIBRATE.gcode  ; writes results to /CALIBRAT.TXT
+```
+| bed level probe | least squares plane fit |
+|-|-|
+|![bed with probe fix](https://github.com/aegean-odyssey/mpmd_marlin_1.1.x/wiki/ac-probe.png)|![bed with probe fix](https://github.com/aegean-odyssey/mpmd_marlin_1.1.x/wiki/ac-probe-lsf.png)|
+
+_(more here)_
