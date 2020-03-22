@@ -184,12 +184,8 @@ Using the probe compensation during the calibration procedure provides _slightly
 
 ### What's Next?
 
-_(more belongs here)_
+So far, the results are disappointing -- and a bit confusing. The measurements across the bed are inconsistent, but repeatable. Likewise, the calibration data are mediocre, but the machine prints quite well and reliably (on our sample of three machines). So, what gives?
 
-<!-- 
-comment on calibration
-comment on bed level
-comment on compensation 
-comment on print quality
-comment on probe repeatability
--->
+Clearly, the model developed for the probe compensation is lacking. Perhaps this model can be improved further, but I think improving the probe compensation is only part of an overall solution. Perhaps changes to the calibration process (avoid probing problem areas on the bed) could minimize errors introduced by the bed probe and improve the calibration results. Also, considering the bed level data, we could employ some kind of post-processing of the data (e.g. least squares plane fit) to generate a consistent and more accurate bed level mesh. Hopefully the combination of these techniques will lead to better results. 
+
+So we have some avenues for further experimentation.
