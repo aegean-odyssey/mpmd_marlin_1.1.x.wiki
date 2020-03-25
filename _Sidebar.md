@@ -15,7 +15,7 @@
 
 ###### &nbsp;
 <img alt="Marlin logo" height="66" align="right"
- src="https://github.com/aegean-odyssey/mpmd_marlin_1.1.x.wiki/marlin_logo.svg" />
+ src="https://github.com/aegean-odyssey/mpmd_marlin_1.1.x/wiki/marlin_logo.svg" />
 <img alg="Monoprice Mini Delta" 
- src="https://github.com/aegean-odyssey/mpmd_marlin_1.1.x.wiki/mpminidelta.png" />
+ src="https://github.com/aegean-odyssey/mpmd_marlin_1.1.x/wiki/mpminidelta.png" />
 ###### &nbsp;
