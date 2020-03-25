@@ -1,5 +1,12 @@
 ### Probe Compensation Note
 
+[`Probe Patch`](#probe-patch)
+[`Derivation`](#derivation)
+[`Simple Model`](#simple-probe-model)
+[`Improved Model`](#improved-probe-model)
+[`Results`](#results)
+[`What's Next?`](#whats-next)
+
 The Monoprice MP Mini Delta 3d printer uses the nozzle and three (3) switches attached to the printer's build plate to implement a Z-probe function. This function is used to automatically calibrate the printer and to create its automatic bed leveling mesh. 
 
 It's a simple way to use the nozzle as a z-probe, but the probe's z offset varies with the probe's x,y position. Marlin firmware, though, assumes that the probe's z-offset is constant and knows nothing about this type of probe.
@@ -184,12 +191,8 @@ Using the probe compensation during the calibration procedure provides _slightly
 
 ### What's Next?
 
-_(more belongs here)_
+So far, the results are disappointing -- and a bit confusing. The measurements across the bed are inconsistent, but repeatable. Likewise, the calibration data are mediocre, but the machine prints quite well and reliably (on our sample of three machines). So, what gives?
 
-<!-- 
-comment on calibration
-comment on bed level
-comment on compensation 
-comment on print quality
-comment on probe repeatability
--->
+Clearly, the model developed for the probe compensation is lacking. Perhaps this model can be improved further, but I think improving the probe compensation is only part of an overall solution. Perhaps changes to the calibration process (avoid probing problem areas on the bed) could minimize errors introduced by the bed probe and improve the calibration results. Also, considering the bed level data, we could employ some kind of post-processing of the data (e.g. least squares plane fit) to generate a consistent and more accurate bed level mesh. Hopefully the combination of these techniques will lead to better results. 
+
+So we have some avenues for further experimentation.
