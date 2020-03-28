@@ -16,7 +16,6 @@
 * [OctoPrint-plugin](OctoPrint-plugin)
 * [Development](Development)
 * [Other Resources](Resources)
-
 </h6>
 
 ###### &nbsp;
