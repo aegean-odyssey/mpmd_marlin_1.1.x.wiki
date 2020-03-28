@@ -10,6 +10,7 @@
 * [G/M-code Support](G-M-code-Support)
   * [M20 LFN Note](Long-File-Name-Note)
   * [M990 Upload](M990-Simple-Upload)
+* [OctoPrint](OctoPrint-plugin)
 * [Development](Development)
 * [Other Resources](Resources)
 
