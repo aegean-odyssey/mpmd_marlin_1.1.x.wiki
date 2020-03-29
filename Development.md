@@ -184,6 +184,14 @@ Generate a single "firmware.bin" file with the prevailing configuration of the o
 $ make
 ```
 
-## Automated (Travis-CI) Build System
+## Automated Build System, Travis-CI
 
-* *more details belong here...*
+The automated build site, Travis-CI, compiles the firmware automatically whenever a change is pushed to the mpmd_marlin_1.1.x repository. A tagged commit, when the tag matches the pattern of a version number, triggers the (Travis-CI) process to build and deploy a release.
+
+_(more details belongs here)_
+
+<!--
+compilation of sixteen (16) variants of the firmware, plus  additional build steps to create and bundle supporting something that looks like a release version number
+-->
+
+
