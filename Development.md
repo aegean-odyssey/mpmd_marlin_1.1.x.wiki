@@ -4,10 +4,7 @@
 
 <!-- [`A Marlin "Porting" Plan"`](#a-porting-plan) &nbsp; -->
 [`The Local Build System`](#the-local-build-system) &nbsp;
-[`Automated Builds, Travis-CI`](#automated-travis-ci-build-system) &nbsp;
-
-
-
+[`Automated Builds, Travis-CI`](#automated-build-system-travis-ci) &nbsp;
 
 ## A "Porting" Plan
 
