@@ -32,6 +32,10 @@ onto the Monoprice MP Mini Delta 3d printer. Follow these steps to convert the
 * __Step 2. Calibrate the printer__
 	_(see [Calibrating the printer](Calibrating-the-Printer))_
 
+	> If your printer is an older model (< 2018), please see
+	> [Calibrating the printer](Calibrating-the-Printer)
+	> for important calibration instructions.
+
   Use the printer's `PRINT` function to select the following commands: 
 
 	* __`/setup_gcode/AUTO_CALIBRATE.gcode`__ *(run a complete calibration with bed level)*
