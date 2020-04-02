@@ -4,32 +4,40 @@ The SIMPLE UPLOAD protocol transfers a file in blocks with a fixed-length of 512
 
 ```NOTE:``` Our receiver implementation also sets "card.saving = true" to prevent Marlin from executing any extra or stray commands that the sending program may transmit *after* our receiving process terminates (such as after an abort or error). The sending program should always transmit an "M29" (close file) M-code command a few seconds after it has sent its final data packet to return Marlin to its normal command process state (i.e. "set card.saving = false").
 
-#### Transmitter
+###### Host (transmitter)
 ```gcode
-M990 S<file size> /<file name>
-;
-;
+; transmits the command
+M990 S<file_size> /<file_name>
+; wait 3s for 'BEGIN'
+; loop:
+;   send 512 bytes
+;   wait 3s for '\n' (linefeed)
+;   if "more to send" goto loop
 wait 3s
 M29
 ```
-_more belongs here_
 
-#### Receiver
+###### Printer (receiver)
 ```gcode
-  send "BEGIN\n"
-loop:
-  receive 512-byte packet
-  write packet to disk
-  send "\n" (ACK)
-  if not last packet, loop
-  close file
-  fail if #received bytes < "file size"
-  success, otherwise
+; receives the command
+M990 S<file_size> /<file_name>
+;  open file_name for write
+;  send "BEGIN\n"
+;  loop:
+;      wait 3s for 512-bytes
+;      write packet to disk
+;      send '\n' (linefeed)
+;      if not last packet, goto loop
+;  close file
+;  fail if #received bytes < file_size
+;  success, otherwise
 ```
 
-_more belongs here_
+### Implementations
 
-### m990.py
+_(more belongs here)_
+
+##### m990.py
 
 ```sh
 $ m990.py -h
@@ -43,4 +51,4 @@ $ m990.py -d /dev/ttyACM0 file_to_upload.gcode
 ```
 
 
-_more belongs here_
+_(more belongs here)_
