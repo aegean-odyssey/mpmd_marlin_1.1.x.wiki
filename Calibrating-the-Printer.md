@@ -93,6 +93,7 @@ M500_SAVE.gcode
 	G28_HOME.gcode             ; move to the home position (home)
 	G29_BED_LEVEL.gcode        ; calculate a bed level grid (creates BEDLEVEL.TXT)
 	M111_S128.gcode            ; DEBUG - disable probe compensation
+	M302_P1_COLD_E.gcode       ; allow cold extrusion (careful!)
 	M500_SAVE.gcode            ; save the current settings to flash
 	M501_RESTORE.gcode         ; load the saved settings from flash
 	M502_FACTORY.gcode         ; load the factory default settings
