@@ -6,7 +6,10 @@
 > 1/16 microstepping to control its stepper motors. The mpmd_marlin_1.1.x firmware uses factory
 > default values suitable for the 1/16 microstepping models of the MP Mini Delta printer.  If your
 > machine uses 1/8 microstepping, please note the necessary extra step in the procedures below to
-> correct the factory default values.
+> correct the factory default values. _(There some discussion at the "MP Mini Delta / Malyan M300 3D
+> Printer (unofficial) Wiki" on the pages
+> [motion_controller](https://mpminidelta.com/firmware/motion_controller) and
+> [extruder_calibration](https://www.mpminidelta.com/howto/extruder_calibration).)_
 
 Once installed, the mpmd_marlin_1.1x firmware requires an initial calibration. 
 This calibration process can be executed in two ways, with a serial terminal 
