@@ -1,12 +1,12 @@
 ### The Initial Calibration
 
-> ### IMPORTANT
-> Some early models of the MP Mini Delta printer require a different set of "steps-per-unit"
-> (`M92`) and "delta configuration" (`M665`) values from the firmware's factory default values.
-> The difference seems that these machines use 1/8 microstepping instead of 1/16 microstepping. 
-> The mpmd_marlin_1.1.x firmware uses factory default values suitable for the 1/16 microstepping
-> models of the MP Mini Delta printer. If your machine uses 1/8 microstepping, please note the
-> necessary extra step in the procedures below to correct the factory default values.
+> __IMPORTANT.__ Some early models of the MP Mini Delta printer require a different set of
+> "steps-per-unit" (`M92`) and "delta configuration" (`M665`) values from the firmware's factory
+> default values. The difference seems that these machines use 1/8 microstepping instead of 
+> 1/16 microstepping to control its stepper motors. The mpmd_marlin_1.1.x firmware uses factory
+> default values suitable for the 1/16 microstepping models of the MP Mini Delta printer.  If your
+> machine uses 1/8 microstepping, please note the necessary extra step in the procedures below to
+> correct the factory default values.
 
 Once installed, the mpmd_marlin_1.1x firmware requires an initial calibration. 
 This calibration process can be executed in two ways, with a serial terminal 
