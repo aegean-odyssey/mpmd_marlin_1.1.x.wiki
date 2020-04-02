@@ -10,7 +10,7 @@ This initial version of the plugin is contained in a single file and, for now, m
 
 #### Using the plugin
 
-Once installed and enabled, OctoPrint's "Upload to SD" button should use the faster M990 protocol to transfer a file to the printer's SD card. During the upload process, the printer will display target temperatures of 1 and 1, and the printer's LED will pulse green. It is possible to abort the upload using the printer's "Cancel" button. With the process completes, OctoPrint indicates success or fail via a pop-up notification.
+Once installed and enabled, OctoPrint's "Upload to SD" button should use the faster M990 protocol to transfer a file to the printer's SD card. During the upload process, the printer will display target temperatures of 1 and 1, and the printer's LED will pulse green. It is possible to abort the upload using the printer's "Cancel" button. When the process completes, OctoPrint indicates success or fail via a pop-up notification.
 
 Known limitations:
 * The uploaded file is always placed in the root directory of the SD card;
