@@ -1,9 +1,13 @@
+### Creating Your Own Print Files
 
-* *more details belong here ...*
+[`Start/End G-Code`](#startend-g-code)
+[`Slicer Profiles`](#slicer-profiles)
 
-### Start/End G-code
+_(more details belong here...)_
 
-* Sample start G-code
+#### Start/End G-code
+
+##### Sample start G-code
 
 The -05Alimit variant of the firmware deliberately constrains the power to the printer's hotend and 
 its heated bed to stay with the power limits imposed by the power-supply that ships with the Monoprice 
@@ -61,9 +65,7 @@ G3 X0 Y-54 I54 E20 F900
 G92 E0
 ```
 
-
-
-* Sample end G-code
+##### Sample end G-code
 
 At the end of the print, the following G-code ensures that the stepper motors and heaters
 are turned off. For the -PCfan (part cooling fan control) variant of firmware, it may be
@@ -80,5 +82,5 @@ G28
 M84
 ```
 
-### Slicer Profiles
+#### Slicer Profiles
 [Slicers :: MP Mini Delta / Malyan M300 (Unofficial) Wiki](https://www.mpminidelta.com/slicers/start)
