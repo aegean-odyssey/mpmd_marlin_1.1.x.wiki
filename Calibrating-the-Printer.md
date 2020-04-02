@@ -1,5 +1,13 @@
 ### The Initial Calibration
 
+> ### IMPORTANT
+> Some early models of the MP Mini Delta printer require a different set of "steps-per-unit"
+> (`M92`) and "delta configuration" (`M665`) values from the firmware's factory default values.
+> The difference seems that these machines use 1/8 microstepping instead of 1/16 microstepping. 
+> The mpmd_marlin_1.1.x firmware uses factory default values suitable for the 1/16 microstepping
+> models of the MP Mini Delta printer. If your machine uses 1/8 microstepping, please note the
+> necessary extra step in the procedures below to correct the factory default values.
+
 Once installed, the mpmd_marlin_1.1x firmware requires an initial calibration. 
 This calibration process can be executed in two ways, with a serial terminal 
 program via the USB port or directly on the printer via a micro SD card:
@@ -9,6 +17,11 @@ program via the USB port or directly on the printer via a micro SD card:
 * calibrate the machine parameters
 ```gcode
 M502        ; OPTIONAL - load factory defaults
+;
+;; corrections for 1/8 microstepping (older machines) 
+M92 X57.14 Y57.14 Z57.14 E48.50
+M665 L123.0 H134.0 R63.35
+;
 G33         ; automatically calibrate
 M500        ; save
 ```
@@ -30,29 +43,30 @@ M500        ; save
 
 #### via the SD card
 
-The setup_gcode folder contains a set of "command" (gcode) files that 
+The `/setup_gcode` folder contains a set of "command" (gcode) files that 
 extend the capabilities of the printer. Place these files on the micro
 SD card and use the printer's "print" function to access them.
 
-Select print on the Mini Delta and choose the file, AUTO_CALIBRATE.gcode,
-(in the folder, setup_gcode) to perform the initial calibration for the
+Select print on the Mini Delta and choose the file, `AUTO_CALIBRATE.gcode`,
+(in the folder, `setup_gcode`) to perform the initial calibration for the
 printer. This command will calibrate the printer geometry, create a bed 
 leveling grid, and save the settings to flash memory. The output that is
 normally sent to the serial port during this process is captured and 
-saved to a file, CALIBRAT.TXT, on the micro sd card.
+saved to a file, `/CALIBRAT.TXT`, on the micro sd card.
 
 The initial calibration sets the "Z-height" to 0.6mm, which by design
 places the nozzle above the build plate when the nozzle is moved to the
-origin (X0 Y0 Z0). This offset can be adjusted with the "M851 Zn.nnn" 
-M-code command and stored to the flash memory with the M500 M-code 
-command. "Print" the files, M851_Znnn.gcode and M500_SAVE.gcode, 
+origin (X0 Y0 Z0). This offset can be adjusted with the `M851 Zn.nnn` 
+M-code command and stored to the flash memory with the `M500` M-code 
+command. "Print" the files, `M851_Znnn.gcode` and `M500_SAVE.gcode`, 
 respectively, to perform these functions.
 
-_**to recap**_
+###### RECAP:
 
 * calibrate the machine and bed level parameters
 ```
 M502_FACTORY.gcode      ; OPTIONAL - load factory defaults
+M92_XYZ57_E48.gcode     ; ONLY IF NECESSARY! - (see docs)
 AUTO_CALIBRATE.gcode
 ```
 
@@ -94,4 +108,5 @@ M500_SAVE.gcode
 	M851_Z700.gcode            ; set the "probe" Z offset to 0.700mm
 	M851_Z750.gcode            ; set the "probe" Z offset to 0.750mm
 	M851_Z800.gcode            ; set the "probe" Z offset to 0.800mm
+	M92_XYZ57_E48.gcode        ; corrections for 1/8 microstepping (older machines)
 ```
