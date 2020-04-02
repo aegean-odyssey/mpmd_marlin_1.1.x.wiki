@@ -5,7 +5,7 @@ onto the Monoprice MP Mini Delta 3d printer. Follow these steps to convert the
 "stock" Mini Delta printer into an "open-source" Mini Delta printer.
 
 * __Step 1. Install the firmware__
-	_(see [Installing the firmware](Installing-the-firmware))_
+	_(see [Installing the Firmware](Installing-the-firmware))_
 
   *assembling the micro SD card*
 
@@ -30,10 +30,10 @@ onto the Monoprice MP Mini Delta 3d printer. Follow these steps to convert the
 
 
 * __Step 2. Calibrate the printer__
-	_(see [Calibrating the printer](Calibrating-the-Printer))_
+	_(see [Calibrating the Printer](Calibrating-the-Printer))_
 
 	> `NOTE:` If your printer is an older model (pre-2018?), please see
-	> [Calibrating the printer](Calibrating-the-Printer)
+	> "[Calibrating the Printer](Calibrating-the-Printer)"
 	> for important calibration instructions.
 
   Use the printer's `PRINT` function to select the following commands: 
@@ -51,7 +51,7 @@ onto the Monoprice MP Mini Delta 3d printer. Follow these steps to convert the
 
 
 * __Step 4. Print Other Models__
-	_(see [Configuring a print](Configuring-a-Print))_
+	_(see [Configuring a Print](Configuring-a-Print))_
 
   *slicing your own 3d models*
   
