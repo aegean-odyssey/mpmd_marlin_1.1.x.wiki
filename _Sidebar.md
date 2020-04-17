@@ -14,6 +14,7 @@
   * [M20 LFN Note](Long-File-Name-Note)
   * [M990 Upload](M990-Simple-Upload)
 * [OctoPrint-plugin](OctoPrint-plugin)
+* [Pronterface Tips](Pronterface-Tips)
 * [Development](Development)
 * [Other Resources](Resources)
 </h6>
