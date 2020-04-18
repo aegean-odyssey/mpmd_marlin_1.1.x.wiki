@@ -4,9 +4,9 @@ Here are some notes about using the mpmd_marlin_1.1.x firmware with [Printrun 2.
 
 #### USB serial connection and Windows
 
-It appears that Microsoft Windows does __NOT__ recognize the USB serial link created by the mpmd_marlin_1.1.x firmware. Consequently, Pronterface does not identify a COM port that can be used to connect to the printer. This issue is reported by [`@ramin3`](https://github.com/ramin3) in [this issue](https://github.com/aegean-odyssey/mpmd_marlin_1.1.x/issues/2) with follow-up in [this issue](https://github.com/aegean-odyssey/mpmd_marlin_1.1.x/issues/5).
+It appears that Microsoft Windows does __NOT__ recognize the USB serial link created by the mpmd_marlin_1.1.x firmware. Consequently, Pronterface does not identify a COM port that can be used to connect to the printer. This issue is reported by [`@ramin3`](https://github.com/ramin3) in [this issue](https://github.com/aegean-odyssey/mpmd_marlin_1.1.x/issues/2) with follow-up in [this issue](https://github.com/aegean-odyssey/mpmd_marlin_1.1.x/issues/5). Apparently, Windows COM port drivers are needed. 
 
-Kudos to [`@PurpleHullPeas`](https://github.com/PurpleHullPeas) for coming up with the solution: install the Windows COM port drivers from Marlin4MPMD (actually from STMicroelectronics).
+> Kudos to [`@PurpleHullPeas`](https://github.com/PurpleHullPeas) for coming up with the solution: install the Windows COM port drivers from Marlin4MPMD (actually from STMicroelectronics).
 
 Information and the drivers can be found at:
 * [mcheah/Marlin4MPMD/windows drivers](https://github.com/mcheah/Marlin4MPMD/tree/master/windows%20drivers); and
