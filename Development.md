@@ -27,7 +27,13 @@
 
 #### Execution Notes
 
-* *more details belong here...*
+Overall, things went more or less according to plan. I was hoping to change fewer Marlin source files, but 
+some of the Marlin source files needed small (benign) changes to effect the port, and I found a few bugs 
+in Marlin which I hadn't anticipated (which led to even more changes). I __grossly underestimated__ the 
+number of alterations to `Marlin_main.cpp` -- thinking initially that I'd need only to change a few setup 
+and initialization things. The file does preserve the original Marlin code, but in hindsight, `Marlin_main.cpp` 
+probably should have become `Marlin_main_stm32.cpp` and treated like a port-specific rewrite of the original
+file (similar to `MarlinSerial_stm32.cpp`, etc.).
 
 ### Source Notes
 
@@ -183,12 +189,15 @@ $ make
 
 ## Automated Build System, Travis-CI
 
-The automated build site, Travis-CI, compiles the firmware automatically whenever a change is pushed to the mpmd_marlin_1.1.x repository. A tagged commit, when the tag matches the pattern of a version number, triggers the (Travis-CI) process to build and deploy a release.
+The automated build site, Travis-CI, compiles the firmware automatically whenever a change is pushed to the mpmd_marlin_1.1.x repository. A tagged commit, when the tag matches the pattern of a version number, triggers 
+the (Travis-CI) process to build and deploy a release.
 
-_(more details belongs here)_
-
-<!--
-compilation of sixteen (16) variants of the firmware, plus  additional build steps to create and bundle supporting something that looks like a release version number
--->
-
+I _like_ the way the automated build process has come together. We select Ubuntu linux for Travis-CI's basic
+build processes, but the arm cross compilation tools (arm gcc tool chain) reside in a minimal (Debian) docker 
+container. Travis-CI launches the docker container attached to the source directory and runs a single "make" 
+command to build the firmware. After which, __IF__ the build is tagged with a version number, Travis-CI executes
+its deploy stage. Travis-CI runs "make" one more time (in Ubuntu) to generate the zip file of the SD card contents before returning the build artifacts (.bin files, zipped SD card contents, etc.) to GitHub. The whole thing is
+neatly described in two short files: `.travis_dockerfile` to create the docker container and `.travis.yml` to 
+direct the Travis-CI automation. The Travis-CI automation particulars are completely separate from the details
+of building the firmware (captured in the Makefile). Very nice indeed.
 
