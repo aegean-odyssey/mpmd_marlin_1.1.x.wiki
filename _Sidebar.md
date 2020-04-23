@@ -9,7 +9,7 @@
 * [Installing the Firmware](Installing-the-Firmware)
 * [Calibrating the Printer](Calibrating-the-Printer)
   * [Probe Comp.](Probe-Compensation-Note)
-* [Configuring a Print](Configuring-a-Print)
+* [Creating files to print](Configuring-a-Print)
 * [G/M-code Support](G-M-code-Support)
   * [M20 LFN Note](Long-File-Name-Note)
   * [M990 Upload](M990-Simple-Upload)
