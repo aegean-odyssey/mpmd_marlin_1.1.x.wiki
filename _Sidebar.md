@@ -16,6 +16,7 @@
 * [OctoPrint-plugin](OctoPrint-plugin)
 * [Pronterface Tips](Pronterface-Tips)
 * [Development](Development)
+  * [Loose Ends](Loose-Ends)
 * [Other Resources](Resources)
 </h6>
 
