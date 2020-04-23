@@ -45,6 +45,11 @@ the part being printed, and the "cancel" request moves the hotend to its home po
 bed leveling (G29) gcode. The printer can be automatically calibrated and adjusted via
 g-code "utilities" on the micro SD card.
 
+* The firmware supports the custom (M990) upload command that, compared to Marlin's write 
+(M28) command, significantly shortens the time it takes to upload a file (via the USB port) 
+to the printer's micro SD card. We include a command line utility, an Octoprint plugin, and
+Pronterface script to take advantage of this facility.  
+
 * _(mainly for developers)_ This mpmd_marlin_1.1.x project uses the Travis-CI service to build
 its firmware releases. So it is possible to "tweak" and build custom versions of this
 firmware without installing the development tools on your local computer _(see [Development](https://github.com/aegean-odyssey/mpmd_marlin_1.1.x/wiki/Development))_.
@@ -69,7 +74,7 @@ firmware from which to choose. _(see [Which Firmare?](https://github.com/aegean-
 * In theory, upgrading the printer's firmware is easy: place the firmware on an micro SD card;
 pop it in the printer; power up the printer; and violá, the printer upgrades its firmware. In
 practice, however, the printer is quite finicky about the micro SD card when performing a 
-firmwware update. Micro SD cards that work fine for the printer's normal operation often will
+firmware update. Micro SD cards that work fine for the printer's normal operation often will
 not work when updating firmware. The problem seems to a be combination of factors related to
 the card type and how the card is formatted. This can lead to one of three scenarios:
   + the card is not recognized, nothing happens; or
