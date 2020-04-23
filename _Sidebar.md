@@ -10,6 +10,7 @@
 * [Calibrating the Printer](Calibrating-the-Printer)
   * [Probe Comp.](Probe-Compensation-Note)
 * [Configuring a Print](Configuring-a-Print)
+  * [PrusaSlicer-settings](PrusaSlicer-settings)
 * [G/M-code Support](G-M-code-Support)
   * [M20 LFN Note](Long-File-Name-Note)
   * [M990 Upload](M990-Simple-Upload)
