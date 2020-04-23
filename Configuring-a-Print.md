@@ -2,6 +2,7 @@
 
 [`Start/End G-Code`](#startend-g-code)
 [`Slicer Profiles`](#slicer-profiles)
+[`PrusaSlicer-settings`](#prusaslicer-settings)
 
 _(more details belong here...)_
 
@@ -83,4 +84,13 @@ M84
 ```
 
 #### Slicer Profiles
+
+_(more details belong here...)_
+
 [Slicers :: MP Mini Delta / Malyan M300 (Unofficial) Wiki](https://www.mpminidelta.com/slicers/start)
+
+#### PrusaSlicer-settings
+
+_(more details belong here...)_
+
+The repository, [aegean-odyssey/PrusaSlicer-settings](https://github.com/aegean-odyssey/PrusaSlicer-settings),...
