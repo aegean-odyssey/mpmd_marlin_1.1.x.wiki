@@ -1,6 +1,6 @@
-### Future?
+### The Future?
 
-I think the mpmd_marlin_1.1.x firmware has reached a fairly stable state. The Monoprice MP Mini Delta's main board has limited I/O and limited program space, so it is challenging to add more of anything in the way of features or capabilities to the firmware. Still, along with bug fixes, there are "loose ends" that could be pursued in the future.
+I think the mpmd_marlin_1.1.x firmware has reached a fairly stable state. The Monoprice MP Mini Delta's main board has limited I/O and limited program space, so it is challenging to add more of anything in the way of features or capabilities to the firmware. Still, along with bug fixes, there are "loose ends" that could be pursued in the future:
 
 * Better Documentation. Hopefully, as the firmware gets onto more printers and more people report their experiences, the wiki documentation will improve and generally become more useful.
 
