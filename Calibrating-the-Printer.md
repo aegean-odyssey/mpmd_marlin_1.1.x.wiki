@@ -18,6 +18,9 @@ program via the USB port or directly on the printer via a micro SD card:
 #### via the USB port
 
 * calibrate the machine parameters
+> `NOTE:` The calibrate command, `G33`, can take several minutes to execute, repeatedly performing
+> calibration cycles to improve its calibration results (minimize calibration error). The process 
+> usually completes in fewer than 10 iterations.  
 ```gcode
 M502        ; OPTIONAL - load factory defaults
 ;
@@ -67,6 +70,10 @@ respectively, to perform these functions.
 ###### RECAP:
 
 * calibrate the machine and bed level parameters
+> `NOTE:` The file, `AUTO_CALIBRATE.gcode`, can take several minutes to execute, repeatedly
+> performing calibration cycles to improve its calibration results (minimize calibration
+> error). This part of the process usually completes in fewer than 10 iterations, and is 
+> followed by one final pass to generate a bed level mesh.  
 ```
 M502_FACTORY.gcode      ; OPTIONAL - load factory defaults
 M92_XYZ57_E48.gcode     ; ONLY IF NECESSARY! - (see docs)
