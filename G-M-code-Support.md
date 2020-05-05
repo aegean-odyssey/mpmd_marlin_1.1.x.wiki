@@ -66,6 +66,7 @@ the list links to the official Marlin G-code documentation.
  •[M140:&nbsp;Set&nbsp;Bed&nbsp;Temperature&nbsp;](http://marlinfw.org/docs/gcode/M140.html) 
  •[M155:&nbsp;Temperature&nbsp;Auto‑Report&nbsp;](http://marlinfw.org/docs/gcode/M155.html) 
  •[M190:&nbsp;Wait&nbsp;for&nbsp;Bed&nbsp;Temperature&nbsp;](http://marlinfw.org/docs/gcode/M190.html) 
+ •[M200:&nbsp;Set&nbsp;Filament&nbsp;Diameter&nbsp;](http://marlinfw.org/docs/gcode/M200.html) 
  •[M201:&nbsp;Set&nbsp;Print&nbsp;Max&nbsp;Acceleration&nbsp;](http://marlinfw.org/docs/gcode/M201.html) 
  •[M203:&nbsp;Set&nbsp;Max&nbsp;Feedrate&nbsp;](http://marlinfw.org/docs/gcode/M203.html) 
  •[M204:&nbsp;Set&nbsp;Starting&nbsp;Acceleration&nbsp;](http://marlinfw.org/docs/gcode/M204.html) 
@@ -104,7 +105,14 @@ We've modified some of Marlin's G/M code commands. For the most part, though, ou
 extend a command's capability, but does not change a command's original behavior. The affected
 commands are listed below.
 
-To work around limitations of the LCD/UI, we use the printer's single LED/pushbutton as a simple user interface (UI) for the M0/M1 and M600 commands. During normal operation, a flashing LED indicates that the printer is waiting for input from the user. The user presses the LED/pushbutton to continue.
+To work around limitations of the LCD/UI, we use the printer's single LED/pushbutton as a simple user
+interface (UI) for the M0/M1 and M600 commands. During normal operation, a flashing LED indicates that
+the printer is waiting for input from the user. The user presses the LED/pushbutton to continue.
+
+As of firmware release, `119r10`, the M665 command includes parameters to individually adjust the
+diagonal rod length and effective radius for each tower (in a similar manner to adjusting the tower
+angles). Note the with this change, the calibration radius is now set using the "V" parameter instead
+of the "B" parameter _(not backward compatible with Marlin)_.
 
 Codes M988 and M989 are not part of the original Marlin firmware. We've added these codes to 
 provide a mechanism to capture the printer's serial output (in a file on the SD card). This
@@ -165,6 +173,13 @@ M600 ...
 ; cyan flashing -- waiting for user to insert filament (press to continue)
 ; yellow flashing -- waiting for user before re-heating nozzle (press to continue)
 ; yellow solid -- nozzle re-heating, please stand-by
+```
+ •[M665:&nbsp;Delta&nbsp;Configuration&nbsp;](http://marlinfw.org/docs/gcode/M665.html) 
+```gcode
+; as of 119r10 (also note that the previous parameter "B" is now defined as "V")
+M665 A<number> B<number> C<number>  ; individually adjust to the diagonal rod length
+M665 D<number> E<number> F<number>  ; individually adjust the effective radius
+M665 V<number> ; set the calibration radius
 ```
  •M988:&nbsp;Open&nbsp;Capture&nbsp;File&nbsp; 
 ```gcode
