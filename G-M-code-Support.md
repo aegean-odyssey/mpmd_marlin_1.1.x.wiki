@@ -111,7 +111,7 @@ the printer is waiting for input from the user. The user presses the LED/pushbut
 
 As of firmware release, `119r10`, the M665 command includes parameters to individually adjust the
 diagonal rod length and effective radius for each tower (in a similar manner to adjusting the tower
-angles). Note the with this change, the calibration radius is now set using the "V" parameter instead
+angles). Note that with this change, the calibration radius is now set using the "V" parameter instead
 of the "B" parameter _(not backward compatible with Marlin)_.
 
 Codes M988 and M989 are not part of the original Marlin firmware. We've added these codes to 
@@ -146,7 +146,7 @@ M107
 ```
  •[M111:&nbsp;Debug&nbsp;Level&nbsp;](http://marlinfw.org/docs/gcode/M111.html)
 ```gcode
-M111 S128   ; (high bit set) disable probe compensation
+M111 S128  ; (high bit set) disable probe compensation
 ```
  •[M115:&nbsp;Firmware&nbsp;Info&nbsp;](http://marlinfw.org/docs/gcode/M115.html)
 ```gcode
@@ -154,7 +154,7 @@ M115       ; also shows version, release, compile-time options, build date
 ```
  •[M117:&nbsp;Set&nbsp;LCD&nbsp;Message&nbsp;](http://marlinfw.org/docs/gcode/M117.html)
 ```gcode
-M117 ...   ;  non-functional on the LCD - the command is ignored
+M117 ...   ; non-functional on the LCD - the command is ignored
 ```
  •[M118:&nbsp;Serial&nbsp;print&nbsp;](http://marlinfw.org/docs/gcode/M118.html) 
 ```gcode
@@ -177,8 +177,8 @@ M600 ...
  •[M665:&nbsp;Delta&nbsp;Configuration&nbsp;](http://marlinfw.org/docs/gcode/M665.html) 
 ```gcode
 ; as of 119r10 (also note that the previous parameter "B" is now defined as "V")
-M665 A<number> B<number> C<number>  ; individually adjust to the diagonal rod length
-M665 D<number> E<number> F<number>  ; individually adjust the effective radius
+M665 A<number> B<number> C<number> ; individually adjust to the diagonal rod length
+M665 D<number> E<number> F<number> ; individually adjust the effective radius
 M665 V<number> ; set the calibration radius
 ```
  •M988:&nbsp;Open&nbsp;Capture&nbsp;File&nbsp; 
