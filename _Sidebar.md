@@ -8,7 +8,7 @@
 * [Which Firmware?](Which-Firmware%3f)
 * [Installing the Firmware](Installing-the-Firmware)
 * [Calibrating the Printer](Calibrating-the-Printer)
-  * [Pre-heat Nozzle &amp; Bed?](Pre-heat-Nozzle-and-Bed%3f)
+  * [Pre-heat Nozzle &amp; Bed?](Pre‑heat-Nozzle-and-Bed%3f)
   * [Probe Compensation](Probe-Compensation-Note)
 * [Creating Files to Print](Configuring-a-Print)
 * [G/M-code Support](G-M-code-Support)
