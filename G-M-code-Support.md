@@ -167,12 +167,15 @@ M401       ; the hotend is the probe, so the command is ignored
 M402       ; the hotend is the probe, so the command is ignored
 ```
  •[M600:&nbsp;Filament&nbsp;Change&nbsp;](http://marlinfw.org/docs/gcode/M600.html) 
+> `NOTE:` If supplied, the absolute value for the parameters E (retract), L (load), 
+> and U (unload) must be less than `EXTRUDE_MAXLENGTH` (300).
 ```gcode
 M600 ...
 ; uses the pushbutton LED for user input:
 ; cyan flashing -- waiting for user to insert filament (press to continue)
 ; yellow flashing -- waiting for user before re-heating nozzle (press to continue)
 ; yellow solid -- nozzle re-heating, please stand-by
+; NOTE: absolute value of E, L, U parameters must be less than EXTRUDE_MAXLENGTH (300)
 ```
  •[M665:&nbsp;Delta&nbsp;Configuration&nbsp;](http://marlinfw.org/docs/gcode/M665.html) 
 ```gcode
