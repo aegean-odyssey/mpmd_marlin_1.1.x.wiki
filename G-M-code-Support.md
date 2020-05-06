@@ -168,7 +168,8 @@ M402       ; the hotend is the probe, so the command is ignored
 ```
  •[M600:&nbsp;Filament&nbsp;Change&nbsp;](http://marlinfw.org/docs/gcode/M600.html) 
 > `NOTE:` If supplied, the absolute value for the parameters E (retract), L (load), 
-> and U (unload) must be less than `EXTRUDE_MAXLENGTH` (500).
+> and U (unload) must be less than `EXTRUDE_MAXLENGTH` (500). Thanks to
+> [@whudson](https://github.com/whudson) for bringing this to light.
 ```gcode
 M600 ...
 ; uses the pushbutton LED for user input:
