@@ -5,6 +5,7 @@
 * [Home](Home)
 * [Quick Start](Quick-Start)
 * [Should you upgrade?](Should-you-upgrade%3f)
+  * [Some Use Cases](Use-Cases)
 * [Which Firmware?](Which-Firmware%3f)
 * [Installing the Firmware](Installing-the-Firmware)
 * [Calibrating the Printer](Calibrating-the-Printer)
