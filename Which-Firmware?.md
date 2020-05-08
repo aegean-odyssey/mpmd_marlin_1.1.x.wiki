@@ -1,4 +1,5 @@
 ### Choosing the Appropriate Firmware
+> Find firmware and supporting files in the assets section of the [latest release](https://github.com/aegean-odyssey/mpmd_marlin_1.1.x/releases/latest).
 
 The file name of the firmware identifies the compile-time options (described below) chosen for the particular firmware (.bin) file. Select the variant of firmware that matches your printer's stepper motor wiring, the power adapter in use, and the desired fan control. 
 
