@@ -95,6 +95,7 @@ the list links to the official Marlin G-code documentation.
  •[M665:&nbsp;Delta&nbsp;Configuration&nbsp;](http://marlinfw.org/docs/gcode/M665.html) 
  •[M666:&nbsp;Set&nbsp;Delta&nbsp;endstop&nbsp;adjustments&nbsp;](http://marlinfw.org/docs/gcode/M666.html) 
  •[M851:&nbsp;XYZ&nbsp;Probe&nbsp;Offset&nbsp;](http://marlinfw.org/docs/gcode/M851.html) 
+ •[M900:&nbsp;Linear&nbsp;Advance&nbsp;Factor&nbsp;](http://marlinfw.org/docs/gcode/M900.html) 
  •[M928:&nbsp;Start&nbsp;SD&nbsp;Logging&nbsp;](http://marlinfw.org/docs/gcode/M928.html) 
  •[M999:&nbsp;STOP&nbsp;Restart&nbsp;](http://marlinfw.org/docs/gcode/M999.html) 
 
@@ -113,6 +114,11 @@ As of firmware release, `119r10`, the M665 command includes parameters to indivi
 diagonal rod length and effective radius for each tower (in a similar manner to adjusting the tower
 angles). Note that with this change, the calibration radius is now set using the "V" parameter instead
 of the "B" parameter _(not backward compatible with Marlin)_.
+
+Firmware release, `119r11`, includes Marlin's linear advance feature; controlled via the M900 command.
+It is not clear if linear advance is a workable addition to the firmware, so the feature is disabled
+by default. More information about linear advance can be found in the Marlin documentation 
+([_see Linear Advance_](https://marlinfw.org/docs/features/lin_advance.html)). 
 
 Codes M988 and M989 are not part of the original Marlin firmware. We've added these codes to 
 provide a mechanism to capture the printer's serial output (in a file on the SD card). This
