@@ -13,10 +13,12 @@ note: brackets [] are not part of the file name
 
 Sadly, Monoprice does not seem to configure the stepper motors in its MP Mini Delta printer in a consistent manner. So far, we've identified two configurations -- the XYZ motors move in one direction with the E(xtruder) motor moving in the opposite direction. One can imagine two more configurations (where all motors move in the same direction) may be "in the field" as well. To accomodate these configurations, we build four variants:
 
-* ```-SM0001 - XYZ positive, E negative  (seems to be the 2018 wiring)```
-* ```-SM1110 - XYZ negative, E positive  (seems to be the 2019 wiring)```
-* ```-SM0000 - XYZ positive, E positive  (we've not seen this, yet)```
-* ```-SM1111 - XYZ negative, E negative  (we've not seen this, yet)```
+* `-SM0001 - XYZ positive, E negative  (seems to be the 2018 wiring)`
+* `-SM1110 - XYZ negative, E positive  (seems to be the 2019 wiring)`
+* `-SM0000 - XYZ positive, E positive  (we've not seen this, yet)`
+* `-SM1111 - XYZ negative, E negative`<s>`(we've not seen this, yet)`</s>
+
+> Thanks to [@Jaxtheripper](https://github.com/Jaxtheripper) for reporting that `-SM1111` has been "spotted in the wild".
 
 > `TIP:` If you are uncertain about which (stepper motor) variant to chose, try this procedure:
 > 1. make your best guess, and install the firmware (-SM0001 or -SM1110 is a good choice);
