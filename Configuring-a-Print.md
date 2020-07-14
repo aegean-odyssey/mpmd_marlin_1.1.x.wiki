@@ -66,6 +66,26 @@ G3 X0 Y-54 I54 E20 F900
 G92 E0
 ```
 
+###### [@Jaxtheripper](https://github.com/Jaxtheripper) makes some modifications for __`Simplify 3D`__:
+```gcode
+G28
+; set and wait on hot end temperature
+M104 S[extruder0_temperature] T0
+M109 S[extruder0_temperature] TO
+; set and wait on bed temperature
+M140 S[bed0_temperature]
+M190 S[bed0_temperature]
+; home axes, probe/adjust z-offset, and pause 4s
+G29 P0
+G0 X0 Y0 Z60 F3600
+G4 S4
+; extrude a strip outside of the perimeter
+G92 E0
+G1 X-50 Y0 Z0.32 F2700
+G3 X0 Y-50 I50 E20 F900
+G92 E0
+```
+
 ##### Sample end G-code
 
 At the end of the print, the following G-code ensures that the stepper motors and heaters
