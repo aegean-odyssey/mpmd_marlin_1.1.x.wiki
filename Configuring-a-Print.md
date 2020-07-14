@@ -71,7 +71,7 @@ G92 E0
 G28
 ; set and wait on hot end temperature
 M104 S[extruder0_temperature] T0
-M109 S[extruder0_temperature] TO
+M109 S[extruder0_temperature] T0
 ; set and wait on bed temperature
 M140 S[bed0_temperature]
 M190 S[bed0_temperature]
