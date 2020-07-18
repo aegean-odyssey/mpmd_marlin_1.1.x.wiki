@@ -110,6 +110,10 @@ To work around limitations of the LCD/UI, we use the printer's single LED/pushbu
 interface (UI) for the M0/M1 and M600 commands. During normal operation, a flashing LED indicates that
 the printer is waiting for input from the user. The user presses the LED/pushbutton to continue.
 
+As of firmware release, `119r12`, the M205 command's Q parameter has been changed to B to match 
+Marlin's 2.0 firmware. Though M205 Q is part of Marlin 1.1.9, we adopt Marlin 2.0's version of 
+the M205 command.
+
 As of firmware release, `119r10`, the M665 command includes parameters to individually adjust the
 diagonal rod length and effective radius for each tower (in a similar manner to adjusting the tower
 angles). Note that with this change, the calibration radius is now set using the "V" parameter instead
