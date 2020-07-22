@@ -4,6 +4,8 @@ Here is an overview of the process to install the mpmd_marlin_1.1.x firmware
 onto the Monoprice MP Mini Delta 3d printer. Follow these steps to convert the
 "stock" Mini Delta printer into an "open-source" Mini Delta printer.
 
+> You may also find this reference useful -- [@PurpleHullPeas'](https://github.com/PurpleHullPeas) [_Alternate Firmware Flashing Instructions_](https://drive.google.com/file/d/1qK-VuOvtXk0OAKperCJYZGfuytqHtzNo/view?usp=sharing)
+
 * __Step 1. Install the firmware__
 	_(see [Installing the Firmware](Installing-the-firmware))_
 
@@ -14,6 +16,7 @@ onto the Monoprice MP Mini Delta 3d printer. Follow these steps to convert the
 	* rename the [appropriate firmware file](Which-Firmware%3f) _(see [Which Firmware?](Which-Firmware%3f))_ to __`FIRMWARE.BIN`__
 	* copy the file, __`FIRMWARE.BIN`__, into the root directory of the SD card
 	* unzip the files in __`mpmd_marlin_1.1.x-uSDCard.zip`__
+	_(it's part of the [release](https://github.com/aegean-odyssey/mpmd_marlin_1.1.x/releases/latest); near the bottom of the page)_
 	* copy the file, __`FCUPDATE.FLG`__, into the root directory of the SD card
 	* copy the folder, __`setup_gcode`__, into the root directory of the SD card
 	* copy the examples folder, __`models`__ into the SD card's root directory
@@ -52,6 +55,16 @@ onto the Monoprice MP Mini Delta 3d printer. Follow these steps to convert the
 
 * __Step 4. Print Other Models__
 	_(see [Configuring a Print](Configuring-a-Print))_
+
+>[@PurpleHullPeas](https://github.com/PurpleHullPeas) _"cuts to the chase"_:
+>
+> There are a few small, but notable, differences between the recommended Start Gcode for stock firmware versus mpmd_marlin_1.1.x firmware;
+>
+> 1. You should delete any configuration lines (`M92`, `M665`, `M666`, `M301`, `M304`, `M500`, etc.) from your Start Gcode, because they could interfere with other values calibrated earlier in the Quick-Start Guide. I.E., it is recommended that you store your configuration values to EEPROM.
+>
+> 2. Your z-offset was set earlier using `M851` in the "Calibrating the Printer" section of the Quick-Start Guide. Return to that section if you need to adjust it.
+>
+> 3. `G29` does not work the same way as stock firmware. Your mpmd_marlin_1.1.x `G29` line should just read `G29 P0` _(see [Start/End G-code examples](Configuring-a-Print#startend-g-code))_ to do a single probe using the stored mesh from the "Calibrating the Printer" section of the Quick-Start Guide. Just running `G29` will redo the entire 7x7 bed at the default 55 mm probe radius.
 
   *slicing your own 3d models*
   
