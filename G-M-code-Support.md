@@ -16,7 +16,7 @@ the list links to the official Marlin G-code documentation.
  •[G4:&nbsp;Dwell&nbsp;](http://marlinfw.org/docs/gcode/G004.html) 
  •[G27:&nbsp;Park&nbsp;toolhead&nbsp;](http://marlinfw.org/docs/gcode/G027.html) 
  •[G28:&nbsp;Auto&nbsp;Home&nbsp;](http://marlinfw.org/docs/gcode/G028.html) 
- •[G29:&nbsp;Bed&nbsp;Leveling&nbsp;(Automatic)&nbsp;](http://marlinfw.org/docs/gcode/G029-abl.html) 
+ •[G29:&nbsp;Bed&nbsp;Leveling&nbsp;(Automatic)&nbsp;](http://marlinfw.org/docs/gcode/G029-abl-bilinear.html) 
  •[G30:&nbsp;Single&nbsp;Z‑Probe&nbsp;](http://marlinfw.org/docs/gcode/G030.html) 
  •[G33:&nbsp;Delta&nbsp;Auto&nbsp;Calibration&nbsp;](http://marlinfw.org/docs/gcode/G033.html) 
  •[G90:&nbsp;Absolute&nbsp;Positioning&nbsp;](http://marlinfw.org/docs/gcode/G090.html) 
@@ -130,7 +130,7 @@ capability is useful in creating some of the utility commands. (For example the 
 command uses M988/M989 to record the results of the entire calibration process.)
 
 
- •[G29:&nbsp;Bed&nbsp;Leveling&nbsp;(Automatic)&nbsp;](http://marlinfw.org/docs/gcode/G029-abl.html) 
+ •[G29:&nbsp;Bed&nbsp;Leveling&nbsp;(Automatic)&nbsp;](http://marlinfw.org/docs/gcode/G029-abl-bilinear.html) 
 ```gcode
 G29 P0     ; auto bed level, adjust for height (Z) only (same as G33 P1)
 G29 C1     ; create a plane bed level mesh using a least square fit of the existing mesh
