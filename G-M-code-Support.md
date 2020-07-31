@@ -110,6 +110,13 @@ To work around limitations of the LCD/UI, we use the printer's single LED/pushbu
 interface (UI) for the M0/M1 and M600 commands. During normal operation, a flashing LED indicates that
 the printer is waiting for input from the user. The user presses the LED/pushbutton to continue.
 
+As of firmware release, `119r12`, the M106/M107 fan control is supported in both the auto fan
+flavors `-ACfan` and the part cooling flavors `-PCfan` of firmware.  The `-ACfan` firmware 
+combines both fan functions into one: when the fan is disabled (`M106 S0`, `M107`), the fan 
+operates automatically at 100% whenever the hotend temperature exceeds 50&deg;C. Otherwise,
+the `M106 S<n>` command sets the fan speed. The `-PCfan` firmware treats the fan as a part 
+cooling fan only, directly controlled via the M106/M107 commands.
+
 As of firmware release, `119r12`, the M205 command's Q parameter has been changed to B to match 
 Marlin's 2.0 firmware. Though M205 Q is part of Marlin 1.1.9, we adopt Marlin 2.0's version of 
 the M205 command.
@@ -135,6 +142,23 @@ command uses M988/M989 to record the results of the entire calibration process.)
 G29 P0     ; auto bed level, adjust for height (Z) only (same as G33 P1)
 G29 C1     ; create a plane bed level mesh using a least square fit of the existing mesh
 ```
+> As of firmware release, `119r12`
+```gcode
+G29 C0       ; creates a valid mesh of all zeros (F, B, L, R can also be used)
+G29 C0 Z<n>  ; creates a valid mesh of all <n> values (F, B, L, R can also be used)
+G29 D        ; (dryrun) does not change the mesh; can be used to sample the bed
+G29 J        ; (without W) clears the mesh
+G29 W I<n> J<n> U  ; writes NaN in slot (I,J)
+G29 Q[1]     ; print the current mesh information 
+G29 Q0       ; list the current mesh in settings format
+G29 H        ; Marlin 2.0's H parameter is NOT supported
+```
+ •[G30:&nbsp;Single&nbsp;Z‑Probe&nbsp;](http://marlinfw.org/docs/gcode/G030.html) 
+> As of firmware release, `119r12`
+```gcode
+; G30 outputs, Bed X: <n> Y: <n> Z: <n> Q: <n>
+; where Q: <n> is the mesh-corrected Z value (Q only displays if the mesh is available)
+```
  •[M0‑M1:&nbsp;Unconditional&nbsp;stop&nbsp;](http://marlinfw.org/docs/gcode/M000-M001.html)
 ```gcode
 M0 ...
@@ -154,6 +178,11 @@ M107
 ; not available with the "auto-control" fan variant of firmware (-ACfan)  
 ; i.e., available with the "part-cooling" fan variant of firmware (-PCfan)
 ```
+> As of firmware release, `119r12`
+```gcode
+M106 S<n>  ; set the fan speed, 0-255. (-ACfan: 0 enables the AC fan)
+M107       ; disable the fan (-ACfan: enables the AC fan)
+```
  •[M111:&nbsp;Debug&nbsp;Level&nbsp;](http://marlinfw.org/docs/gcode/M111.html)
 ```gcode
 M111 S128  ; (high bit set) disable probe compensation
@@ -169,6 +198,11 @@ M117 ...   ; non-functional on the LCD - the command is ignored
  •[M118:&nbsp;Serial&nbsp;print&nbsp;](http://marlinfw.org/docs/gcode/M118.html) 
 ```gcode
 M118 {<string>}  ; send a control string ({<string>}) to the LCD
+```
+ •[M205:&nbsp;Set&nbsp;Advanced&nbsp;Settings&nbsp;](http://marlinfw.org/docs/gcode/M205.html) 
+> As of firmware release, `119r12`:
+```gcode
+M205 B<n>  ; changed to B (from Q) to match Marlin's 2.0 firmware
 ```
  •[M401:&nbsp;Deploy&nbsp;Probe&nbsp;](http://marlinfw.org/docs/gcode/M401.html)<br>
  •[M402:&nbsp;Stow&nbsp;Probe&nbsp;](http://marlinfw.org/docs/gcode/M402.html) 
