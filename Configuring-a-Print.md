@@ -66,6 +66,24 @@ G3 X0 Y-54 I54 E20 F900
 G92 E0
 ```
 
+###### [@PurpleHullPeas](https://github.com/PurpleHullPeas) makes a slight modification to the default Start Gcode for __`Cura slicer`__:
+```gcode
+G90 ; switch to absolute positioning 
+G92 E0 ; reset extrusion distance 
+G1 E20 F200 ; purge 20mm of filament to prime nozzle. 
+G92 E0 ; reset extrusion distance 
+G4 S5 ; Pause for 5 seconds to allow time for removing extruded filament 
+G28 ; start from home position 
+G1 E-6 F900 ; retract 6mm of filament before starting the bed leveling process 
+G92 E0 ; reset extrusion distance 
+G4 S5 ; pause for 5 seconds to allow time for removing extruded filament 
+G29 P0 ; Single probe for mpmd_marlin_1.1.x firmware. Adjust z-offset with M851 Z#.##.
+G1 Z30 ; raise Z 30mm to prepare for priming the nozzle 
+G1 E5 F200 ; extrude 5mm of filament to help prime the nozzle just prior to the start of the print 
+G92 E0 ; reset extrusion distance 
+G4 S5 ; pause for 5 seconds to allow time for cleaning the nozzle and build plate if needed 
+```
+
 ###### [@Jaxtheripper](https://github.com/Jaxtheripper) makes some modifications for __`Simplify 3D`__:
 ```gcode
 G28
