@@ -55,8 +55,8 @@ SD card and use the printer's "print" function to access them.
 
 Select print on the Mini Delta and choose the file, `AUTO_CALIBRATE.gcode`,
 (in the folder, `setup_gcode`) to perform the initial calibration for the
-printer. _Note: users with the stock build surface may wish to use _
-_`CALIBRATE_25MM.gcode`, instead (see [Issue #11](https://github.com/aegean-odyssey/mpmd_marlin_1.1.x/issues/11)). _
+printer. Note: users with the stock build surface may wish to use 
+`CALIBRATE_25MM.gcode`, instead (see [Issue #11](https://github.com/aegean-odyssey/mpmd_marlin_1.1.x/issues/11)). 
 This command will calibrate the printer geometry, create a bed 
 leveling grid, and save the settings to flash memory. The output that is
 normally sent to the serial port during this process is captured and 
