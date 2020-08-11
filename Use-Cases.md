@@ -19,7 +19,7 @@ Let's look at some use cases.
 * #### print with the printer via the micro sd card -- nothing fancy;
 
   This is the use case that motivated the mpmd_marlin_1.1.x project right
-  from the start. The goal is to produce a very useable "opensource upgrade"
+  from the start. The goal is to produce a very usable "opensource upgrade"
   (firmware, supporting files, and utilities) for the stock Monoprice MP Mini
   Delta printer. The project focuses on making the printer entirely usable in
   a stand-alone fashion, using the printer's micro SD card and the its one 
