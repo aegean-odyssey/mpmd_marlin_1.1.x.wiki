@@ -3,7 +3,7 @@
 
 ### Other Resources
 
-+ [Marlin4MPMD firmware Wiki](https:/github.com/mcheah/Marlin4MPMD/wiki)
++ [Marlin4MPMD firmware Wiki](https://github.com/mcheah/Marlin4MPMD/wiki)
 + [MP Mini Delta (Unofficial) Wiki](https://www.mpminidelta.com)
 + [Marlin Firmware](https://marlinfw.org)
 + [Debian "buster"](https://www.debian.org/releases/buster/)
