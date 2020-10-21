@@ -42,6 +42,7 @@ onto the Monoprice MP Mini Delta 3d printer. Follow these steps to convert the
   Use the printer's `PRINT` function to select the following commands: 
 
 	* __`/setup_gcode/AUTO_CALIBRATE.gcode`__ *(run a complete calibration with bed level)*
+		* You could instead run __`/setup_gcode/CALIBRATE_25MM.gcode`__ if you run into [_this effector collision issue_](https://github.com/aegean-odyssey/mpmd_marlin_1.1.x/issues/11).
 	* __`/setup_gcode/M851_Z450.gcode`__ *(adjust the bed offset -- 0.450 is a good guess)*
 	* __`/setup_gcode/M500_SAVE.gcode`__ *(save the settings to the flash memory)*
 
