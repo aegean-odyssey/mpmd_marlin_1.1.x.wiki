@@ -123,3 +123,16 @@ M500_SAVE.gcode
 	M851_Z800.gcode            ; set the "probe" Z offset to 0.800mm
 	M92_XYZ57_E48.gcode        ; corrections for 1/8 microstepping (older machines)
 ```
+
+### Dimensional Accuracy Calibration (Optional)
+Some people care about dimensional accuracy more than others. You could just scale your parts in your slicer, but this section provides methods for truly calibrating dimensional accuracy. The vertical (height) dimensional accuracy should already be correct in MPMD Marlin 1.1.X firmware (correct M92 XYZ values). Efforts on improving the calibration process for horizontal dimensional accuracy (via M665 adjustments) are ongoing, but current calibration methods are outlined here, by [@PurpleHullPeas](https://github.com/PurpleHullPeas).
+
+Because delta kinematics are highly coupled, bed leveling and dimensional accuracy must be calibrated simultaneously/iteratively (M665+M666 together). Completely calibrating dimensional accuracy requires the user to measure a [test print](https://www.thingiverse.com/thing:4126073) or carbon paper test (see notes for option 2) in order to properly adjust M665. 
+
+#### Dimensional Accuracy Calibration Option 1: 
+One method for calibrating dimensional accuracy in MPMD Marlin 1.1.X is summarized in [this flow chart](https://raw.githubusercontent.com/PurpleHullPeas/MPMD-AutoBedLevel-Cal/master/images/MPMDMarlin11X_DimensionalAccuracy.png). The basic procedure is to adjust M665, run `AUTO_CALIBRATE.gcode`, test dimensional accuracy, and then repeat until you are happy with the results. You can modify M665 by either sending commands over USB or editing the `AUTO_CALIBRATE.gcode` file by putting the new M665 value at the top. More details on the meanings behind the M665 values can be found in the script link for Option 2.
+
+#### Dimensional Accuracy Calibration Option 2: 
+[@PurpleHullPeas](https://github.com/PurpleHullPeas) wrote an [advanced Python script](https://github.com/PurpleHullPeas/MPMD-AutoBedLevel-Cal/blob/master/advanced/Advanced_Readme.md) to aid in simultaneously calibrating dimensional accuracy and bed leveling. The main advantages of using it, instead of the flow chart mentioned above, are that it includes [@see3d's ratio equation](https://github.com/aegean-odyssey/mpmd_marlin_1.1.x/issues/25) for automatically adjusting M665 L and that it includes a user prompt for automatically running the [carbon paper test](https://youtu.be/Sscz8CBmmok?t=460). 
+
+In older tutorials, the carbon paper test was included as part of a method for adjusting M665 R (currently only works for the Python script method); however, in its simplest form, running the carbon paper test by itself is just a much quicker alternative printing test hexagons. Therefore, it can be used in place of a test print for any horizontal dimensional accuracy calibration method. The carbon paper test also has the advantage of being measured independently of extrusion/flow calibration. If you are hesitant to buy carbon paper, see the notes in the previously-linked video description about using Taco Bell receipts, instead.
