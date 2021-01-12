@@ -20,6 +20,8 @@ Sadly, Monoprice does not seem to configure the stepper motors in its MP Mini De
 
 > Thanks to [@Jaxtheripper](https://github.com/Jaxtheripper) for reporting that `-SM1111` has been "spotted in the wild".
 
+> `TIP:` While you are **still on stock firmware**, send `M503`.</br> 2018 wiring corresponds to `Invert axis: M562 XYZE XYZABCD---+-+-`. Make sure your printer still homes correctly to make extra sure that this is correct for your printer.
+
 > `TIP:` If you are uncertain about which (stepper motor) variant to chose, try this procedure:
 > 1. make your best guess, and install the firmware (-SM0001 or -SM1110 is a good choice);
 > 2. center the print head, then home the printer, ___BUT remove power when the stepper motors begin to move___;
