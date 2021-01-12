@@ -18,7 +18,7 @@ program via the USB port or directly on the printer via a micro SD card:
 #### via the USB port
 
 * calibrate the machine parameters
-> `NOTE:` The calibrate command, `G33`, can take several minutes to execute, repeatedly performing
+> `NOTE:` The calibrate command, `G33 T`, can take several minutes to execute, repeatedly performing
 > calibration cycles to improve its calibration results (minimize calibration error). The process 
 > usually completes in fewer than 10 iterations.  
 ```gcode
@@ -28,7 +28,7 @@ M502        ; OPTIONAL - load factory defaults
 M92 X57.14 Y57.14 Z57.14 E48.50
 M665 L123.0 H134.0 R63.35
 ;
-G33         ; automatically calibrate
+G33 T       ; automatically calibrate
 M500        ; save
 ```
 
