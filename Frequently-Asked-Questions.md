@@ -1,14 +1,13 @@
 # Frequently Asked Questions
 
 ## Common Issues
-* [I'm getting a Thermal Runaway Protection error with the `-05Alimit` firmware.](#im-getting-a-thermal-runaway-protection-error-with-the--05alimit-firmware)
-
-
+* [Why am I getting a Thermal Runaway Protection error with the `-05Alimit` firmware?](#im-getting-a-thermal-runaway-protection-error-with-the--05alimit-firmware)
+* [Settings are INCORRECT for older printers with 1/8 micro-stepping. How can I make it work?](#settings-are-incorrect-for-older-printers-with-18-micro-stepping)
 
 ***
-## Common Issues
+# Common Issues
 
-### I'm getting a Thermal Runaway Protection error with the `-05Alimit` firmware.
+## I'm getting a Thermal Runaway Protection error with the `-05Alimit` firmware.
 
 Yes, the "thermal runaway" results from a limitation of the `-05Alimit` variant of the firmware.
 
@@ -16,3 +15,17 @@ Since the firmware gives priority to heating the nozzle (hotend), it does not ma
 
 More discussion in [issue #1](/aegean-odyssey/mpmd_marlin_1.1.x/issues/1).
 
+## Settings are INCORRECT for older printers with 1/8 micro-stepping.
+
+[@cscott](/cscott) points out in [issue #4](/aegean-odyssey/mpmd_marlin_1.1.x/issues/4) that the firmware's default settings are not suitable for printers that use 1/8 micro-stepping motors -- but there is a fix.
+
+In order to use `mpmd_marlin_1.1.x` firmware with these printers, a few of the settings need to be adjusted __BEFORE__ performing the auto-calibration steps on the printer. As of release `119r09`, the contents of the micro SD card include the command, `M92_XYZ57_E48.gcode`, to assist. Using the `/gcode_setup` commands on micro SD card, the initial calibration becomes:
+
+```
+M502_FACTORY.gcode
+M92_XYZ57_E48.gcode
+AUTO_CALIBRATE.gcode
+M500_SAVE.gcode
+```
+
+More information can be found in the wiki, [Calibrating the Printer](/aegean-odyssey/mpmd_marlin_1.1.x/wiki/Calibrating-the-Printer).
