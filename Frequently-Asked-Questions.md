@@ -3,6 +3,8 @@
 ## Common Issues
 * [Why am I getting a Thermal Runaway Protection error with the `-05Alimit` firmware?](#im-getting-a-thermal-runaway-protection-error-with-the--05alimit-firmware)
 * [Settings are INCORRECT for older printers with 1/8 micro-stepping. How can I make it work?](#settings-are-incorrect-for-older-printers-with-18-micro-stepping)
+* [Why does the `G29` command abort and report "Error:Probing failed"?](#the-g29-command-reports-errorprobing-failed)
+
 
 ***
 # Common Issues
@@ -29,3 +31,7 @@ M500_SAVE.gcode
 ```
 
 More information can be found in the wiki, [Calibrating the Printer](/aegean-odyssey/mpmd_marlin_1.1.x/wiki/Calibrating-the-Printer).
+
+## The `G29` command reports "Error:Probing failed"
+
+The specs for the printer claim a build radius of 55mm, but on some printers it doesn't seem to be the case. The nozzle sits a bit high on these printers and allows the carriage to collide with the bed retaining pin. Though it is ugly, it is probably better that the initial setup of the printer detects this situation so the user is aware that the printer is not quite up to spec. There are options for the `G29` command to avoid the situation, as well as some other work-arounds that are discussed in [issue #11](/aegean-odyssey/mpmd_marlin_1.1.x/issues/11), [issue #15](/aegean-odyssey/mpmd_marlin_1.1.x/issues/15), and [issue #19](/aegean-odyssey/mpmd_marlin_1.1.x/issues/19).
