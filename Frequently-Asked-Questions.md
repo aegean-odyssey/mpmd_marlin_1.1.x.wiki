@@ -1,4 +1,4 @@
-# Frequently Asked Questions
+<!-- # Frequently Asked Questions -->
 
 ## Common Issues
 * [Why am I getting a Thermal Runaway Protection error with the `-05Alimit` firmware?](#im-getting-a-thermal-runaway-protection-error-with-the--05alimit-firmware)
