@@ -4,7 +4,7 @@
 * [Why am I getting a Thermal Runaway Protection error with the `-05Alimit` firmware?](#im-getting-a-thermal-runaway-protection-error-with-the--05alimit-firmware)
 * [Settings are INCORRECT for older printers with 1/8 micro-stepping. How can I make it work?](#settings-are-incorrect-for-older-printers-with-18-micro-stepping)
 * [Why does the `G29` command abort and report "Error:Probing failed"?](#the-g29-command-reports-errorprobing-failed)
-
+* [Why does the printer go "haywire" during auto-calibration?](#the-printer-goes-haywire-during-auto-calibration)
 
 ***
 # Common Issues
@@ -35,3 +35,12 @@ More information can be found in the wiki, [Calibrating the Printer](/aegean-ody
 ## The `G29` command reports "Error:Probing failed"
 
 The specs for the printer claim a build radius of 55mm, but on some printers it doesn't seem to be the case. The nozzle sits a bit high on these printers and allows the carriage to collide with the bed retaining pin. Though it is ugly, it is probably better that the initial setup of the printer detects this situation so the user is aware that the printer is not quite up to spec. There are options for the `G29` command to avoid the situation, as well as some other work-arounds that are discussed in [issue #11](/aegean-odyssey/mpmd_marlin_1.1.x/issues/11), [issue #15](/aegean-odyssey/mpmd_marlin_1.1.x/issues/15), and [issue #19](/aegean-odyssey/mpmd_marlin_1.1.x/issues/19).
+
+## The printer goes "haywire" during auto-calibration
+
+In [issue #4](/aegean-odyssey/mpmd_marlin_1.1.x/issues/4), @cscott reports crashes, erratic motion, and non-sensical output during the printer's auto-calibration process after installing firmware. In essence, the firmware _appears_ to be badly broken. Bizarre or erratic motion is a strong indication that there is a problem with the settings. The `M502` (load factory settings) command followed by the `M500` (save settings) command should get the firmware operating from a known "ground" state.  Using the `/gcode_setup` commands on micro SD card:
+
+```
+M502_FACTORY.gcode
+M500_SAVE.gcode
+```
