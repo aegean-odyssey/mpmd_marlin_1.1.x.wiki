@@ -1,10 +1,14 @@
 <!-- # Frequently Asked Questions -->
 
+<small>
+
 ## Common Issues
 * [Why am I getting a Thermal Runaway Protection error with the `-05Alimit` firmware?](#im-getting-a-thermal-runaway-protection-error-with-the--05alimit-firmware)
 * [Settings are INCORRECT for older printers with 1/8 micro-stepping. How can I make it work?](#settings-are-incorrect-for-older-printers-with-18-micro-stepping)
 * [Why does the `G29` command abort and report "Error:Probing failed"?](#the-g29-command-reports-errorprobing-failed)
 * [Why does the printer go "haywire" during auto-calibration?](#the-printer-goes-haywire-during-auto-calibration)
+
+</small>
 
 ***
 # Common Issues
