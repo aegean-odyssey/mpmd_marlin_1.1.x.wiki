@@ -37,7 +37,7 @@ The Monoprice MP Mini Delta has one fan that serves as both the hot end cooling 
 * ```-ACfan - the fan operates automatically as the hot end cooling fan```
 * ```-PCfan - the fan is controlled (M106/M107) as the part cooling fan```
 
-> `TIP:` I think for most users, the `-ACfan` option is the safer choice. The fan will operate whenever the hot end is above 50°C to minimize "heat creep" issues. The downside is that the fan operates during the initial layers of printing which may not be desirable -- though in our experience printing with the firmware, this has not been a problem.
+> `TIP:` I think for most users, the `-ACfan` option is the proper choice. When the fan speed is set to zero, it will operate whenever the hot end is above 50°C to minimize "heat creep" issues. Otherwise the fan speed is controlled via `M106/M107`. The downside is that unless the fan speed is deliberately set to a low value other than zero (at the start of a print), the fan operates during the initial layers of printing which may not be desirable. In our experience printing PLA with the firmware, this has not been a problem.
 
 #### 60W or 120W Power Supply
 
