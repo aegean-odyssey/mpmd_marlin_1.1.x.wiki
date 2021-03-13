@@ -59,8 +59,12 @@ firmware without installing the development tools on your local computer _(see [
 * WIFI is __NOT__ supported. The M-codes to configure and use the wifi connection are __not__ 
 included in this firmware. And though the wifi can be configured via the mobile app and the
 printer can establish wifi connections, the wifi connection, as is, is not reliable enough to
-do anything useful. (much more work and understanding are needed here to find a solution) 
+do anything useful. (Much more work and understanding are needed here to find a solution.)
 
+  Note that if the wifi access point configuration is setup before installing mpmd_marlin_1.1.x then the
+printer web interface will still display limited printer status (idle/printing, percent
+complete, and extruder/bed current temperature and set point).
+ 
 * Monoprice MP Mini Delta printers are not all wired in the same way! In particular, the 
 directions of the stepper motors may be inverted from one printer to the next. Rather than
 wire their printers consistently, Monoprice includes an M-code in its stock Monoprice firmware
