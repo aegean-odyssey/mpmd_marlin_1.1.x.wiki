@@ -20,6 +20,7 @@
 * [Development](Development)
   * [Loose Ends](Loose-Ends)
 * [Other Resources](Resources)
+* [FAQs](Frequently-Asked-Questions)
 </h6>
 
 ###### &nbsp;
