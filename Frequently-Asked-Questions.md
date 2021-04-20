@@ -7,6 +7,8 @@
 * [Settings are INCORRECT for older printers with 1/8 micro-stepping. How can I make it work?](#settings-are-incorrect-for-older-printers-with-18-micro-stepping)
 * [Why does the `G29` command abort and report "Error:Probing failed"?](#the-g29-command-reports-errorprobing-failed)
 * [Why does the printer go "haywire" during auto-calibration?](#the-printer-goes-haywire-during-auto-calibration)
+* [I am having trouble connecting over USB on Windows 10. How can I fix this?](#windows-10-requires-special-drivers)
+* [I flashed the firmware and ran the auto calibration, but now nothing I slice prints correctly. What went wrong?](#cannot-print-well-after-firmware-flashing-and-auto-calibration)
 
 </small>
 
@@ -48,3 +50,11 @@ In [issue #4](/aegean-odyssey/mpmd_marlin_1.1.x/issues/4), @cscott reports crash
 M502_FACTORY.gcode
 M500_SAVE.gcode
 ```
+
+## Windows 10 Requires Special Drivers
+
+Please see the wiki page on [Pronterface Tips](https://github.com/aegean-odyssey/mpmd_marlin_1.1.x/wiki/Pronterface-Tips) for more details.
+
+## Cannot Print Well After Firmware Flashing and Auto Calibration
+
+This most commonly occurs when someone did not complete _ALL_ of the steps in the [Quick Start](https://github.com/aegean-odyssey/mpmd_marlin_1.1.x/wiki/Quick-Start). i.e., this usually happens when someone flashes the firmware and runs auto calibration, but does not appropriately update their Start Gcode and/or z-offset. Due to the nature of how some people set configuration values for their printer on stock firmware (especially if you have blindly copy-pasted anything into your Start Gcode in the past), it is recommended to start over at "Step 2: Calibrate the Printer" if you have tried to print a file with your old Start Gcode.
