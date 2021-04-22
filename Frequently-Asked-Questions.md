@@ -53,8 +53,16 @@ M500_SAVE.gcode
 
 ## Windows 10 Requires Special Drivers
 
-Please see the wiki page on [Pronterface Tips](https://github.com/aegean-odyssey/mpmd_marlin_1.1.x/wiki/Pronterface-Tips) for more details.
+It appears that Microsoft Windows does __NOT__ recognize the USB serial link created by the mpmd_marlin_1.1.x firmware. Consequently, Pronterface does not identify a COM port that can be used to connect to the printer. This issue is reported by [`@ramin3`](https://github.com/ramin3) in [this issue](https://github.com/aegean-odyssey/mpmd_marlin_1.1.x/issues/2) with follow-up in [this issue](https://github.com/aegean-odyssey/mpmd_marlin_1.1.x/issues/5). Apparently, Windows COM port drivers are needed. 
+
+> Kudos to [`@PurpleHullPeas`](https://github.com/PurpleHullPeas) for coming up with the solution: install the Windows COM port drivers from Marlin4MPMD (actually from STMicroelectronics).
+
+Information and the drivers can be found at:
+* [mcheah/Marlin4MPMD/windows drivers](https://github.com/mcheah/Marlin4MPMD/tree/master/windows%20drivers); and
+* [aegean-odyssey/marlin4mpmd_1.3.3 (a clone of Marlin4MPMD)](https://github.com/aegean-odyssey/marlin4mpmd_1.3.3/tree/master/Marlin4MPMD-1.3.3/windows%20drivers)
 
 ## Cannot Print Well After Firmware Flashing and Auto Calibration
 
-This most commonly occurs when someone did not complete _ALL_ of the steps in the [Quick Start](https://github.com/aegean-odyssey/mpmd_marlin_1.1.x/wiki/Quick-Start). i.e., this usually happens when someone flashes the firmware and runs auto calibration, but does not appropriately update their Start Gcode and/or z-offset. Due to the nature of how some people set configuration values for their printer on stock firmware (especially if you have blindly copy-pasted anything into your Start Gcode in the past), it is recommended to start over at "Step 2: Calibrate the Printer" if you have tried to print a file with your old Start Gcode.
+This most commonly occurs when someone did not complete _ALL_ of the steps in the [Quick Start](https://github.com/aegean-odyssey/mpmd_marlin_1.1.x/wiki/Quick-Start), as seen [here](https://www.reddit.com/r/mpminidelta/comments/kmk1yi/troubleshooting_help/), [here](https://www.reddit.com/r/mpminidelta/comments/mvvfq8/thanks_for_all_the_help_today_but_i_have_one_more/), and [here](https://www.facebook.com/groups/mpminideltaowners/permalink/4426666474015471/). i.e., this usually happens when someone flashes the firmware and runs auto calibration, but does not appropriately update their Start Gcode and/or z-offset. Due to the nature of how some people set configuration values for their printer on stock firmware (especially if you have blindly copy-pasted anything into your Start Gcode in the past), it is recommended to start over at "Step 2: Calibrate the Printer" if you have tried to print a file with your old Start Gcode. 
+
+In other words, not everything in mpmd_marlin_1.1.x firmware works exactly like stock firmware. You may have inadvertently set some bad EEPROM settings if you ran stock-style gcode after flashing mpmd_marlin_1.1.x. This is why it is recommended to wipe your machine settings, re-calibrate, print one of the included test models, and then update your Start Gcode, as is covered in the [Quick Start](https://github.com/aegean-odyssey/mpmd_marlin_1.1.x/wiki/Quick-Start).
