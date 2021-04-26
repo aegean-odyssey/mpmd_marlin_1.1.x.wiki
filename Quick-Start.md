@@ -57,21 +57,32 @@ onto the Monoprice MP Mini Delta 3d printer. Follow these steps to convert the
 	* __`/models/monoprice_cat.gcode`__ *(or other file in the models folder)*
 
 
-* __Step 4. Print Other Models__
+* __Step 4. Update Start G-Code and Print Other Models__
 	_(see [Configuring a Print](Configuring-a-Print))_
 
 >[@PurpleHullPeas](https://github.com/PurpleHullPeas) _"cuts to the chase"_:
 >
 > There are a few small, but notable, differences between the recommended Start Gcode for stock firmware versus mpmd_marlin_1.1.x firmware;
 >
-> 1. You should delete any configuration lines (`M92`, `M665`, `M666`, `M301`, `M304`, `M500`, etc.) from your Start Gcode, because they could interfere with other values calibrated earlier in the Quick-Start Guide. I.E., it is recommended that you store your configuration values to EEPROM.
+> a. You should delete any configuration lines (`M92`, `M665`, `M666`, `M301`, `M304`, `M500`, etc.) from your Start Gcode, because they could interfere with other values calibrated earlier in the Quick-Start Guide. I.E., it is recommended that you store your configuration values to EEPROM.
 >
-> 2. Your z-offset was set earlier using `M851` in the "Calibrating the Printer" section of the Quick-Start Guide. Return to that section if you need to adjust it.
+> b. Your z-offset was set earlier using `M851` in the "Calibrating the Printer" section of the Quick-Start Guide. Return to that section if you need to adjust it.
 >
-> 3. `G29` does not work the same way as stock firmware. Your mpmd_marlin_1.1.x `G29` line should just read `G29 P0` _(see [Start/End G-code examples](Configuring-a-Print#startend-g-code))_ to do a single probe using the stored mesh from the "Calibrating the Printer" section of the Quick-Start Guide. Just running `G29` will redo the entire 7x7 bed at the default 55 mm probe radius.
+> c. `G29` does not work the same way as stock firmware. Your mpmd_marlin_1.1.x `G29` line should just read `G29 P0` _(see [Start/End G-code examples](Configuring-a-Print#startend-g-code))_ to do a single probe using the stored mesh from the "Calibrating the Printer" section of the Quick-Start Guide. Just running `G29` will redo the entire 7x7 bed at the default 55 mm probe radius.
 
   *slicing your own 3d models*
   
 	* install a (Mini Delta) printer profile in your slicing program 
 	* configure the print start and end G-code in your slicing program
 	* slice models, copy to and print from the micro SD card
+
+* __Step 5. Frequently Asked Questions__
+
+	* Are you having trouble? 
+		* Before posting a question to GitHub or social media, please check the [FAQs](https://github.com/aegean-odyssey/mpmd_marlin_1.1.x/wiki/Frequently-Asked-Questions) 
+  for some of the most common questions related to mpmd_marlin_1.1.x. 
+		* You could also try reading through the topics in the sidebar to see if it is covered elsewhere in this wiki. 
+
+	* Still cannot find your problem listed? The preferred platform for questions related to mpmd_marlin_1.1.x is GitHub. 
+		* For firmware bugs, you can file an [issue](https://github.com/aegean-odyssey/mpmd_marlin_1.1.x/issues). 
+		* For general troubleshooting questions, you can start a [discussion](https://github.com/aegean-odyssey/mpmd_marlin_1.1.x/discussions). 
