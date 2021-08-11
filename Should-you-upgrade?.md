@@ -1,3 +1,7 @@
+> #### IMPORTANT CAVEAT
+> The `mpmd_marlin_1.1.x` firmware is __NOT__ designed for the __V2__ model of the Monoprice Mini Delta 3D printer. Monoprice recently began selling a __V2__ model of the printer, and I doubt that this firmware is compatible. ___Please, do NOT try to install this firmware on the Monoprice Mini Delta V2 printer.___
+
+
 <!-- ## Should you upgrade? -->
 ### Why upgrade?
 
