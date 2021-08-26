@@ -34,6 +34,8 @@ onto the Monoprice MP Mini Delta 3d printer. Follow these steps to convert the
 	* delete the file, __`FCUPDATE.FLG`__, from the SD card
 	<br/>_(this prevents the printer from continually updating its firmware)_ 
 
+  *if the firmware did not flash*
+	* refer to [micro SD card] or use the original microSD card because the bootloader is picky
 
 * __Step 2. Calibrate the printer__
 	_(see [Calibrating the Printer](Calibrating-the-Printer))_
