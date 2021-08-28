@@ -13,7 +13,7 @@ Notice, though, that the connector, two resistors, and transistor that make up t
 #### Parts List
 |id|description|package|note|
 |-|-|-|-|
-|R41| 33&ohm; resistor  |SMD 0603| _10&ohm; - 100&ohm; should work_ | 
+|R41| 24&ohm; resistor  |SMD 0603| _10&ohm; - 100&ohm; should work_ | 
 |R42| 10k&ohm; resistor |SMD 0603| |
 |Q3 | AO3402 (A29T) N-channel MOSFET |SOT-23| ___mounted upside down!___ |
 |FAN| B2B-XH-A shrouded header |through-hole| |
