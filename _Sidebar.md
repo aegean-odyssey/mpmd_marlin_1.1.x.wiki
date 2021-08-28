@@ -17,6 +17,7 @@
   * [M990 Simple Upload](M990-Simple-Upload)
 * [OctoPrint-plugin](OctoPrint-plugin)
 * [Pronterface Tips](Pronterface-Tips)
+* [Extra Fan Output (FAN1)](Extra-Fan-Output)
 * [Development](Development)
   * [Loose Ends](Loose-Ends)
 * [Other Resources](Resources)
