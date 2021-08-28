@@ -24,4 +24,4 @@ In the firmware, in Marlin terms, this extra fan is considered `FAN1` (the stock
 
 #### More
 
-More discussion about the extra FAN can be found is issue #76.
+More discussion about the extra FAN can be found is issue [#76, FAN needs support](https://github.com/aegean-odyssey/mpmd_marlin_1.1.x/issues/76).
