@@ -1,5 +1,5 @@
 
-* *more details belong here...*
+<!-- * *more details belong here...* -->
 
 ### Other Resources
 
@@ -21,4 +21,8 @@
  
 + [STM32CubeF0 (STMicroelectronics)](https://www.st.com/content/st_com/en/products/embedded-software/mcu-mpu-embedded-software/stm32-embedded-software/stm32cube-mcu-mpu-packages/stm32cubef0.html)
 
-+ [GNU Arm Embedded Toolchain](https://developer.arm.com/tools-and-software/open-source-software/developer-tools/gnu-toolchain/gnu-rm)
+  The software developers kit (SDK) for STMicroelectronics' STM32F070 microcontroller. This is the computer part found on the controller board of the Monoprice Mini Delta printer (V1).
+
++ [GNU Arm Embedded Toolchain](https://developer.arm.com/tools-and-software/open-source-software/developer-tools/gnu-toolchain/gnu-rm/downloads)
+
+  The gcc compiler and associates tools used to build this project. This toolchain is based on the Free Software Foundation (FSF) GNU open source tools and newlib.
