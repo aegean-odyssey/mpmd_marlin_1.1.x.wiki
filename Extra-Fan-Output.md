@@ -12,7 +12,7 @@ Notice, though, that the connector, two resistors, and transistor that make up t
 
 (trying to add image, sorry if it breaks things ;~;)
 
-![Schematic visualization](https://user-images.githubusercontent.com/70295538/161035293-3f39a880-da79-4252-a396-a5dd19132664.jpg|width=50)
+<img alt="Component placement visualization" src="user-images.githubusercontent.com/1350411/131216254-cf9f8bec-68c0-4e87-982e-7372a3ce2920.jpg" width="50%" />
 
 
 (trying to add image, sorry if it breaks things ;~;)
