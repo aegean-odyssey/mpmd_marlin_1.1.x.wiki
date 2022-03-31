@@ -12,7 +12,7 @@ Notice, though, that the connector, two resistors, and transistor that make up t
 
 ![Component Placement Visualization](https://user-images.githubusercontent.com/70295538/161037636-b39c23e4-af0e-48fb-8ae4-d00aa3fd36e0.jpg)
 
-Visualization created by, and used by, Matthew Upp at Gigdigit.
+Component placement visualization created by Matthew Upp at Gigdigit.
 
 [Original Image Size](https://user-images.githubusercontent.com/1350411/131216254-cf9f8bec-68c0-4e87-982e-7372a3ce2920.jpg)
 
