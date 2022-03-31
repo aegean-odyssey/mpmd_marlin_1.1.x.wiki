@@ -13,7 +13,9 @@ Notice, though, that the connector, two resistors, and transistor that make up t
 (trying to add image, sorry if it breaks things ;~;)
 
 
-![asdf](user-images.githubusercontent.com/1350411/131216254-cf9f8bec-68c0-4e87-982e-7372a3ce2920.jpg|width=400px)
+![Component Placement Visualization](https://user-images.githubusercontent.com/70295538/161037636-b39c23e4-af0e-48fb-8ae4-d00aa3fd36e0.jpg)
+
+[Original Image Size](user-images.githubusercontent.com/1350411/131216254-cf9f8bec-68c0-4e87-982e-7372a3ce2920.jpg)
 
 
 (trying to add image, sorry if it breaks things ;~;)
