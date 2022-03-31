@@ -10,6 +10,12 @@ Notice, though, that the connector, two resistors, and transistor that make up t
 <img alt="fan output, populated" src="fan1-parts-MatthewUpps.jpg" width="40%" />
 <img alt="fan output, schematic" src="fan1-schematic-mulcmu.png" width="58%" />
 
+(trying to add image, sorry if it breaks things ;~;)
+
+![Visualization created, and used, by Matthew Upp at Gigdigit.](user-images.githubusercontent.com/1350411/131216254-cf9f8bec-68c0-4e87-982e-7372a3ce2920.jpg|width=50)
+
+(trying to add image, sorry if it breaks things ;~;)
+
 #### Parts List
 |id|description|package|note|
 |-|-|-|-|
