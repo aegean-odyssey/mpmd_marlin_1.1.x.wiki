@@ -35,7 +35,7 @@ onto the Monoprice MP Mini Delta 3d printer. Follow these steps to convert the
 	<br/>_(this prevents the printer from continually updating its firmware)_ 
 
   *if the firmware did not flash*
-	* refer to [micro SD card] or use the original microSD card because the bootloader is picky
+	* refer to [micro SD card](Installing-the-firmware#formatting-a-compatible-sd-card) or use the original microSD card because the bootloader is picky
 
 * __Step 2. Calibrate the printer__
 	_(see [Calibrating the Printer](Calibrating-the-Printer))_
@@ -65,6 +65,8 @@ onto the Monoprice MP Mini Delta 3d printer. Follow these steps to convert the
 * __Step 4. Update Start G-Code and Print Other Models__
 	_(see [Configuring a Print](Configuring-a-Print))_
 
+  Essentially, just choose one of the [Start/End G-code examples](Configuring-a-Print#startend-g-code) to copy-paste it into your slicer. 
+
 >[@PurpleHullPeas](https://github.com/PurpleHullPeas) _"cuts to the chase"_:
 >
 > There are a few small, but notable, differences between the recommended Start Gcode for stock firmware versus mpmd_marlin_1.1.x firmware;
@@ -74,6 +76,8 @@ onto the Monoprice MP Mini Delta 3d printer. Follow these steps to convert the
 > b. Your z-offset was set earlier using `M851` in the "Calibrating the Printer" section of the Quick-Start Guide. Return to that section if you need to adjust it.
 >
 > c. `G29` does not work the same way as stock firmware. Your mpmd_marlin_1.1.x `G29` line should just read `G29 P0` _(see [Start/End G-code examples](Configuring-a-Print#startend-g-code))_ to do a single probe using the stored mesh from the "Calibrating the Printer" section of the Quick-Start Guide. Just running `G29` will redo the entire 7x7 bed at the default 55 mm probe radius.
+>
+> d. There are very notable differences in temperature management, so choosing one of the [Start/End G-code examples](Configuring-a-Print#startend-g-code) is a safer bet when it comes to initially heating the nozzle and bed. 
 
   *slicing your own 3d models*
   
