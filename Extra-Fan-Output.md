@@ -18,7 +18,7 @@ Component placement visualization created by Matthew Upp at Gigdigit.
 
 
 #### Parts List
-|id|description|package|note|where to buy|
+|id|description|package|note|available source|
 |-|-|-|-|-|
 |R41| 24&ohm; resistor  |SMD 0603| _10&ohm; - 100&ohm; should work_ | [118-CR0603-FX-24R0ELFCT-ND](https://www.digikey.com/en/products/detail/bourns-inc/CR0603-FX-24R0ELF/3783877?s=N4IgTCBcDaIIxwBwFoDCAlADANkwZmQDEANZMAFiwFEAZQ1AFWQDkAREAXQF8g) |
 |R42| 10k&ohm; resistor |SMD 0603| | [RMCF0603FT10K0CT-ND‎](https://www.digikey.com/en/products/detail/stackpole-electronics-inc/RMCF0603FT10K0/1761235?s=N4IgTCBcDaIEoFkDCAxADANjQZhQFQEY0BpNJPAWgDkARQOAIQBdAXyA) |
