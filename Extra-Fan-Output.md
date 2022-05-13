@@ -18,12 +18,12 @@ Component placement visualization created by Matthew Upp at Gigdigit.
 
 
 #### Parts List
-|id|description|package|note|
-|-|-|-|-|
-|R41| 24&ohm; resistor  |SMD 0603| _10&ohm; - 100&ohm; should work_ | 
-|R42| 10k&ohm; resistor |SMD 0603| |
-|Q3 | AO3402 (A29T) N-channel MOSFET |SOT-23| ___mounted upside down!___ |
-|FAN| B2B-XH-A shrouded header |through-hole| |
+|id|description|package|note|where to buy|
+|-|-|-|-|-|
+|R41| 24&ohm; resistor  |SMD 0603| _10&ohm; - 100&ohm; should work_ | [118-CR0603-FX-24R0ELFCT-ND](https://www.digikey.com/en/products/detail/bourns-inc/CR0603-FX-24R0ELF/3783877?s=N4IgTCBcDaIIxwBwFoDCAlADANkwZmQDEANZMAFiwFEAZQ1AFWQDkAREAXQF8g) |
+|R42| 10k&ohm; resistor |SMD 0603| | [RMCF0603FT10K0CT-ND‎](https://www.digikey.com/en/products/detail/stackpole-electronics-inc/RMCF0603FT10K0/1761235?s=N4IgTCBcDaIEoFkDCAxADANjQZhQFQEY0BpNJPAWgDkARQOAIQBdAXyA) |
+|Q3 | AO3402 (A29T) N-channel MOSFET |SOT-23| ___mounted upside down!___ | [785-1002-1-ND](https://www.digikey.com/en/products/detail/alpha-omega-semiconductor-inc/AO3402/1855774?s=N4IgTCBcDaIOwA4CsBaAjABg2dKByAIiALoC%2BQA) |
+|FAN| B2B-XH-A shrouded header |through-hole| | [455-2247-ND](https://www.digikey.com/en/products/detail/jst-sales-america-inc/B2B-XH-A-LF-SN/1651045?s=N4IgTCBcDaICwFYEFoxjgdmQOQCIgF0BfIA) |
 
 #### Using the extra FAN
 
