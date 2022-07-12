@@ -18,12 +18,14 @@ Component placement visualization created by Matthew Upp at Gigdigit.
 
 
 #### Parts List
-|id|description|package|note|available source|
-|-|-|-|-|-|
-|R41| 24&ohm; resistor  |SMD 0603| _10&ohm; - 100&ohm; should work_ | [118-CR0603-FX-24R0ELFCT-ND](https://www.digikey.com/en/products/detail/bourns-inc/CR0603-FX-24R0ELF/3783877?s=N4IgTCBcDaIIxwBwFoDCAlADANkwZmQDEANZMAFiwFEAZQ1AFWQDkAREAXQF8g) |
-|R42| 10k&ohm; resistor |SMD 0603| | [RMCF0603FT10K0CT-ND‎](https://www.digikey.com/en/products/detail/stackpole-electronics-inc/RMCF0603FT10K0/1761235?s=N4IgTCBcDaIEoFkDCAxADANjQZhQFQEY0BpNJPAWgDkARQOAIQBdAXyA) |
-|Q3 | AO3402 (A29T) N-channel MOSFET |SOT-23| ___mounted upside down!___ | [785-1002-1-ND](https://www.digikey.com/en/products/detail/alpha-omega-semiconductor-inc/AO3402/1855774?s=N4IgTCBcDaIOwA4CsBaAjABg2dKByAIiALoC%2BQA) |
-|FAN| B2B-XH-A shrouded header |through-hole| | [455-2247-ND](https://www.digikey.com/en/products/detail/jst-sales-america-inc/B2B-XH-A-LF-SN/1651045?s=N4IgTCBcDaICwFYEFoxjgdmQOQCIgF0BfIA) |
+|ID|Description|Package|Note|Available Source|Minimum Suggested Purchase Quantity|
+|-|-|-|-|-|-|
+|R41| 24&ohm; resistor  |SMD 0603| _10&ohm; - 100&ohm; should work_ | [118-CR0603-FX-24R0ELFCT-ND](https://www.digikey.com/en/products/detail/bourns-inc/CR0603-FX-24R0ELF/3783877?s=N4IgTCBcDaIIxwBwFoDCAlADANkwZmQDEANZMAFiwFEAZQ1AFWQDkAREAXQF8g) | x10 |
+|R42| 10k&ohm; resistor |SMD 0603| | [RMCF0603FT10K0CT-ND‎](https://www.digikey.com/en/products/detail/stackpole-electronics-inc/RMCF0603FT10K0/1761235?s=N4IgTCBcDaIEoFkDCAxADANjQZhQFQEY0BpNJPAWgDkARQOAIQBdAXyA) | x10 |
+|Q3 | AO3402 (A29T) N-channel MOSFET |SOT-23| ___mounted upside down!___ | [785-1002-1-ND](https://www.digikey.com/en/products/detail/alpha-omega-semiconductor-inc/AO3402/1855774?s=N4IgTCBcDaIOwA4CsBaAjABg2dKByAIiALoC%2BQA) | x2 |
+|FAN| B2B-XH-A shrouded header |through-hole| | [455-2247-ND](https://www.digikey.com/en/products/detail/jst-sales-america-inc/B2B-XH-A-LF-SN/1651045?s=N4IgTCBcDaICwFYEFoxjgdmQOQCIgF0BfIA) | x1 |
+
+When sourcing these components, it's recommended to get multiple of each with the exception of the shrouded header. These parts are incredibly tiny and can be easily lost, or in case of the MOSFET, damaged when bending the leads. While the parts themselves are cheap, shipping will always cost more for replacements should anything happen.
 
 #### Using the extra FAN
 
